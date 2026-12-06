@@ -32,7 +32,7 @@ Send the script text with the `[tags]` removed (they would be spoken). Keep "Som
 
 ---
 
-## 1. Setup (fresh session)
+## 1. Setup (fresh session) — do §2's "already done" check before this
 
 1. `bash pipeline/setup.sh` (links `pipeline/` to `/home/claude/build` and `/home/claude/shorts`, installs sherpa-onnx/playwright, Whisper model, fonts).
 2. Sound files: they are NOT in git (license). Read them from the owner's SFX library artifact `81289409-771d-4f3c-a885-f4542b9342db`
@@ -43,6 +43,9 @@ Send the script text with the `[tags]` removed (they would be spoken). Keep "Som
    — read at least two before writing a new one; match their quality and structure.
 
 ## 2. Pick today's 4 scripts
+
+- **First check if today is already done**: if `scripts/status.json` already has 4 entries with today's date, today's shorts are
+  made and scheduled — stop here, change nothing, and end the run with one short line (no long report).
 
 - Scripts live in `scripts/backlog-NNN.md` (each `**शॉर्ट N**` block: a `टाइटल:` line + a code block). `scripts/status.json` records
   which ones are done (`"<file>#<N>": "<date>"`).
