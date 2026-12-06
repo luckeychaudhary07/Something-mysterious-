@@ -16,7 +16,8 @@ The owner (Luckey) speaks Hindi. Any message to him is in short, plain Hindi (De
 | YouTube channel ("something mysterious") | `6b15ceed5ead0a865d38b127` |
 | Instagram ("something_mysterious21") | `6b15ced05ead0a865d38af5d` |
 | NEVER post to | `6b15cf595ead0a865d38bf66` (luckey_techlab) |
-| Slots (Asia/Kolkata) | 19:00, 19:10, 19:20, 19:30 — short 1..4, both platforms at the same minute |
+| Slots (Asia/Kolkata) | Instagram: 19:00, 19:10, 19:20, 19:30 — today's shorts 1..4. YouTube: same slots, but see the limit below |
+| **YouTube limit** | Buffer refuses more than **3 YouTube posts per calendar day**. The owner's rule: whatever does not fit goes to YouTube on the next day(s) — see §4.2 (YouTube queue) |
 | Voice | Speko `audio_synthesize`, Google **Charon**, model `gemini-3.8-flash-lite-tts`, `constraints.allowedProviders.tts: ["google-tts"]`, `intent: {language: "hi", region: "IN", optimizeFor: "accuracy"}` |
 | Voice speed | natural **1.0x**. Only if a short would pass 120 s, use 1.1x. **Never 1.2x.** |
 | AI label | **off** everywhere: YouTube `isAiGenerated: false`, Instagram `isAiGenerated: false` |
@@ -71,7 +72,14 @@ Send the script text with the `[tags]` removed (they would be spoken). Keep "Som
 1. Copy each `final.mp4` to `videos/<YYYY-MM-DD>/NN-<slug>.mp4`, commit, push (`git -c push.negotiate=true push origin main`).
    Public URL: `https://raw.githubusercontent.com/luckeychaudhary07/Something-mysterious-/main/videos/<date>/<file>.mp4`
    (check `curl -sI` → HTTP 200).
-2. For each short, two `create_post` calls (`schedulingType: automatic`, `mode: customScheduled`, `dueAt: <date>T19:N0:00+05:30`):
+2. **Instagram**: all 4 of today's shorts, slots 19:00/19:10/19:20/19:30 in order.
+   **YouTube queue** (`scripts/youtube_queue.json`, a list of shorts made but not yet scheduled on YouTube: `{made, file, url, title, text}`):
+   - `list_posts` for the YouTube channel with `dueAt` = today 00:00–23:59 IST → `used` = how many YouTube posts today already has
+     (any status). Free YouTube slots today = `3 - used`, at the first free times among 19:00, 19:10, 19:20, 19:30.
+   - Fill them oldest-first: queue items first, then today's shorts 1..4. Remove what you scheduled from the queue; append today's
+     shorts that did not fit. The queue grows by about one short a day — that is expected and agreed with the owner.
+   - If Buffer still says the daily limit is reached, put that short back in the queue (do not try another tool).
+   Each post: `create_post` with `schedulingType: automatic`, `mode: customScheduled`, `dueAt: <date>T19:N0:00+05:30`:
    - YouTube: `metadata.youtube = { type: "short", title, categoryId: "24", madeForKids: false, isAiGenerated: false, privacy: "public", notifySubscribers: true }`
    - Instagram: `metadata.instagram = { type: "reel", shouldShareToFeed: true, isAiGenerated: false }`
    - `assets: [{ video: { url, metadata: { title } } }]`
@@ -90,7 +98,7 @@ Send the script text with the `[tags]` removed (they would be spoken). Keep "Som
    ```
    YouTube title ≤ 100 chars: `<hook>... par <impossible twist in CAPS> 😨 #horror`.
 4. Update `scripts/status.json`, commit, push.
-5. Clean-up: delete `videos/<date>` folders older than 2 days once `list_posts` shows their posts `sent`; commit.
+5. Clean-up: delete a video file only when it is NOT in `youtube_queue.json` and both its posts show `sent` in `list_posts`; commit.
 
 ## 5. If something fails
 
