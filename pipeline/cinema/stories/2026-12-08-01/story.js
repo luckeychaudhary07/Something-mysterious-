@@ -79,7 +79,7 @@ const VIG = 0.4;
 const SHOTS = [['Hospital mein', 'hook'], ['Papa ka', 'stay', 'fade', 0.4], ['Raat saadhe', 'enter', 'fade', 0.3], ['Papa ki nali', 'fix'], ['Subah maine', 'morning', 'fade', 0.5], ['Doctor ne file', 'doctor'], ['Aur wo neeli', 'forty', 'push', 0.3],
   ['Jaate-jaate', 'corr', 'fade', 0.4], ['Sister Martha', 'photo'], ['Wahi chehra', 'same'], ['Peeche se', 'behind', 'whip', 0.25], ['Monitor bata', 'printout'], ['Photo ke neeche', 'plaque', 'fade', 0.4], ['Tum Sister', 'end', 'fade', 0.4]];
 function scoreSound(k0) { const k = gainKit(k0, 1.6), D = VOW.D, sc = at('Wahi topi');
-  HS.bed(k, 0, sc, 0.9); for (let t = 0.3; t < at('Jaate-jaate'); ) { const fast = t > at('Papa ki nali') && t < at('Ab theek'); SND.beep(k, t, 880, 0.08, fast ? 0.35 : 0.22); t += fast ? 0.47 : 0.85; } HS.crickets(k, 9, 16, 0.5);
-  for (let i = 0; i < 5; i++) HS.step(k, at('Raat saadhe') + 0.8 + i * 0.6, 0.5); HS.whisper(k, at('Inki'), 2.2, 0.6); HS.creak(k, at('Aur chali') + 0.2, 1.0, 0.6);
-  HS.heart(k, at('Saat number ward'), at('Jaate-jaate'), 0.8); for (let i = 0; i < 6; i++) HS.step(k, at('Jaate-jaate') + 0.3 + i * 0.6, 0.6); HS.heart(k, at('Sister Martha'), sc - 0.3, 1);
-  HS.scare(k, sc); HS.bed(k, sc + 0.8, D, 0.7); SND.chime(k, at('Unhone') + 0.2, 0, 0.6); HS.end(k, at('Tum Sister') + 0.2); }
+  smBed(k, 0, sc, 1); for (let t = 0.3; t < at('Jaate-jaate'); ) { const fast = t > at('Papa ki nali') && t < at('Ab theek'); SND.beep(k, t, 880, 0.07, fast ? 0.25 : 0.15); t += fast ? 0.47 : 0.85; } HS.crickets(k, 9, 16, 0.5);
+  for (let i = 0; i < 5; i++) HS.step(k, at('Raat saadhe') + 0.8 + i * 0.6, 0.32); HS.whisper(k, at('Inki'), 2.2, 0.6); HS.creak(k, at('Aur chali') + 0.2, 1.0, 0.6);
+  HS.heart(k, at('Saat number ward'), at('Jaate-jaate'), 0.3); for (let i = 0; i < 6; i++) HS.step(k, at('Jaate-jaate') + 0.3 + i * 0.6, 0.38); HS.heart(k, at('Sister Martha'), sc - 0.3, 0.45);
+  HS.scare(k, sc); smBed(k, sc + 0.8, D, 0.8); SND.chime(k, at('Unhone') + 0.2, 0, 0.6); HS.end(k, at('Tum Sister') + 0.2); }

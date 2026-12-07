@@ -4,12 +4,15 @@
 # Result: /home/claude/cinema/sk   = copy of the owner's skill "horror-cinema-toon" (engine, scripts, examples)
 #         /home/claude/cinema/sm.js = channel add-ons (sitting presets, chair/desk, end card)  -> symlink to the repo
 #         /home/claude/cinema/tighten.py = pause trimmer for the Speko voice
+#         /home/claude/cinema/mix.sh + levels.py = channel mix (voice first, soft effects) and its level check
 set -e
 REPO="$(cd "$(dirname "$0")/../.." && pwd)"
 C=/home/claude/cinema
 mkdir -p "$C"
 ln -sfn "$REPO/pipeline/cinema/sm.js" "$C/sm.js"
 ln -sfn "$REPO/pipeline/tools/tighten.py" "$C/tighten.py"
+ln -sfn "$REPO/pipeline/cinema/mix.sh" "$C/mix.sh"
+ln -sfn "$REPO/pipeline/cinema/levels.py" "$C/levels.py"
 if [ ! -f "$C/sk/scripts/page.py" ]; then
   SKD="${SKILL_DIR:-}"
   if [ -z "$SKD" ]; then

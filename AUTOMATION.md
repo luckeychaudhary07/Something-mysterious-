@@ -26,7 +26,7 @@ The owner (Luckey) speaks Hindi. Any message to him is in short, plain Hindi (De
 | AI label | **off** everywhere: YouTube `isAiGenerated: false`, Instagram `isAiGenerated: false` |
 | End card | `smEnd(...)` from `sm.js`: question, `COMMENT KARO`, red `+ FOLLOW KARO` button, `SOMETHING MYSTERIOUS` — never "subscribe" |
 | Captions in video | **Hinglish** (Roman letters), word by word, `*red*` scary words |
-| Sounds | only the engine's synthesised sounds (+ optionally 1–3 files from the owner's SFX library artifact). Never sounds ripped from games, films or channels. Never commit library mp3s to git |
+| Sounds | horror, but **never noisy** (owner, 2026-12-07). Background = `smBed` from `sm.js` (soft drone, no hiss) — never `HS.bed`; soft beeps/steps/heartbeats; one `HS.scare`; mix with `pipeline/cinema/mix.sh` and pass `levels.py`. Only the engine's synthesised sounds (+ optionally 1–3 files from the owner's SFX library artifact). Never sounds ripped from games, films or channels. Never commit library mp3s to git |
 | Speko budget | check `credits_balance_get`; if below $1, still make today's shorts and tell the owner in the final message |
 
 Voice `instructions` template (adapt the character lines per story):
@@ -76,7 +76,9 @@ The `speed` parameter is ignored by this voice; pace is fixed afterwards with `t
      text labels at the top (y −90 / −20), never over faces; captions own y 1150; camera z ≥ 0.04 and always moving.
    - A new picture every 2–5 s; action lands on the spoken word; show the ghost early as a small detail, fully only once.
    - Night: `darkness(c, 0.6–0.8, lights)`, but faces must stay readable on a phone.
-   - Sound: `HS.bed` + only sounds that match the picture, exactly ONE `HS.scare`, `HS.end` on the end card.
+   - Sound (horror but never noisy): `smBed(k, 0, scareTime, 1)` and `smBed(k, scareTime + 0.8, D, 0.8)` — never `HS.bed`, no
+     constant hiss/noise; only sounds that match the picture, kept soft (`SND.beep` gain ≤ 0.25, `HS.step` ≤ 0.4, `HS.heart` ≤ 0.45,
+     `HS.whisper` ≤ 0.6); exactly ONE `HS.scare`; `HS.end` on the end card. The first seconds must be calm: voice + soft drone only.
    - Story globals must not reuse engine names (e.g. `ME` is taken — `page.py check` shows such clashes).
    - Last shot = end card: `smEnd(c, t, a, '<CTA QUESTION IN HINGLISH CAPS>', at('Something Mysterious', a))` over a dim scene.
 4. Build: `cat ../sm.js story.js > full.js && python3 $SK/scripts/build.py full.js words.json page.html --format 9:16 --vo vo.mp3 --title "<2-4 word title>"`
@@ -86,8 +88,10 @@ The `speed` parameter is ignored by this voice; pace is fixed afterwards with `t
    check: every sitting person reads as sitting; hands reach what they touch; nobody floats or hides behind props; nothing cut by
    the frame edge; no text over faces; title fits; end card clean. Fix and re-check until it is right.
 7. Render: `python3 $SK/scripts/page.py render page.html v.mp4` (run in the background and poll), then
-   `python3 $SK/scripts/page.py fx page.html fx.wav` and `bash $SK/scripts/mix.sh v.mp4 fx.wav out.mp4 vo.wav`.
-   Verify: duration ≈ voice + tail, 1080x1920, loudness `ffmpeg -i out.mp4 -af ebur128 -f null -` ≈ −14 LUFS.
+   `python3 $SK/scripts/page.py fx page.html fx.wav` and **`bash ../mix.sh v.mp4 fx.wav vo.wav out.mp4`** (the channel mix:
+   voice first, effects ducked under it — not the skill's mix.sh). Then `python3 ../levels.py stems_fx.wav stems_vo.wav <scare time>`
+   must print `FAIL windows: 0` (effects ≥ 12 dB under the voice while it speaks); if not, lower the loud sounds in `scoreSound`
+   and redo fx + mix. Verify: duration ≈ voice + tail, 1080x1920, loudness `ffmpeg -i out.mp4 -af ebur128 -f null -` ≈ −14 LUFS.
 8. Copy `story.js`, `script.txt`, `script_hi.txt` to `pipeline/cinema/stories/<date>-NN/` (so the next runs can learn from it).
    Generic new drawing pieces (sets, props, poses) go into `pipeline/cinema/sm.js` so the kit keeps growing.
 
