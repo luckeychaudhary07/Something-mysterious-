@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+# Setup for the Horror Cinema Toon pipeline (daily shorts from 2026-12-08 on). Safe to run again.
+#   bash pipeline/cinema/setup.sh
+# Result: /home/claude/cinema/sk   = copy of the owner's skill "horror-cinema-toon" (engine, scripts, examples)
+#         /home/claude/cinema/sm.js = channel add-ons (sitting presets, chair/desk, end card)  -> symlink to the repo
+#         /home/claude/cinema/tighten.py = pause trimmer for the Speko voice
+set -e
+REPO="$(cd "$(dirname "$0")/../.." && pwd)"
+C=/home/claude/cinema
+mkdir -p "$C"
+ln -sfn "$REPO/pipeline/cinema/sm.js" "$C/sm.js"
+ln -sfn "$REPO/pipeline/tools/tighten.py" "$C/tighten.py"
+if [ ! -f "$C/sk/scripts/page.py" ]; then
+  SKD="${SKILL_DIR:-}"
+  if [ -z "$SKD" ]; then
+    SKD=$(find /root/.claude/skills "$HOME/.claude/skills" /mnt/skills -maxdepth 5 -type d -name horror-cinema-toon 2>/dev/null | head -1)
+  fi
+  if [ -z "$SKD" ] || [ ! -f "$SKD/scripts/page.py" ]; then
+    echo "SKILL NOT FOUND: load the skill anthropic-skills:horror-cinema-toon with the Skill tool, then rerun with"
+    echo "  SKILL_DIR=<its Base directory> bash pipeline/cinema/setup.sh"
+    exit 2
+  fi
+  rm -rf "$C/sk" && cp -r "$SKD" "$C/sk"
+fi
+python3 -c "import playwright" 2>/dev/null || pip install -q --break-system-packages playwright
+python3 -c "import PIL, numpy" 2>/dev/null || pip install -q --break-system-packages pillow numpy
+which ffmpeg >/dev/null
+( [ -x /usr/bin/google-chrome ] || [ -x /usr/bin/chromium ] ) || { echo "no Chrome found"; exit 3; }
+echo "cinema setup ok: $C/sk"
