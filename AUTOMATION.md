@@ -26,7 +26,7 @@ The owner (Luckey) speaks Hindi. Any message to him is in short, plain Hindi (De
 | AI label | **off** everywhere: YouTube `isAiGenerated: false`, Instagram `isAiGenerated: false` |
 | End card | `smEnd(...)` from `sm.js`: question, `COMMENT KARO`, red `+ FOLLOW KARO` button, `SOMETHING MYSTERIOUS` — never "subscribe" |
 | Captions in video | **Hinglish** (Roman letters), word by word, `*red*` scary words |
-| Sounds | **Horror, not noisy** (owner, 2026-12-07: the background was too noisy, esp. at the start). Atmosphere = real horror sounds from the owner's SFX library (the Horror Toon 2.5D library, artifact `81289409-771d-4f3c-a885-f4542b9342db`), cued in `sound.json` and mixed by `pipeline/cinema/sfxmix.py` (voice on top, beds ducked under it, −14 LUFS). Engine synth sounds only for visible actions, soft; no drones or hiss beds. Never sounds ripped from games, films or channels. Never commit library mp3s to git |
+| Sounds | **Horror, not noisy** (owner, 2026-12-07: the background was too noisy, esp. at the start). Only monetization-safe audio: (1) the channel's OWN beds made in code by `pipeline/cinema/own_sfx.py` (`sm_dark_bed`, `sm_tension_bed`); (2) the 14 **Mixkit** sounds of the owner's SFX library (artifact `81289409-771d-4f3c-a885-f4542b9342db`; Mixkit Free License: commercial/monetized YouTube allowed, no credit); (3) the engine's synth sounds. **Never** `dark_opener` (a Pixabay music track — Pixabay tracks can carry Content ID claims), never clips from myinstants or other soundboards, games (Granny etc.), films or channels. Cue them in `sound.json`, mix with `sfxmix.py` (voice on top, beds ducked, −14 LUFS). Never commit library mp3s to git |
 | Speko budget | check `credits_balance_get`; if below $1, still make today's shorts and tell the owner in the final message |
 
 Voice `instructions` template (adapt the character lines per story):
@@ -43,10 +43,11 @@ The `speed` parameter is ignored by this voice; pace is fixed afterwards with `t
 2. `SKILL_DIR=<the skill's "Base directory"> bash pipeline/cinema/setup.sh` → `/home/claude/cinema/sk` (engine copy),
    `/home/claude/cinema/sm.js`, `tighten.py`, `sfxmix.py`, folder `sfx/`. Below, `SK=/home/claude/cinema/sk`.
    **Sound library** (not in git, license): artifact `read_file` on slug `81289409-771d-4f3c-a885-f4542b9342db` with
-   `paths: ["manifest.json", "sfx/dark_opener.mp3", "sfx/haunted_orchestra.mp3", "sfx/hit_drum.mp3", "sfx/terror_transition.mp3",
+   `paths: ["manifest.json", "sfx/haunted_orchestra.mp3", "sfx/hit_drum.mp3", "sfx/terror_transition.mp3",
    "sfx/horror_swish.mp3", "sfx/zombie_gasp.mp3", "sfx/radio_static.mp3", "sfx/wolf_howl.mp3", "sfx/graveyard_wind.mp3",
    "sfx/wolves_forest.mp3", "sfx/trailer_sweep.mp3", "sfx/dragon_growl.mp3", "sfx/monster_laugh.mp3", "sfx/zombie_growl.mp3", "sfx/blood_pop.mp3"]`.
    The tool saves each under a random name: copy each to `/home/claude/cinema/sfx/<name>` by matching its uri.
+   (`setup.sh` also builds the channel's own beds `sm_dark_bed.mp3` / `sm_tension_bed.mp3` there with `own_sfx.py`, ~1 min.)
 3. Read before writing any story: `$SK/examples/demo.js` + `demo.txt`, the channel example
    `pipeline/cinema/stories/2026-12-08-01/story.js` + `sound.json` + `script.txt` (a finished short: hospital, sitting son, nurse, scare, end card),
    and the newest story in `pipeline/cinema/stories/`. Search `$SK/examples/hospital-mystery.js` for staging ideas.
@@ -85,8 +86,9 @@ The `speed` parameter is ignored by this voice; pace is fixed afterwards with `t
      match the picture (`SND.beep` ≤ 0.06, `HS.step` ≤ 0.3, `HS.heart` ≤ 0.35, `HS.whisper` ≤ 0.3, crickets ≤ 0.4), exactly ONE
      `HS.scare`, `HS.end` on the end card.
    - Sound, part 2 (`sound.json`, the owner's horror library — copy the shape of the channel example's `sound.json`):
-     · start calm: no hit or whoosh in the first 3 s; a bed (`dark_opener`, from 0) fading in over ~1.2 s, gain 0.22–0.28;
-     · one bed at a time under the story: `dark_opener` / `haunted_orchestra` (gain 0.18–0.28); outdoors `graveyard_wind` ≤ 0.12
+     · start calm: no hit or whoosh in the first 3 s; the own bed `sm_dark_bed` (from 0) fading in over ~1.2 s, gain 0.26–0.32;
+     · one bed at a time under the story: `sm_dark_bed` (0.22–0.32), `haunted_orchestra` (0.18–0.26), `sm_tension_bed` for a long
+       build (`"off": -30` on the scare puts its peak there, 0.2–0.28); outdoors `graveyard_wind` ≤ 0.12
        or `wolves_forest` ≤ 0.15; a calm daytime scene may have no bed;
      · 1–3 library fx only where the picture shows it (`horror_swish` ghost passing, `zombie_gasp` breathing behind someone,
        `radio_static` phone/radio/TV, `wolf_howl` night exterior), gain 0.2–0.3;

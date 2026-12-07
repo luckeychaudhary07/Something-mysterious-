@@ -27,7 +27,8 @@ if [ ! -f "$C/sk/scripts/page.py" ]; then
 fi
 python3 -c "import playwright" 2>/dev/null || pip install -q --break-system-packages playwright
 python3 -c "import PIL, numpy" 2>/dev/null || pip install -q --break-system-packages pillow numpy
+[ -f "$C/sfx/sm_dark_bed.mp3" ] && [ -f "$C/sfx/sm_tension_bed.mp3" ] || python3 "$REPO/pipeline/cinema/own_sfx.py" "$C/sfx"
 which ffmpeg >/dev/null
 ( [ -x /usr/bin/google-chrome ] || [ -x /usr/bin/chromium ] ) || { echo "no Chrome found"; exit 3; }
 n=$(ls "$C"/sfx/*.mp3 2>/dev/null | wc -l)
-echo "cinema setup ok: $C/sk  (SFX library files in $C/sfx: $n of 15 — fetch the rest, AUTOMATION.md §1)"
+echo "cinema setup ok: $C/sk  (sound files in $C/sfx: $n of 16 = 14 Mixkit + 2 own — fetch missing Mixkit ones, AUTOMATION.md §1)"

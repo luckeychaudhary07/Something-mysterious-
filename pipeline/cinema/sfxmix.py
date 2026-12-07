@@ -5,10 +5,10 @@
 
 Owner (2026-12-07): the background must not be noisy, least of all at the start. Keep it horror, keep the voice on top.
 So this mix: the voice is the loudest thing; the engine's synth effects (fx.wav) sit well under it; real horror sounds
-from the owner's SFX library (sound.json cues) add the atmosphere; beds are ducked while the voice speaks; then -14 LUFS.
+from the owner's Mixkit SFX library and the channel's own beds (own_sfx.py: sm_dark_bed, sm_tension_bed) add the atmosphere; beds are ducked while the voice speaks; then -14 LUFS.
 
 sound.json = list of cues, each:
-  {"s": "dark_opener", "at": 0 | "spoken phrase", "after": 0, "off": 0, "gain": 0.15,
+  {"s": "sm_dark_bed", "at": 0 | "spoken phrase", "after": 0, "off": 0, "gain": 0.15,
    "from": 0, "dur": 12, "fadeIn": 0.5, "fadeOut": 2, "hitAt": false, "pan": 0, "kind": "bed"|"fx"}
   - "at" works like the story's at(): first time the phrase is spoken (at or after "after" seconds), + "off".
   - "hitAt": true puts the file's main hit (manifest "hit") exactly on that time.
@@ -57,6 +57,8 @@ def at(ph, frm=0.0):
 man = {}
 mp = os.path.join(A.sfxdir, 'manifest.json')
 if os.path.exists(mp): man = json.load(open(mp)).get('sounds', {})
+# the channel's own beds made by own_sfx.py (no third-party audio)
+man.setdefault('sm_dark_bed', {'kind': 'bed', 'hit': 6.0}); man.setdefault('sm_tension_bed', {'kind': 'bed', 'hit': 30.0})
 
 vo = load(A.vo); fx = load(A.fx)
 D = max(W['D'], len(vo) / SR)
@@ -72,9 +74,11 @@ for i, v in enumerate(act): k = 0.4 if v > e else 0.045; e += (v - e) * k; env[i
 env = np.repeat(env, fr); env = np.concatenate([env, np.full(N - len(env), env[-1] if len(env) else 0)])[:N, None]
 duck = lambda dB: 10 ** (-dB * env / 20)
 
+BANNED = {'dark_opener'}  # Pixabay music track: can carry Content ID claims (owner wants zero monetization risk)
 bed = np.zeros((N, 2)); hits = np.zeros((N, 2))
 for c in json.load(open(A.cues)):
     s = c['s']; f = os.path.join(A.sfxdir, s + '.mp3')
+    if s in BANNED: sys.exit(f'{s} is not allowed (monetization risk): use sm_dark_bed / sm_tension_bed or a Mixkit sound')
     if not os.path.exists(f): sys.exit(f'missing sound file {f} (fetch it from the SFX library artifact)')
     t = (at(c['at'], c.get('after', 0)) if isinstance(c['at'], str) else float(c['at'])) + c.get('off', 0)
     fr0 = c.get('from', 0.0); x = load(f, fr0, c.get('dur'))
@@ -97,10 +101,13 @@ pk = np.max(np.abs(mix)); lim = 10 ** (-3.0 / 20)
 if pk > lim:                                              # soft limit the rare peaks (the scare)
     a = np.abs(mix); over = a > lim * 0.8; mix[over] = np.sign(mix[over]) * (lim * 0.8 + (lim * 0.2) * np.tanh((a[over] - lim * 0.8) / (lim * 0.2)))
 mix = mix[: int(D * SR)]
-print('\n  sec   voice  backgr  (dB RMS)')
+def hp_db(x):  # level as a phone hears it: ignore the sub-bass below 90 Hz that phone speakers cannot play
+    m = x.mean(1); F = np.fft.rfft(m); F[np.fft.rfftfreq(len(m), 1 / SR) < 90] = 0
+    return 20 * np.log10(np.sqrt(np.mean(np.fft.irfft(F, len(m)) ** 2)) + 1e-9)
+print('\n  sec   voice  backgr  (dB RMS above 90 Hz)')
 for s0 in range(0, int(D), 3):
     a = slice(s0 * SR, (s0 + 3) * SR)
-    v = 20 * np.log10(np.sqrt(np.mean(vo[a] ** 2)) + 1e-9); bg = 20 * np.log10(np.sqrt(np.mean(back[a] ** 2)) + 1e-9)
+    v, bg = hp_db(vo[a]), hp_db(back[a])
     flag = '  <-- background too loud' if bg > v - 8 and v > -40 else ''
     print(f'  {s0:3d}  {v:6.1f}  {bg:6.1f}{flag}')
 raw = A.out + '.f32'
