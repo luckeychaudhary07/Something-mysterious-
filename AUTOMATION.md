@@ -26,7 +26,7 @@ The owner (Luckey) speaks Hindi. Any message to him is in short, plain Hindi (De
 | AI label | **off** everywhere: YouTube `isAiGenerated: false`, Instagram `isAiGenerated: false` |
 | End card | `smEnd(...)` from `sm.js`: question, `COMMENT KARO`, red `+ FOLLOW KARO` button, `SOMETHING MYSTERIOUS` — never "subscribe" |
 | Captions in video | **Hinglish** (Roman letters), word by word, `*red*` scary words |
-| Sounds | horror, but **never noisy** (owner, 2026-12-07). Background = `smBed` from `sm.js` (soft drone, no hiss) — never `HS.bed`; soft beeps/steps/heartbeats; one `HS.scare`; mix with `pipeline/cinema/mix.sh` and pass `levels.py`. Only the engine's synthesised sounds (+ optionally 1–3 files from the owner's SFX library artifact). Never sounds ripped from games, films or channels. Never commit library mp3s to git |
+| Sounds | **Horror, not noisy** (owner, 2026-12-07: the background was too noisy, esp. at the start). Atmosphere = real horror sounds from the owner's SFX library (the Horror Toon 2.5D library, artifact `81289409-771d-4f3c-a885-f4542b9342db`), cued in `sound.json` and mixed by `pipeline/cinema/sfxmix.py` (voice on top, beds ducked under it, −14 LUFS). Engine synth sounds only for visible actions, soft; no drones or hiss beds. Never sounds ripped from games, films or channels. Never commit library mp3s to git |
 | Speko budget | check `credits_balance_get`; if below $1, still make today's shorts and tell the owner in the final message |
 
 Voice `instructions` template (adapt the character lines per story):
@@ -41,9 +41,14 @@ The `speed` parameter is ignored by this voice; pace is fixed afterwards with `t
 
 1. Load the skill **`anthropic-skills:horror-cinema-toon`** with the Skill tool and read its SKILL.md fully.
 2. `SKILL_DIR=<the skill's "Base directory"> bash pipeline/cinema/setup.sh` → `/home/claude/cinema/sk` (engine copy),
-   `/home/claude/cinema/sm.js`, `/home/claude/cinema/tighten.py`. Below, `SK=/home/claude/cinema/sk`.
+   `/home/claude/cinema/sm.js`, `tighten.py`, `sfxmix.py`, folder `sfx/`. Below, `SK=/home/claude/cinema/sk`.
+   **Sound library** (not in git, license): artifact `read_file` on slug `81289409-771d-4f3c-a885-f4542b9342db` with
+   `paths: ["manifest.json", "sfx/dark_opener.mp3", "sfx/haunted_orchestra.mp3", "sfx/hit_drum.mp3", "sfx/terror_transition.mp3",
+   "sfx/horror_swish.mp3", "sfx/zombie_gasp.mp3", "sfx/radio_static.mp3", "sfx/wolf_howl.mp3", "sfx/graveyard_wind.mp3",
+   "sfx/wolves_forest.mp3", "sfx/trailer_sweep.mp3", "sfx/dragon_growl.mp3", "sfx/monster_laugh.mp3", "sfx/zombie_growl.mp3", "sfx/blood_pop.mp3"]`.
+   The tool saves each under a random name: copy each to `/home/claude/cinema/sfx/<name>` by matching its uri.
 3. Read before writing any story: `$SK/examples/demo.js` + `demo.txt`, the channel example
-   `pipeline/cinema/stories/2026-12-08-01/story.js` + `script.txt` (a finished short: hospital, sitting son, nurse, scare, end card),
+   `pipeline/cinema/stories/2026-12-08-01/story.js` + `sound.json` + `script.txt` (a finished short: hospital, sitting son, nurse, scare, end card),
    and the newest story in `pipeline/cinema/stories/`. Search `$SK/examples/hospital-mystery.js` for staging ideas.
    Match that quality and structure.
 
@@ -76,9 +81,17 @@ The `speed` parameter is ignored by this voice; pace is fixed afterwards with `t
      text labels at the top (y −90 / −20), never over faces; captions own y 1150; camera z ≥ 0.04 and always moving.
    - A new picture every 2–5 s; action lands on the spoken word; show the ghost early as a small detail, fully only once.
    - Night: `darkness(c, 0.6–0.8, lights)`, but faces must stay readable on a phone.
-   - Sound (horror but never noisy): `smBed(k, 0, scareTime, 1)` and `smBed(k, scareTime + 0.8, D, 0.8)` — never `HS.bed`, no
-     constant hiss/noise; only sounds that match the picture, kept soft (`SND.beep` gain ≤ 0.25, `HS.step` ≤ 0.4, `HS.heart` ≤ 0.45,
-     `HS.whisper` ≤ 0.6); exactly ONE `HS.scare`; `HS.end` on the end card. The first seconds must be calm: voice + soft drone only.
+   - Sound, part 1 (`scoreSound`, synth): NO `HS.bed`, no `smBed` under speech, no long hiss or drones. Only soft sounds that
+     match the picture (`SND.beep` ≤ 0.06, `HS.step` ≤ 0.3, `HS.heart` ≤ 0.35, `HS.whisper` ≤ 0.3, crickets ≤ 0.4), exactly ONE
+     `HS.scare`, `HS.end` on the end card.
+   - Sound, part 2 (`sound.json`, the owner's horror library — copy the shape of the channel example's `sound.json`):
+     · start calm: no hit or whoosh in the first 3 s; a bed (`dark_opener`, from 0) fading in over ~1.2 s, gain 0.22–0.28;
+     · one bed at a time under the story: `dark_opener` / `haunted_orchestra` (gain 0.18–0.28); outdoors `graveyard_wind` ≤ 0.12
+       or `wolves_forest` ≤ 0.15; a calm daytime scene may have no bed;
+     · 1–3 library fx only where the picture shows it (`horror_swish` ghost passing, `zombie_gasp` breathing behind someone,
+       `radio_static` phone/radio/TV, `wolf_howl` night exterior), gain 0.2–0.3;
+     · the ONE scare: `hit_drum` (hitAt, 0.85) + `terror_transition` (hitAt, from ~6, 0.2–0.25); `haunted_orchestra` with
+       `"off": -21.91` puts its swell on the scare; after it a soft tail bed (0.15–0.2) until the end card.
    - Story globals must not reuse engine names (e.g. `ME` is taken — `page.py check` shows such clashes).
    - Last shot = end card: `smEnd(c, t, a, '<CTA QUESTION IN HINGLISH CAPS>', at('Something Mysterious', a))` over a dim scene.
 4. Build: `cat ../sm.js story.js > full.js && python3 $SK/scripts/build.py full.js words.json page.html --format 9:16 --vo vo.mp3 --title "<2-4 word title>"`
@@ -88,11 +101,12 @@ The `speed` parameter is ignored by this voice; pace is fixed afterwards with `t
    check: every sitting person reads as sitting; hands reach what they touch; nobody floats or hides behind props; nothing cut by
    the frame edge; no text over faces; title fits; end card clean. Fix and re-check until it is right.
 7. Render: `python3 $SK/scripts/page.py render page.html v.mp4` (run in the background and poll), then
-   `python3 $SK/scripts/page.py fx page.html fx.wav` and **`bash ../mix.sh v.mp4 fx.wav vo.wav out.mp4`** (the channel mix:
-   voice first, effects ducked under it — not the skill's mix.sh). Then `python3 ../levels.py stems_fx.wav stems_vo.wav <scare time>`
-   must print `FAIL windows: 0` (effects ≥ 12 dB under the voice while it speaks); if not, lower the loud sounds in `scoreSound`
-   and redo fx + mix. Verify: duration ≈ voice + tail, 1080x1920, loudness `ffmpeg -i out.mp4 -af ebur128 -f null -` ≈ −14 LUFS.
-8. Copy `story.js`, `script.txt`, `script_hi.txt` to `pipeline/cinema/stories/<date>-NN/` (so the next runs can learn from it).
+   `python3 $SK/scripts/page.py fx page.html fx.wav` and
+   `python3 ../sfxmix.py v.mp4 vo.wav fx.wav words.json sound.json ../sfx out.mp4` (NOT the skill's mix.sh: it lets the
+   background drown the voice). Read its level table: the background must stay ~12 dB or more under the voice everywhere except
+   the scare, and the first seconds very quiet behind the voice; if a row says "background too loud" outside the scare, lower
+   that cue's gain (or `--fxgain`) and rerun. Verify: duration ≈ voice + tail, 1080x1920, final ≈ −14 LUFS, true peak < −0.5 dBFS.
+8. Copy `story.js`, `sound.json`, `script.txt`, `script_hi.txt` to `pipeline/cinema/stories/<date>-NN/` (so the next runs can learn from it).
    Generic new drawing pieces (sets, props, poses) go into `pipeline/cinema/sm.js` so the kit keeps growing.
 
 ## 4. Upload + schedule

@@ -4,15 +4,15 @@
 # Result: /home/claude/cinema/sk   = copy of the owner's skill "horror-cinema-toon" (engine, scripts, examples)
 #         /home/claude/cinema/sm.js = channel add-ons (sitting presets, chair/desk, end card)  -> symlink to the repo
 #         /home/claude/cinema/tighten.py = pause trimmer for the Speko voice
-#         /home/claude/cinema/mix.sh + levels.py = channel mix (voice first, soft effects) and its level check
+#         /home/claude/cinema/sfxmix.py = channel mix (voice on top, horror library beds ducked under it) + level table; sfx/ = library files
 set -e
 REPO="$(cd "$(dirname "$0")/../.." && pwd)"
 C=/home/claude/cinema
 mkdir -p "$C"
 ln -sfn "$REPO/pipeline/cinema/sm.js" "$C/sm.js"
 ln -sfn "$REPO/pipeline/tools/tighten.py" "$C/tighten.py"
-ln -sfn "$REPO/pipeline/cinema/mix.sh" "$C/mix.sh"
-ln -sfn "$REPO/pipeline/cinema/levels.py" "$C/levels.py"
+ln -sfn "$REPO/pipeline/cinema/sfxmix.py" "$C/sfxmix.py"
+mkdir -p "$C/sfx"
 if [ ! -f "$C/sk/scripts/page.py" ]; then
   SKD="${SKILL_DIR:-}"
   if [ -z "$SKD" ]; then
@@ -29,4 +29,5 @@ python3 -c "import playwright" 2>/dev/null || pip install -q --break-system-pack
 python3 -c "import PIL, numpy" 2>/dev/null || pip install -q --break-system-packages pillow numpy
 which ffmpeg >/dev/null
 ( [ -x /usr/bin/google-chrome ] || [ -x /usr/bin/chromium ] ) || { echo "no Chrome found"; exit 3; }
-echo "cinema setup ok: $C/sk"
+n=$(ls "$C"/sfx/*.mp3 2>/dev/null | wc -l)
+echo "cinema setup ok: $C/sk  (SFX library files in $C/sfx: $n of 15 — fetch the rest, AUTOMATION.md §1)"

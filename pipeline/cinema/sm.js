@@ -20,7 +20,8 @@ function smEnd(c, t, a, q, tFollow) { const u = ao(t, a + 0.2, 0.45); if (u <= 0
   tf(c, 960, 620, p * (0.6 + 0.4 * bu), 0, (c) => { c.globalAlpha *= bu; ink(c, RR(-bw2 / 2, -62, bw2, 124, 62), '#e0182e', 6); const px = -bw2 / 2 + 62; c.fillStyle = '#fff'; c.fillRect(px - 20, -6, 40, 12); c.fillRect(px - 6, -20, 12, 40); txt(c, 'FOLLOW KARO', px + 34 + tw / 2, 18, { f: ff, a: 'center', c: '#fff' }); });
   txt(c, 'SOMETHING MYSTERIOUS', 960, 770, { f: T_F(44), a: 'center', c: C.yel, st: INK, sw: 9 }); c.restore(); }
 
-// SOUND for the channel (owner, 2026-12-07: the old background was too noisy, esp. at the start). Use smBed instead of HS.bed:
-// a soft, dark drone with a slow fade-in, no broadband hiss. Keep beeps/heartbeats soft (gain <= 0.12 / 0.4) and mix with
-// pipeline/cinema/mix.sh (voice first, effects ducked under it). The scare and the end chord still hit at full strength.
-function smBed(k, a, b, g = 1) { const n = b - a, fi = Math.min(4, n * 0.3); k.voice(a, { f: 'D2', dur: n, gain: 0.07 * g, a: fi, hold: n - fi - 1.5 }); k.voice(a, { f: k.hz('D2') * 1.498, dur: n, gain: 0.03 * g, a: fi + 2, hold: n - fi - 3.5 }); k.hiss(a, { color: 'pink', dur: n, filter: 'lowpass', ff: 380, gain: 0.018 * g, a: fi + 2, hold: n - fi - 3.5 }); }
+// SOUND for the channel (owner, 2026-12-07: "background bahut noisy hai, khaas kar shuru mein" -> keep it horror, not noisy).
+// The atmosphere comes from the owner's SFX library (real horror beds/hits, cued in sound.json, mixed by sfxmix.py with
+// ducking under the voice). In scoreSound keep only sounds that match the picture, soft: beeps <= 0.06, steps <= 0.3,
+// heartbeats <= 0.35, no long hiss/noise beds, no constant drones. smBed is only a very faint low pad for a silent stretch.
+function smBed(k, a, b, g = 1) { const n = b - a, fi = Math.min(4, n * 0.3); k.voice(a, { f: 'D2', dur: n, gain: 0.02 * g, a: fi, hold: Math.max(0, n - fi - 1.5) }); }

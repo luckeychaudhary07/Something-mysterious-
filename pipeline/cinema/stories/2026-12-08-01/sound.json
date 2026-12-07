@@ -1,0 +1,8 @@
+[
+ {"s": "dark_opener", "at": 0.2, "from": 0, "dur": 30.5, "gain": 0.26, "fadeIn": 1.2, "fadeOut": 3},
+ {"s": "horror_swish", "at": "Raat saadhe", "off": 1.4, "hitAt": true, "gain": 0.26},
+ {"s": "haunted_orchestra", "at": "Wahi topi", "off": -21.91, "from": 0, "dur": 23.5, "gain": 0.24, "fadeIn": 3, "fadeOut": 1.2},
+ {"s": "terror_transition", "at": "Wahi topi", "hitAt": true, "from": 6.3, "gain": 0.22, "fadeIn": 0.8, "fadeOut": 1.5},
+ {"s": "hit_drum", "at": "Wahi topi", "hitAt": true, "gain": 0.85},
+ {"s": "dark_opener", "at": "Peeche se", "from": 2, "dur": 18, "gain": 0.18, "fadeIn": 2, "fadeOut": 3, "kind": "bed"}
+]
