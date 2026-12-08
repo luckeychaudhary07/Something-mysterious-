@@ -1,0 +1,12 @@
+[
+ {"s": "sm_dark_bed", "at": 0.2, "from": 0, "dur": 31, "gain": 0.28, "fadeIn": 1.4, "fadeOut": 3},
+ {"s": "graveyard_wind", "at": "Sunsaan highway", "dur": 9, "gain": 0.1, "fadeIn": 1.5, "fadeOut": 2},
+ {"s": "horror_swish", "at": "Main nahi ruka", "off": 0.7, "hitAt": true, "gain": 0.22},
+ {"s": "sm_tension_bed", "at": "Maine speed", "from": 4, "dur": 11.5, "gain": 0.22, "fadeIn": 2, "fadeOut": 1.5},
+ {"s": "sm_dark_bed", "at": "Aaj uski barsi", "from": 24, "dur": 9, "gain": 0.2, "fadeIn": 2, "fadeOut": 2},
+ {"s": "wolf_howl", "at": "Isi mod par", "off": 0.2, "gain": 0.12, "fadeOut": 2},
+ {"s": "haunted_orchestra", "at": "Safed kurta", "after": 70, "off": -10.2, "from": 11.71, "dur": 11.6, "gain": 0.24, "fadeIn": 3, "fadeOut": 1.2},
+ {"s": "terror_transition", "at": "Safed kurta", "after": 70, "hitAt": true, "from": 6.3, "gain": 0.22, "fadeIn": 0.8, "fadeOut": 1.5},
+ {"s": "hit_drum", "at": "Safed kurta", "after": 70, "hitAt": true, "gain": 0.85},
+ {"s": "sm_dark_bed", "at": "Tune lift", "from": 20, "dur": 9, "gain": 0.19, "fadeIn": 2, "fadeOut": 3}
+]

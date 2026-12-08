@@ -1,0 +1,11 @@
+[
+ {"s": "sm_dark_bed", "at": 0.2, "from": 0, "dur": 19, "gain": 0.28, "fadeIn": 1.4, "fadeOut": 3},
+ {"s": "sm_dark_bed", "at": "Raat teen baje", "after": 20, "from": 18, "dur": 16, "gain": 0.25, "fadeIn": 2, "fadeOut": 2.5},
+ {"s": "radio_static", "at": "Raat teen baje", "after": 20, "off": -0.25, "dur": 1.0, "gain": 0.12, "fadeIn": 0.1, "fadeOut": 0.5},
+ {"s": "radio_static", "at": "Wo main galle", "off": -0.25, "dur": 0.9, "gain": 0.12, "fadeIn": 0.1, "fadeOut": 0.5},
+ {"s": "haunted_orchestra", "at": "paas aata", "off": -9.6, "from": 12.31, "dur": 11, "gain": 0.24, "fadeIn": 3, "fadeOut": 1.2},
+ {"s": "terror_transition", "at": "paas aata", "hitAt": true, "from": 6.3, "gain": 0.22, "fadeIn": 0.8, "fadeOut": 1.5},
+ {"s": "hit_drum", "at": "paas aata", "hitAt": true, "gain": 0.85},
+ {"s": "sm_dark_bed", "at": "Aur honth", "from": 20, "dur": 15, "gain": 0.19, "fadeIn": 2, "fadeOut": 3},
+ {"s": "zombie_gasp", "at": "Bahut dheemi", "off": 1.9, "hitAt": true, "gain": 0.14}
+]

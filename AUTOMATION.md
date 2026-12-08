@@ -71,6 +71,9 @@ The `speed` parameter is ignored by this voice; pace is fixed afterwards with `t
    narrator pauses), ending in `. ? ! ,`. `*Stars*` make a word red (names, the impossible detail, the twist).
    `python3 $SK/scripts/words.py script.txt words.json --audio vo.wav --tail 1.5` — it prints each line's time; compare with the
    voice (`ffmpeg -i vo.wav -af silencedetect=noise=-38dB:d=0.25 -f null -`) and join/split lines until the boundaries match.
+   Word-exact alternative (used 2026-12-08, better): Speko `audio_transcribe` (language hi, `word_timestamps: true`) on the raw voice URL right after
+   synthesis, write one `start_ms end_ms` line per script word to `stt.txt` (fix count differences by hand, no stand-alone "—" in script.txt), then
+   `python3 <repo>/pipeline/cinema/stt_words.py raw.wav stt.txt script.txt vo.wav words.json`.
 3. **story.js** (shape of the channel example): cast constants with a NEW look per story (`fit`, `hs`, colours, extras — never
    reuse the last lead), sets (`KAMRA`, `GAON`, hospital sets, or a new cached `LAY` set), scene functions `S.name = (c,t,a,b)`,
    `SHOTS`, `scoreSound(k)`. Every moment cued with `at('spoken words', a)`. Rules that matter most:
@@ -102,9 +105,13 @@ The `speed` parameter is ignored by this voice; pace is fixed afterwards with `t
    frames in a row for every walk-in, sit-down, fall, turn or grab, the scare and the end card. LOOK at them (Read tool) and
    check: every sitting person reads as sitting; hands reach what they touch; nobody floats or hides behind props; nothing cut by
    the frame edge; no text over faces; title fits; end card clean. Fix and re-check until it is right.
-7. Render: `python3 $SK/scripts/page.py render page.html v.mp4` (run in the background and poll), then
+   9:16 close-ups need `face(...)` scale 3–4 (2–2.5 shows half the body); scare faces 6–7 with `smGrin`. Fade people with `fadeDraw`, never with
+   `c.filter`/`globalAlpha` around an actor.
+7. Level the voice first (the TTS starts at a whisper, up to 14 dB quieter than its end), and use `vol.wav` instead of `vo.wav` in the mix:
+   `ffmpeg -y -i vo.wav -af "dynaudnorm=f=400:g=21:p=0.7:m=3.5:r=0.12,alimiter=limit=0.8:level=0,aresample=48000" -ac 1 vol.wav`
+   Render: `python3 $SK/scripts/page.py render page.html v.mp4` (run in the background and poll), then
    `python3 $SK/scripts/page.py fx page.html fx.wav` and
-   `python3 ../sfxmix.py v.mp4 vo.wav fx.wav words.json sound.json ../sfx out.mp4` (NOT the skill's mix.sh: it lets the
+   `python3 ../sfxmix.py v.mp4 vol.wav fx.wav words.json sound.json ../sfx out.mp4` (NOT the skill's mix.sh: it lets the
    background drown the voice). Read its level table: the background must stay ~12 dB or more under the voice everywhere except
    the scare, and the first seconds very quiet behind the voice; if a row says "background too loud" outside the scare, lower
    that cue's gain (or `--fxgain`) and rerun. Verify: duration ≈ voice + tail, 1080x1920, final ≈ −14 LUFS, true peak < −0.5 dBFS.

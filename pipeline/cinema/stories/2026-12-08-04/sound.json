@@ -1,0 +1,9 @@
+[
+ {"s": "sm_dark_bed", "at": 0.2, "from": 0, "dur": 31, "gain": 0.28, "fadeIn": 1.4, "fadeOut": 3},
+ {"s": "horror_swish", "at": "mujhse pehle", "off": 0.25, "hitAt": true, "gain": 0.2},
+ {"s": "haunted_orchestra", "at": "muskuraya", "off": -21.0, "from": 0.91, "dur": 22.4, "gain": 0.24, "fadeIn": 3, "fadeOut": 1.2},
+ {"s": "terror_transition", "at": "muskuraya", "hitAt": true, "from": 6.3, "gain": 0.22, "fadeIn": 0.8, "fadeOut": 1.5},
+ {"s": "hit_drum", "at": "muskuraya", "hitAt": true, "gain": 0.85},
+ {"s": "sm_dark_bed", "at": "Daadi daudte", "from": 20, "dur": 22, "gain": 0.2, "fadeIn": 2, "fadeOut": 3},
+ {"s": "zombie_gasp", "at": "dupatte ke neeche", "off": 1.6, "hitAt": true, "gain": 0.16}
+]

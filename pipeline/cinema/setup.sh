@@ -26,7 +26,7 @@ if [ ! -f "$C/sk/scripts/page.py" ]; then
   rm -rf "$C/sk" && cp -r "$SKD" "$C/sk"
 fi
 python3 -c "import playwright" 2>/dev/null || pip install -q --break-system-packages playwright
-python3 -c "import PIL, numpy" 2>/dev/null || pip install -q --break-system-packages pillow numpy
+python3 -c "import PIL, numpy, soundfile" 2>/dev/null || pip install -q --break-system-packages pillow numpy soundfile
 [ -f "$C/sfx/sm_dark_bed.mp3" ] && [ -f "$C/sfx/sm_tension_bed.mp3" ] || python3 "$REPO/pipeline/cinema/own_sfx.py" "$C/sfx"
 which ffmpeg >/dev/null
 ( [ -x /usr/bin/google-chrome ] || [ -x /usr/bin/chromium ] ) || { echo "no Chrome found"; exit 3; }
