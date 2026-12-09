@@ -1,0 +1,9 @@
+[
+ {"s": "sm_dark_bed", "at": 0.2, "from": 0, "dur": 19.5, "gain": 0.28, "fadeIn": 1.4, "fadeOut": 3},
+ {"s": "wolf_howl", "at": "Main aur", "off": 0.2, "gain": 0.1, "fadeIn": 0.3, "fadeOut": 3, "pan": 0.4},
+ {"s": "graveyard_wind", "at": "Main aur", "off": -0.3, "dur": 11, "gain": 0.1, "fadeIn": 1.5, "fadeOut": 3},
+ {"s": "haunted_orchestra", "at": "mude", "off": -21.91, "from": 0, "dur": 23.2, "gain": 0.22, "fadeIn": 3, "fadeOut": 1.2},
+ {"s": "terror_transition", "at": "mude", "hitAt": true, "from": 6.3, "gain": 0.22, "fadeIn": 0.8, "fadeOut": 1.5},
+ {"s": "hit_drum", "at": "mude", "hitAt": true, "gain": 0.85},
+ {"s": "sm_dark_bed", "at": "Bees saal pehle", "off": -0.4, "from": 18, "dur": 15, "gain": 0.2, "fadeIn": 2, "fadeOut": 2.5}
+]

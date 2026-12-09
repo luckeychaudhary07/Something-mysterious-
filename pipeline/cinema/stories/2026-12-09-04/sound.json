@@ -1,0 +1,10 @@
+[
+ {"s": "sm_dark_bed", "at": 0.2, "from": 0, "dur": 16, "gain": 0.27, "fadeIn": 1.4, "fadeOut": 3},
+ {"s": "graveyard_wind", "at": "Office ke", "off": -0.3, "dur": 3.6, "gain": 0.08, "fadeIn": 1.0, "fadeOut": 1.6},
+ {"s": "haunted_orchestra", "at": "aankh", "after": 38, "off": -21.91, "from": 4, "dur": 19.0, "gain": 0.22, "fadeIn": 3, "fadeOut": 1.0},
+ {"s": "terror_transition", "at": "aankh", "after": 38, "hitAt": true, "from": 6.3, "gain": 0.22, "fadeIn": 0.8, "fadeOut": 1.5},
+ {"s": "hit_drum", "at": "aankh", "after": 38, "hitAt": true, "gain": 0.85},
+ {"s": "sm_dark_bed", "at": "Maine reception", "off": -0.4, "from": 18, "dur": 20, "gain": 0.21, "fadeIn": 2, "fadeOut": 3},
+ {"s": "sm_tension_bed", "at": "register", "off": -0.4, "from": 20, "dur": 12, "gain": 0.18, "fadeIn": 2, "fadeOut": 2.5},
+ {"s": "zombie_gasp", "at": "aayi", "after": 80, "off": 0.5, "hitAt": true, "gain": 0.16}
+]

@@ -1,0 +1,9 @@
+[
+ {"s": "sm_dark_bed", "at": 0.2, "from": 0, "dur": 9.5, "gain": 0.26, "fadeIn": 1.4, "fadeOut": 2.5},
+ {"s": "sm_dark_bed", "at": "Guard ne", "off": -0.3, "from": 10, "dur": 15, "gain": 0.24, "fadeIn": 1.5, "fadeOut": 3},
+ {"s": "haunted_orchestra", "at": "bhaiya", "off": -21.91, "from": 0, "dur": 23.0, "gain": 0.22, "fadeIn": 3, "fadeOut": 1.0},
+ {"s": "horror_swish", "at": "Gend waapas", "off": 0.75, "hitAt": true, "gain": 0.2},
+ {"s": "terror_transition", "at": "bhaiya", "hitAt": true, "from": 6.3, "gain": 0.22, "fadeIn": 0.8, "fadeOut": 1.5},
+ {"s": "hit_drum", "at": "bhaiya", "hitAt": true, "gain": 0.85},
+ {"s": "sm_dark_bed", "at": "Tum uski", "off": -0.5, "from": 24, "dur": 9, "gain": 0.16, "fadeIn": 1.2, "fadeOut": 4}
+]
