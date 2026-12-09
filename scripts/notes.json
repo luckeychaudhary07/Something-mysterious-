@@ -1,3 +1,4 @@
 {
- "note": "2026-12-08 is complete: Instagram 19:00-19:30 (4), YouTube 19:00-19:20 (3). CCTV and mirror shorts wait in youtube_queue.json for 12-09."
+ "note": "2026-12-09 is complete: Instagram 19:00-19:30 (school, Nani voice note, balcony, hotel), YouTube 19:00 CCTV, 19:10 mirror, 19:20 school. Nani voice note, balcony and hotel wait in youtube_queue.json for 12-10. Buffer upload_asset needs extra connector permission (refused 12-09); create_post with assets [{video: {url, metadata: {title}}}] still works.",
+ "backlog_left": "backlog-001.md #13-#21 (9 scripts)"
 }
