@@ -1,4 +1,7 @@
 {
- "note": "2026-12-09 is complete: Instagram 19:00-19:30 (school, Nani voice note, balcony, hotel), YouTube 19:00 CCTV, 19:10 mirror, 19:20 school. Nani voice note, balcony and hotel wait in youtube_queue.json for 12-10. Buffer upload_asset needs extra connector permission (refused 12-09); create_post with assets [{video: {url, metadata: {title}}}] still works.",
- "backlog_left": "backlog-001.md #13-#21 (9 scripts)"
+  "note": "2026-12-09 is complete: Instagram 19:00-19:30 (school, Nani voice note, balcony, hotel), YouTube 19:00 CCTV, 19:10 mirror, 19:20 school. Nani voice note, balcony and hotel wait in youtube_queue.json for 12-10. Buffer upload_asset needs extra connector permission (refused 12-09); create_post with assets [{video: {url, metadata: {title}}}] still works.",
+  "backlog_left": "backlog-001.md #13-#21 (9 scripts)",
+  "log": [
+    "2026-12-09: YouTube daily cap hit (2 posts sent natively outside Buffer + mirror). CCTV(6b18d20c94ff6218563a2a9c) errored 'daily limit' and school(6b18d20d03621d50716513be) would have; both moved to 2026-12-10 19:00/19:10 IST. Next run: only 1 free YouTube slot on 12-10 (queue has nani/balcony/hotel). Buffer org id is 6b130227ac328e2006711183 (luckeychaudhary707 account); wrong-account connector gives 403/empty."
+  ]
 }
