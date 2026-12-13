@@ -192,6 +192,22 @@ ones in the earliest free slots and tell the owner which one is missing and why.
 retry once. If the horror-cinema-toon skill cannot be loaded at all, stop and tell the owner (do not fall back to the old style
 silently). End the run with a short Hindi summary: what was scheduled (time + title), Speko balance, any problem.
 
+## 5b. STORY QUALITY — the most important rule (owner's order, 2026-12-13)
+
+The story comes first. **Spend as much time, thinking and Speko/Claude credit as it takes** — the owner explicitly allows it. A weak, rushed or
+repeated story is worse than a late one (but still schedule before 19:00 IST; start the story work first thing).
+- **Maximum fear**: very scary, ghostly, mysterious, with real suspense, thriller and drama, never comic. Every ~5–8 s a new wrong detail or a fresh dread;
+  each part has one unforgettable scare image, ghosts shown first as small details, then in full.
+- **Parts are directly linked**: part N starts exactly where part N−1 stopped (same night/room/moment, the cliffhanger is answered in the first 10 s after a
+  one-line "Pichle part mein..." recap), carries forward every object, rule, wound, clue and promise, and ends on a hook that part N+1 picks up. Plant a clue
+  in early parts that pays off later (e.g. the 5 diyas, the footprints, the dhoti). No part may stand alone or contradict an earlier one; re-read the previous
+  parts' `script_hi.txt` before writing.
+- **Survival thriller with a real happy ending**: stakes rise part by part, the hero is truly in danger, the final part pays everything off with a clever
+  survival and mukti / the ghost's end / Hanuman Chalisa / Ganesh ji's grace.
+- **Process**: write the whole series bible first (every part, clues, twist, ending), then for each part write a full draft, then reread it as a harsh editor
+  (is it scary enough? is it linked? is there a twist? is every line visual and animatable?), rewrite weak spots at least once, only then voice it.
+  Make the contact-sheet and mix checks thorough; remake voice lines or shots that are weak, even if it costs more credit.
+
 ## 6. Writing a new series (when the current one is finished)
 
 Write the bible into `scripts/series-NNN.md` (copy the shape of `series-001.md`): title, hero + cast (reuse nothing from the last series),
