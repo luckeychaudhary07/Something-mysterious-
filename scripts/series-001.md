@@ -2,7 +2,7 @@
 
 Hero **Aman** visits **Daadi**'s village. Rule of the house: only 4 rotis at night. Aman bakes a 5th.
 Cast kept for the whole series (see `AMAN DAADI BAABA KAMLA BALAK PRETA` in `sm.js`).
-Each part is ~100 s, ends on a cliffhanger question card, and all 6 go out over 2 days (3 a day, YouTube only).
+Parts 1+2 went live 2026-12-13 19:55/20:05, part 3 on 2026-12-14 19:00 (Buffer allowed only 2 YouTube posts that day, probably because of a direct YouTube post). Each part is ~100 s, ends on a cliffhanger question card, and all 6 go out over 2 days (3 a day, YouTube only).
 
 | Part | Title | Made | What happens | Cliffhanger / end card |
 |---|---|---|---|---|
