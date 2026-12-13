@@ -26,6 +26,7 @@ The owner (Luckey) speaks Hindi. Any message to him is in short, plain Hindi (De
 | **YouTube limit** | Buffer refuses more than **3 YouTube posts per calendar day**. The owner's rule: whatever does not fit goes to YouTube on the next day(s) — see §4.2 (YouTube queue) |
 | Animation | skill **`anthropic-skills:horror-cinema-toon`**, format **9:16**, plus the channel add-ons `pipeline/cinema/sm.js` |
 | Voice | Speko `audio_synthesize`, Google **Charon**, model `gemini-3.8-flash-lite-tts`, `constraints.allowedProviders.tts: ["google-tts"]`, `intent: {language: "hi", region: "IN", optimizeFor: "accuracy"}` |
+| Character voices | **From 2026-12-14 every speaking character has his OWN voice** (owner's order, so viewers stay engaged): the narrator stays Charon, others from `pipeline/cinema/voices.json` (Daadi = Kore, Baba = Puck pitched down, ghost woman Kamla = Aoede whisper + echo, ghost child = Zephyr pitched up + echo, preta = Puck very low growl). All Speko `audio_synthesize`, google-tts, same model/intent. Built with `pipeline/cinema/mkvo.py` — see §3a. A new series keeps the same voice for the same ROLE and gives each new character a clearly different voice/fx (add them to voices.json) |
 | Voice speed | natural **1.0x**. Only if a short would pass 120 s, use 1.1x. **Never 1.2x.** |
 | AI label | **off** everywhere: YouTube and Instagram `isAiGenerated: false` |
 | End card | `smEnd(...)` from `sm.js`: question, `COMMENT KARO`, red `+ FOLLOW KARO` button, `SOMETHING MYSTERIOUS` — never "subscribe" |
@@ -73,9 +74,29 @@ The `speed` parameter is ignored by this voice; pace is fixed afterwards with `t
 - Reuse a series' cast constants exactly in every part (series 1: `AMAN DAADI BAABA KAMLA BALAK PRETA` in `sm.js`); put each new series'
   cast and props into a new `KIT SERIES N` block of `sm.js`.
 
+## 3a. Multi-character voice-over and ghost voice effects (new, owner's order 2026-12-13)
+
+Write the Devanagari script as a list of **segments**: one segment = one speaker (`NARR` for the narrator, or a character key from `voices.json`),
+each line of dialogue that the story shows in a character's mouth (Daadi's warning, Baba's riddle, the ghost's whisper, the child's call, the preta's growl) is its OWN segment.
+1. For every segment call Speko `audio_synthesize` with that character's `voice` and `instructions` from `voices.json` (+ `model gemini-3.8-flash-lite-tts`,
+   `constraints.allowedProviders.tts ["google-tts"]`, intent hi/IN/accuracy). Save each result with `getvo.py <result file> segNN.wav` (24 kHz wav).
+   Keep the narrator's own sentences long (one segment per paragraph) and only cut out the quoted lines. Keep each `synthesis_id`.
+2. `manifest.json` = `[{"who":"NARR","wav":"seg01.wav"},{"who":"DAADI","wav":"seg02.wav"}, ...]` in story order, then
+   `python3 ../mkvo.py manifest.json ../voices.json raw.wav offsets.json` → `raw.wav` (each character's fx chain applied, levelled, 0.3 s between clips) + `offsets.json`.
+3. Word times: Speko `audio_transcribe` each segment by its `synthesis_id` (language hi, `word_timestamps true`), add the segment's `start` from `offsets.json`
+   to every word time, write all words in order to `stt.txt` (`start_ms end_ms`), then `tighten.py raw.wav 0.5 1.0` and `stt_words.py` exactly as before.
+   (If a segment's word count differs from the script, fix by hand as before.)
+4. The picture must match the voice: when a character speaks, show that character talking (`talk`), and on ghost lines the ghost's face or a dark close-up.
+5. **Ghost voice effects** ("very ghostly" moments: whispering "bhookh... bhookh...", a lori from under the floor, a child laughing or calling "Aman bhaiya", a growl):
+   Speko has no sound-effect generator, so make them from Speko voices: synthesize the short line with the ghost's voice (Aoede/Zephyr/Puck + the `instructions` of
+   that character, or even more extreme: "whispering, trembling, barely audible"), process it with ffmpeg (`aecho`, `asetrate` pitch shift, `areverse` for a backwards
+   whisper, `tremolo`, `lowpass`), export it as `../sfx/gv_<name>.mp3` and cue it in `sound.json` like any library file (gain 0.5–0.9, placed on the visible moment).
+   All other horror sounds (heartbeat, creaks, scrapes, drones, rumble, wind) are made by us in code (`own_sfx.py`, the engine's `HS.*`/`SND.*`; add new generators there).
+   Only own/own-voice sounds and the 14 Mixkit library files — nothing from films, games or other channels.
+
 ## 3. Make each episode (work in `/home/claude/cinema/dNN/`, NN = 01..03)
 
-1. **Voice.** `script_hi.txt` = the code block with `[tags]` removed (Devanagari). Speko voice → save as `raw.wav`.
+1. **Voice.** `script_hi.txt` = the story text (Devanagari, no `[tags]`). **Multi-character: follow §3a** (narrator + a separate voice per character). Single voice only for a story with no dialogue. Result → `raw.wav`.
    `python3 ../tighten.py raw.wav 0.5 1.0` → `vo.wav` + `vo.mp3` (pauses ≤ 0.5 s, speed 1.0; if > 120 s rerun with `1.1`).
 2. **Captions.** `script.txt` = the same story in **Hinglish** (Roman letters), **one spoken phrase per line** (split wherever the
    narrator pauses), ending in `. ? ! ,`. `*Stars*` make a word red (names, the impossible detail, the twist).

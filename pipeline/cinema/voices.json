@@ -1,0 +1,9 @@
+{
+ "_doc": "One voice per character (owner, 2026-12-13). All Speko audio_synthesize, model gemini-3.8-flash-lite-tts, constraints.allowedProviders.tts [google-tts], intent {language hi, region IN, optimizeFor accuracy}. 'fx' is an ffmpeg -af chain applied by mkvo.py after synthesis. New series: keep the SAME voice for the same role, give every new character a clearly different voice+fx.",
+ "NARR":  {"voice": "Charon", "instructions": "Hindi horror-movie trailer narrator: deep, dark, suspenseful and gripping, steady brisk pace, tense hush on scary lines.", "fx": ""},
+ "DAADI": {"voice": "Kore",   "instructions": "An old, frail village grandmother: hoarse, trembling, slow and fearful, dropping to a scared whisper on the last words.", "fx": "highpass=f=120,aecho=0.6:0.3:35:0.12"},
+ "BAABA": {"voice": "Puck",   "instructions": "A very old, raspy hukka baba: slow, low, gravelly and mysterious, long pauses, as if he knows terrible secrets.", "fx": "asetrate=24000*0.86,aresample=24000,atempo=1.1628,lowpass=f=4200"},
+ "KAMLA": {"voice": "Aoede",  "instructions": "A ghost woman: a cold, hollow, breathy whisper with a hint of a sob, slow and chilling, as if speaking from far underground.", "fx": "asetrate=24000*0.94,aresample=24000,atempo=1.0638,aecho=0.8:0.7:90|180:0.45|0.3,highpass=f=150"},
+ "BALAK": {"voice": "Zephyr", "instructions": "A small ghost child: thin, high, innocent, flat and eerie, sing-song, slightly too calm.", "fx": "asetrate=24000*1.12,aresample=24000,atempo=0.8929,aecho=0.7:0.6:70|140:0.4|0.25"},
+ "PRETA": {"voice": "Puck",   "instructions": "A monstrous preta: a deep, growling, rasping voice, slow, menacing, barely human.", "fx": "asetrate=24000*0.74,aresample=24000,atempo=1.3514,aecho=0.8:0.8:120|240:0.5|0.35,acompressor=threshold=-18dB:ratio=6"}
+}
