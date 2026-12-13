@@ -5,7 +5,7 @@ frightening ghost (chudail, backwards feet, the 5th roti, a voice from under the
 outside, a preta on the peepal, Baba who comes to smoke the hukka ...), told in **5–6 episodes** (parts). Every series has a
 **HAPPY ENDING** in its last part: the hero escapes AND the ghost gets *mukti*, or is killed, or is driven off by the **Hanuman Chalisa**,
 or **Ganesh ji's grace** saves him (use one or more). The horror stays strong all the way; the relief comes only in the final part.
-Each run makes **3 new episodes** and schedules them on **YouTube Shorts ONLY (NOT Instagram)** at **7:00, 7:10 and 7:20 PM IST**
+Each run makes **3 new episodes** and schedules them on **YouTube Shorts AND Instagram Reels** (owner, 2026-12-13: both platforms again) at **7:00, 7:10 and 7:20 PM IST**
 of the same day, through Buffer. A 6-part series therefore takes 2 days (parts 1–3, then 4–6); a 5-part series: 3 + 2, and the
 next series' part 1 fills the 3rd slot. Style: **Horror Cinema Toon** (since 2026-12-08). The **sound is much louder and richer
 than before** (§3 step 7). Quality comes first: take as long as needed, but every episode must be scheduled before 7:00 PM IST.
@@ -20,14 +20,14 @@ The owner (Luckey) speaks Hindi. Any message to him is in short, plain Hindi (De
 |---|---|
 | Buffer organization | `6b130227ac328e2006711183` ("My organization") |
 | YouTube channel ("something mysterious") | `6b15ceed5ead0a865d38b127` |
-| Instagram ("something_mysterious21") | `6b15ced05ead0a865d38af5d` — **NOT USED any more (owner, 2026-12-13: YouTube only)** |
+| Instagram ("something_mysterious21") | `6b15ced05ead0a865d38af5d` — used again (owner, 2026-12-13: both platforms) |
 | NEVER post to | `6b15cf595ead0a865d38bf66` (luckey_techlab) |
-| Slots (Asia/Kolkata) | 19:00, 19:10, 19:20 on YouTube only |
+| Slots (Asia/Kolkata) | 19:00, 19:10, 19:20 on YouTube AND Instagram |
 | **YouTube limit** | Buffer refuses more than **3 YouTube posts per calendar day**. The owner's rule: whatever does not fit goes to YouTube on the next day(s) — see §4.2 (YouTube queue) |
 | Animation | skill **`anthropic-skills:horror-cinema-toon`**, format **9:16**, plus the channel add-ons `pipeline/cinema/sm.js` |
 | Voice | Speko `audio_synthesize`, Google **Charon**, model `gemini-3.8-flash-lite-tts`, `constraints.allowedProviders.tts: ["google-tts"]`, `intent: {language: "hi", region: "IN", optimizeFor: "accuracy"}` |
 | Voice speed | natural **1.0x**. Only if a short would pass 120 s, use 1.1x. **Never 1.2x.** |
-| AI label | **off**: YouTube `isAiGenerated: false` |
+| AI label | **off** everywhere: YouTube and Instagram `isAiGenerated: false` |
 | End card | `smEnd(...)` from `sm.js`: question, `COMMENT KARO`, red `+ FOLLOW KARO` button, `SOMETHING MYSTERIOUS` — never "subscribe" |
 | Captions in video | **Hinglish** (Roman letters), word by word, `*red*` scary words |
 | Sounds | **Horror, not noisy** (owner, 2026-12-07: the background was too noisy, esp. at the start). Only monetization-safe audio: (1) the channel's OWN beds made in code by `pipeline/cinema/own_sfx.py` (`sm_dark_bed`, `sm_tension_bed`); (2) the 14 **Mixkit** sounds of the owner's SFX library (artifact `81289409-771d-4f3c-a885-f4542b9342db`; Mixkit Free License: commercial/monetized YouTube allowed, no credit); (3) the engine's synth sounds. **Never** `dark_opener` (a Pixabay music track — Pixabay tracks can carry Content ID claims), never clips from myinstants or other soundboards, games (Granny etc.), films or channels. Cue them in `sound.json`, mix with `sfxmix.py` (voice on top, beds ducked, −14 LUFS). Never commit library mp3s to git |
@@ -132,7 +132,7 @@ The `speed` parameter is ignored by this voice; pace is fixed afterwards with `t
 8. Copy `story.js`, `sound.json`, `script.txt`, `script_hi.txt` to `pipeline/cinema/stories/<date>-NN/` (so the next runs can learn from it).
    Generic new drawing pieces (sets, props, poses) go into `pipeline/cinema/sm.js` so the kit keeps growing.
 
-## 4. Upload + schedule (YouTube only)
+## 4. Upload + schedule (YouTube + Instagram)
 
 1. Copy each `out.mp4` to `videos/<YYYY-MM-DD>/NN-<slug>.mp4`, commit, push (`git -c push.negotiate=true push origin main`).
    Public URL: `https://raw.githubusercontent.com/luckeychaudhary07/Something-mysterious-/main/videos/<date>/<file>.mp4`
@@ -142,10 +142,12 @@ The `speed` parameter is ignored by this voice; pace is fixed afterwards with `t
    `3 − used`, at the first times among 19:00 / 19:10 / 19:20 that are not taken. Give them to the new episodes in series order.
    Anything that does not fit goes to the next day's slots (at the same times) in the same order — never post a later part before an earlier one.
    If Buffer says the daily limit is reached, move that episode to the next day with `edit_post` and tell the owner.
-   Each post: `create_post` (channel = the YouTube channel only) with `schedulingType: automatic`, `mode: customScheduled`, `dueAt: <date>T19:N0:00+05:30`:
+   **Instagram** (`6b15ced05ead0a865d38af5d`) has no such cap: schedule every episode on it at the same slot as its YouTube post (if a slot is already past, use the next free minute). If YouTube had to postpone an episode, still post the Instagram reel as planned (it may go out earlier than the YouTube one).
+   Each YouTube post: `create_post` (YouTube channel) with `schedulingType: automatic`, `mode: customScheduled`, `dueAt: <date>T19:N0:00+05:30`:
    - `metadata.youtube = { type: "short", title, categoryId: "24", madeForKids: false, isAiGenerated: false, privacy: "public", notifySubscribers: true }`
    - `assets: [{ video: { url, metadata: { title } } }]`
-3. Text (Hinglish, last hashtag `#shorts`):
+   Each Instagram post: same text and video, `metadata.instagram = { type: "reel", shouldShareToFeed: true, isAiGenerated: false }`.
+3. Text (Hinglish; last hashtag `#shorts` on YouTube, `#horrorreels` on Instagram):
    ```
    <hook line in Hinglish> 😨
 
