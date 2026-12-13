@@ -12,6 +12,8 @@ mkdir -p "$C"
 ln -sfn "$REPO/pipeline/cinema/sm.js" "$C/sm.js"
 ln -sfn "$REPO/pipeline/tools/tighten.py" "$C/tighten.py"
 ln -sfn "$REPO/pipeline/cinema/sfxmix.py" "$C/sfxmix.py"
+ln -sfn "$REPO/pipeline/cinema/loud.py" "$C/loud.py"
+ln -sfn "$REPO/pipeline/cinema/fin2.sh" "$C/fin2.sh"
 mkdir -p "$C/sfx"
 if [ ! -f "$C/sk/scripts/page.py" ]; then
   SKD="${SKILL_DIR:-}"

@@ -1,0 +1,109 @@
+[
+ {
+  "s": "sm_dark_bed",
+  "at": 0.2,
+  "from": 0,
+  "dur": 34,
+  "gain": 0.58,
+  "fadeIn": 2.6,
+  "fadeOut": 3
+ },
+ {
+  "s": "graveyard_wind",
+  "at": "Pehli baar",
+  "off": 0,
+  "from": 0,
+  "dur": 11,
+  "gain": 0.24,
+  "fadeIn": 1.5,
+  "fadeOut": 2
+ },
+ {
+  "s": "haunted_orchestra",
+  "at": "Raat ke do",
+  "off": -1,
+  "from": 0,
+  "dur": 30,
+  "gain": 0.44,
+  "fadeIn": 3,
+  "fadeOut": 3
+ },
+ {
+  "s": "horror_swish",
+  "at": "Chulhe ke paas",
+  "off": 0.0,
+  "gain": 0.36
+ },
+ {
+  "s": "zombie_gasp",
+  "at": "Peeth meri",
+  "off": 0.4,
+  "gain": 0.34
+ },
+ {
+  "s": "sm_tension_bed",
+  "at": "Phir meri",
+  "off": -0.2,
+  "from": 0,
+  "dur": 18,
+  "gain": 0.54,
+  "fadeIn": 3,
+  "fadeOut": 0.3
+ },
+ {
+  "s": "radio_static",
+  "at": "Aur uski",
+  "off": -0.4,
+  "dur": 1.6,
+  "gain": 0.14,
+  "fadeIn": 0.3,
+  "fadeOut": 0.8
+ },
+ {
+  "s": "terror_transition",
+  "at": "chehra",
+  "hitAt": true,
+  "from": 6.3,
+  "gain": 0.42,
+  "fadeIn": 0.8,
+  "fadeOut": 1.5
+ },
+ {
+  "s": "hit_drum",
+  "at": "chehra",
+  "hitAt": true,
+  "gain": 1.0
+ },
+ {
+  "s": "monster_laugh",
+  "at": "Woh muskurayi",
+  "off": 1.4,
+  "gain": 0.2
+ },
+ {
+  "s": "wolf_howl",
+  "at": "Main cheekhta",
+  "off": 0.6,
+  "gain": 0.31
+ },
+ {
+  "s": "sm_dark_bed",
+  "at": "Dadi jaag",
+  "off": 0,
+  "from": 12,
+  "dur": 14,
+  "gain": 0.48,
+  "fadeIn": 2,
+  "fadeOut": 2
+ },
+ {
+  "s": "haunted_orchestra",
+  "at": "Ab woh",
+  "off": -0.5,
+  "from": 0,
+  "dur": 14,
+  "gain": 0.44,
+  "fadeIn": 2,
+  "fadeOut": 4
+ }
+]

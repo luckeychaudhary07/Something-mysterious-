@@ -89,3 +89,125 @@ function benchRow(c, x, y, s, t, kids, o = {}) { const w = o.w || 620; tf(c, x, 
 const torch = (c, x, y, r) => tf(c, x, y, 1, r, (c) => { ink(c, RR(-30, -9, 54, 18, 5), '#39404e', 4); ink(c, SV('M22-11L44-18L44 18L22 11Z'), '#d8b040', 4); ink(c, EL(45, 0, 5, 17), '#fffbe0', 3); });
 // a pleated curtain between x0 and x1 (u 1 = closed, 0 = pulled to the left side)
 function curtainS(c, t, x0, x1, y0, y1, u, col = '#5a7a6a', kn = 0) { const w = lerp(120, x1 - x0, u), n = 11; for (let i = 0; i < n; i++) { const a = x0 + w * i / n, b = x0 + w * (i + 1) / n + 2, sw = Math.sin(t * 1.1 + i * 0.6) * 6 + kn * Math.sin(i * 2 + t * 50) * 10; ink(c, SV(`M${a} ${y0}L${b} ${y0}L${b + sw} ${y1}Q${(a + b) / 2 + sw} ${y1 + 16} ${a + sw} ${y1}Z`), i % 2 ? col : mix(col, '#0a1020', 0.18), 4.5, (c) => { c.fillStyle = 'rgba(255,255,255,0.06)'; c.fillRect(a + (b - a) * 0.6, y0, (b - a) * 0.25, y1 - y0); }); } }
+
+// ============ KIT SERIES 1 "PAANCHVI ROTI" 2026-12-13 ============
+// cast (kept for the whole series)
+const AMAN = { fit: 'civil', sleeve: 1, top: '#3f86b8', bottom: '#2e3a52', skin: '#c88a5c', hair: '#1c1416', hs: 'short', seed: 31, shoe: '#2a2a2a' };
+const DAADI = { fit: 'saree', top: '#9a6a4a', bottom: '#e8e2d2', border: '#8a3a3a', skin: '#b87c54', hair: '#e6e6ea', hs: 'bun', fem: 1, wr: 1, pallu: 1, seed: 32, shoe: '#6a4228' };
+const BAABA = { fit: 'kurta', top: '#e2762a', bottom: '#e2762a', skin: '#a86c44', hair: '#cfcac0', hs: 'long', beard: 1, wr: 1, seed: 33 };
+const KAMLA = { fit: 'saree', top: '#e9ece8', bottom: '#dfe4e6', border: '#c9d0cc', skin: '#b4c0b2', hair: '#0e0b12', hs: 'long', fem: 1, seed: 34, shoe: '#b4c0b2', blink: false, iris: '#f2f6f0' };
+const BALAK = { fit: 'kurta', top: '#d8d4c6', bottom: '#a8a496', skin: '#aab5a8', hair: '#101015', hs: 'short', seed: 35, hds: 1.16, blink: false, iris: '#f2f6f0' };
+const PRETA = { fit: 'kurta', top: '#aab5a8', bottom: '#e9e6da', skin: '#aab5a8', hair: '#101015', hs: 'long', beard: 1, wr: 1, seed: 36, blink: false, iris: '#f2f6f0', bags: 1, shoe: '#aab5a8' };
+// village kitchen wall + floor (shelf line y 330, floor y 826)
+function rasoiArt(c) {
+  c.fillStyle = lg(c, 0, Y0, 0, 826, [[0, '#2e1f1c'], [1, '#6a4634']]); c.fillRect(X0, Y0, X1 - X0, 1260);
+  const r = rng('rs'); for (let i = 0; i < 18; i++) { c.fillStyle = `rgba(20,8,6,${0.06 + r() * 0.1})`; c.fill(EL(X0 + r() * (X1 - X0), Y0 + r() * 1000, 50 + r() * 110, 24 + r() * 60)); }
+  ink(c, RR(1160, 110, 220, 270, 6), '#0a1030', 7, (c) => { c.fillStyle = lg(c, 0, 110, 0, 380, [[0, '#0a1030'], [1, '#2c3a76']]); c.fillRect(1160, 110, 220, 270); c.fillStyle = '#eee6cc'; c.fill(EL(1290, 190, 28)); });
+  c.strokeStyle = INK; c.lineWidth = 7; for (const x of [1215, 1270, 1325]) { c.beginPath(); c.moveTo(x, 110); c.lineTo(x, 380); c.stroke(); }
+  ink(c, RR(540, 330, 440, 20, 4), '#4a2e22', 5);
+  for (const [x, h, w] of [[590, 120, 70], [700, 90, 80], [820, 140, 64], [910, 100, 56]]) ink(c, SV(`M${x} 330L${x + w} 330Q${x + w + 10} ${330 - h * 0.6} ${x + w * 0.8} ${330 - h}L${x + w * 0.2} ${330 - h}Q${x - 10} ${330 - h * 0.6} ${x} 330Z`), '#b8863a', 4.5, (c) => { c.fillStyle = 'rgba(255,240,180,0.35)'; c.fillRect(x + w * 0.2, 330 - h + 8, 8, h - 20); });
+  ink(c, RR(X0, 800, X1 - X0, 28, 0), '#3a261c', 5);
+  floorArt(c, 826, '#5a4030', '#1a100c', 'rgba(0,0,0,0.2)');
+}
+// room with a charpai-height wooden floor (for the cellar episode) and a small window
+function kothiArt(c) {
+  c.fillStyle = lg(c, 0, Y0, 0, 826, [[0, '#222438'], [1, '#54506e']]); c.fillRect(X0, Y0, X1 - X0, 1260);
+  const r = rng('kt'); for (let i = 0; i < 14; i++) { c.fillStyle = `rgba(10,8,30,${0.06 + r() * 0.1})`; c.fill(EL(X0 + r() * (X1 - X0), Y0 + r() * 1000, 60 + r() * 120, 30 + r() * 60)); }
+  ink(c, RR(1130, 90, 240, 300, 6), '#0a1030', 7, (c) => { c.fillStyle = lg(c, 0, 90, 0, 390, [[0, '#0a1030'], [1, '#34427a']]); c.fillRect(1130, 90, 240, 300); c.fillStyle = '#eee6cc'; c.fill(EL(1250, 180, 30)); });
+  c.strokeStyle = INK; c.lineWidth = 7; c.beginPath(); c.moveTo(1250, 90); c.lineTo(1250, 390); c.moveTo(1130, 240); c.lineTo(1370, 240); c.stroke();
+  ink(c, RR(X0, 800, X1 - X0, 26, 0), '#34304a', 5);
+  floorArt(c, 826, '#6a5040', '#1c1410', 'rgba(0,0,0,0.25)');
+}
+// clay chulha with fire; o.fire 0..1, o.tava
+function chulha(c, x, y, s, t, o = {}) {
+  tf(c, x, y, s, 0, (c) => {
+    c.fillStyle = 'rgba(0,0,0,0.35)'; c.fill(EL(0, 8, 230, 18));
+    ink(c, SV('M-210 0Q-200-120-120-170L120-170Q200-120 210 0Z'), '#8f5f40', 6, (c) => { c.fillStyle = 'rgba(0,0,0,0.18)'; c.fill(SV('M-210 0Q-200-120-120-170L-60-170Q-120-90-110 0Z')); });
+    ink(c, EL(0, -170, 120, 26), '#1a0e0a', 5);
+    const f = o.fire == null ? 1 : o.fire;
+    if (f > 0) { glow(c, 0, -190, 480, 'rgba(255,150,50,0.55)', f * (0.85 + 0.15 * FL(t * 8))); for (let i = 0; i < 4; i++) { const q = -60 + i * 40, h = (50 + (i % 2) * 24) * f + FL(t * 9 + i) * 10; ink(c, SV(`M${q - 20} -176C${q - 16} ${-176 - h * 0.6} ${q} ${-176 - h} ${q} ${-176 - h}C${q + 6} ${-176 - h * 0.6} ${q + 22} ${-176 - h * 0.3} ${q + 20} -176Z`), i % 2 ? '#ffb030' : '#ff7a20', 3); } }
+    if (o.tava) ink(c, EL(0, -188, 150, 20), '#2a2a30', 5);
+  });
+}
+// thaali with n rotis (o.last: the top roti glows a little warmer, o.cloth covers it)
+function thaali(c, x, y, s, n, t, o = {}) {
+  tf(c, x, y, s, 0, (c) => {
+    ink(c, EL(0, 0, 200, 56), '#b9bcc0', 6, (c) => { c.fillStyle = 'rgba(255,255,255,0.25)'; c.fill(EL(-40, -14, 110, 20)); });
+    ink(c, EL(0, -4, 170, 40), '#d6d9dd', 3);
+    for (let i = 0; i < n; i++) { const py = -10 - i * 13 + (i % 2) * 3, px = (i % 2 ? 8 : -8); const col = o.last && i === n - 1 ? '#f4d896' : '#e2bd7a'; ink(c, EL(px, py, 82, 24), col, 4, (c) => { c.fillStyle = 'rgba(140,80,30,0.4)'; for (const q of [-34, 6, 38]) c.fill(EL(px + q, py + (q > 0 ? 5 : -4), 8, 4)); }); }
+    if (o.cloth) ink(c, SV(`M-160-6Q-70-${60 + n * 12} 0-${46 + n * 12}Q70-${60 + n * 12} 160-6Q70 20 0 12Q-70 20-160-6Z`), '#c8553a', 5, (c) => { c.strokeStyle = 'rgba(255,230,160,0.5)'; c.lineWidth = 4; c.stroke(SV('M-120-8Q0-30 120-8')); });
+  });
+}
+function diya(c, x, y, s, t, lit = 1) {
+  tf(c, x, y, s, 0, (c) => {
+    if (lit) glow(c, 0, -30, 230, 'rgba(255,170,60,0.55)', 0.85 + 0.15 * FL(t * 9 + x));
+    ink(c, SV('M-34-8Q0 28 34-8Q24 26 0 26Q-24 26-34-8Z'), '#c8642c', 4);
+    if (lit) ink(c, SV(`M0 ${-60 + FL(t * 10 + x) * 6}C14 -34 12 -18 0 -12C-12 -18-14 -34 0 ${-60 + FL(t * 10 + x) * 6}Z`), '#ffcf50', 3);
+    else { c.strokeStyle = 'rgba(180,180,190,0.5)'; c.lineWidth = 5; c.lineCap = 'round'; c.beginPath(); c.moveTo(0, -14); c.quadraticCurveTo(10 + Math.sin(t * 2) * 6, -40, -4, -70 - ((t * 40) % 40)); c.stroke(); }
+  });
+}
+// ghost feet seen from the front: toes toward the camera although the body faces away
+function ulteFeet(c, x, y, s, t, o = {}) {
+  tf(c, x, y, s, 0, (c) => {
+    const sk = '#b4c0b2'; c.fillStyle = 'rgba(0,0,0,0.3)'; c.fill(EL(0, 10, 170, 16));
+    for (const q of [-62, 62]) {
+      taper(c, [[q, -340], [q, -40]], [36, 26], sk, 5);
+      ink(c, SV(`M${q - 40} -340L${q + 40} -340L${q + 54} -250L${q - 54} -250Z`), '#dfe4e6', 5);
+      ink(c, SV(`M${q - 32} -44Q${q - 42} 8 ${q - 30} 26Q${q} 36 ${q + 30} 26Q${q + 42} 8 ${q + 32} -44Z`), sk, 5);
+      for (let i = 0; i < 5; i++) ink(c, EL(q - 24 + i * 12, 24 - Math.abs(i - 2) * 2, 7, 6), '#c8d2c6', 3);
+      ink(c, EL(q, -40, 38, 10), '#b02434', 3.5);
+    }
+  });
+}
+// woman sitting by the chulha, seen from behind. o.chew bobs the eating arm, o.hairOnly hides nothing else
+function kamlaBack(c, x, y, s, t, o = {}) {
+  tf(c, x, y, s, 0, (c) => {
+    const ch = o.still ? 0 : Math.sin(t * 9) * 6;
+    c.fillStyle = 'rgba(0,0,0,0.3)'; c.fill(EL(0, 6, 180, 16));
+    ink(c, SV('M-120 0Q-130-150-76-250Q-44-300 0-300Q44-300 76-250Q130-150 120 0Z'), '#e6ebe8', 5, (c) => { c.fillStyle = 'rgba(30,40,80,0.25)'; c.fill(SV('M-140-300L-30-300C-60-180-60-60-40 10L-140 10Z')); c.strokeStyle = 'rgba(30,40,80,0.25)'; c.lineWidth = 4; c.stroke(SV('M20-260Q40-150 30 -10M-10-250Q-20-140-14-10')); });
+    if (!o.noArm) { taper(c, [[78, -250], [138, -190 + ch], [100, -310 + ch]], [26, 20, 16], '#b4c0b2', 5); ink(c, EL(92, -322 + ch, 34, 20), '#e2bd7a', 3.5); }
+    ink(c, SV('M-64-300Q-74-430 0-440Q74-430 64-300Q86-150 60-14Q30 10 0-6Q-30 10-60-14Q-86-150-64-300Z'), '#0e0b12', 5, (c) => { c.strokeStyle = 'rgba(150,160,200,0.3)'; c.lineWidth = 4; c.stroke(SV('M-22-410Q-34-250-26-30M24-410Q36-250 30-30')); });
+    if (o.turn > 0) { const u = Math.min(1, o.turn), cx = Math.cos(u * Math.PI); if (u < 0.5) tf(c, 0, -356, [Math.max(0.07, cx), 1], 0, (c) => ink(c, EL(0, 0, 70, 82), '#0e0b12', 5, (c) => { c.strokeStyle = 'rgba(150,160,200,0.35)'; c.lineWidth = 4; c.stroke(SV('M-30-50Q0-70 30-50')); })); else tf(c, 0, -346, [Math.max(0.07, -cx) * 1.25, 1.25], 0, (c) => blankFace(c, { skin: '#b9c4b8', hair: '#0e0b12' })); }
+  });
+}
+// pale ghost hand coming out of the floor, pointing up (rot 0). forearm goes down.
+function paleHand(c, x, y, s, rot, t, o = {}) {
+  tf(c, x, y, s, rot, (c) => {
+    const sk = o.skin || '#c3ccc0';
+    taper(c, [[0, 340], [0, 70]], [40, 32], sk, 6);
+    ink(c, EL(0, 36, 46, 56), sk, 5);
+    for (const [q, l, a] of [[-30, 72, -0.4], [-11, 96, -0.12], [10, 100, 0.08], [30, 84, 0.32]]) { const ex = q + Math.sin(a) * l, ey = 6 - Math.cos(a) * l + Math.sin(t * 5 + q) * 3; taper(c, [[q, 8], [ex, ey]], [12, 8], sk, 4.5); ink(c, EL(ex, ey - 4, 6, 9), '#2a2226', 0); }
+    taper(c, [[-40, 44], [-76, -4]], [13, 9], sk, 4.5);
+  });
+}
+// footprint sprite: toes at the top (local -y); rot PI makes the print "walk backwards"
+function paon(c, x, y, s, rot, o = {}) {
+  tf(c, x, y, s, rot, (c) => { c.globalAlpha *= o.a == null ? 1 : o.a; c.fillStyle = o.col || 'rgba(70,56,44,0.7)'; c.fill(EL(0, 14, 22, 36)); c.fill(EL(0, -26, 17, 14)); for (let i = 0; i < 4; i++) c.fill(EL(-17 + i * 11.5, -46 + Math.abs(i - 1.5) * 4, 5.5, 7)); });
+}
+// peepal tree (night), big, with a thick branch at y~340 on the right
+function peepalArt(c) {
+  const r = rng('pp'), tr = '#16161e';
+  ink(c, SV('M840 940Q880 740 850 560Q836 430 770 320Q690 230 620 170L680 140Q760 210 826 270Q846 190 906 110L962 130Q932 230 964 306Q1030 230 1110 170L1160 214Q1076 290 1040 390Q1030 580 1070 740Q1090 850 1110 940Z'), tr, 6, (c) => { c.strokeStyle = 'rgba(120,130,170,0.18)'; c.lineWidth = 5; c.stroke(SV('M880 900Q900 700 880 540M960 880Q980 700 960 520M1030 880Q1050 720 1020 560')); });
+  ink(c, SV('M1000 372Q1200 334 1440 346L1444 392Q1200 396 1010 436Z'), tr, 6);
+  for (let i = 0; i < 90; i++) { const a = r() * 6.283, d = Math.sqrt(r()), lx = 960 + Math.cos(a) * (520 * d + 40), ly = 120 + Math.sin(a) * (230 * d) - (a > 3.1416 ? 40 : 0); c.fillStyle = `rgba(${14 + r() * 16},${34 + r() * 40},${40 + r() * 20},0.96)`; c.fill(EL(lx, ly, 34 + r() * 34, 26 + r() * 26)); }
+  c.strokeStyle = '#101018'; c.lineWidth = 6; for (const x of [640, 720, 1200, 1300, 1380]) { c.beginPath(); c.moveTo(x, 200); c.bezierCurveTo(x - 20, 330, x + 20, 460, x - 6, 560 + (x % 3) * 40); c.stroke(); }
+}
+// hookah: base at (0,0) height ~200
+function hukka(c, x, y, s, t, o = {}) {
+  tf(c, x, y, s, 0, (c) => {
+    ink(c, SV('M-60 0Q-84-70-40-110L40-110Q84-70 60 0Z'), '#2f6f9a', 5, (c) => { c.fillStyle = 'rgba(255,255,255,0.25)'; c.fillRect(-40, -90, 10, 80); });
+    ink(c, RR(-14, -230, 28, 130, 6), '#b8863a', 5); ink(c, SV('M-44-230L44-230L30-266L-30-266Z'), '#8a5a34', 5);
+    if (o.glow !== 0) glow(c, 0, -268, 120, 'rgba(255,120,40,0.7)', 0.8 + 0.2 * FL(t * 8));
+    c.strokeStyle = INK; c.lineWidth = 9; c.beginPath(); c.moveTo(48, -70); c.bezierCurveTo(200, -40, 190, 60, 120, 40); c.stroke(); c.strokeStyle = '#b8863a'; c.lineWidth = 4; c.stroke();
+  });
+}
+// a long white cloth: from (x0,y0) to (x1,y1), u 0..1 how much is unrolled, wave amplitude
+function dhotiRibbon(c, x0, y0, x1, y1, u, t, amp = 40, wd = 34) {
+  const n = 28, pts = []; for (let i = 0; i <= n; i++) { const p = i / n * u, nx = lerp(x0, x1, p), ny = lerp(y0, y1, p) + Math.sin(p * 9 + t * 4) * amp * (0.3 + p); pts.push([nx, ny]); }
+  taper(c, pts, [wd, wd * 0.9], '#e9e6da', 5);
+}
+// two glowing red eyes in the dark
+function eyesDark(c, x, y, s, a = 1, t = 0) { if (a <= 0) return; for (const q of [-1, 1]) { glow(c, x + q * 34 * s, y, 70 * s, 'rgba(255,50,40,0.85)', a); c.fillStyle = `rgba(255,230,210,${a})`; c.fill(EL(x + q * 34 * s, y, 7 * s, 5 * s)); } }
+// full ghost woman standing (feet backwards drawn through ulte feet look): reuse chudail()
+const GY = (extra) => [LAY('hsky', 8, (c) => nightSky(c)), LAY('hh1', 5, (c) => hillsA(c, 590, 90, '#1c2446', 'hh1')), LAY('hh2', 3, (c) => hillsA(c, 690, 50, '#131a36', 'hh2'))].concat(extra || []);
+function charpaiB(c, x = 940, y = 950, s = 1.16) { tf(c, x, y, s, 0, (c) => { c.fillStyle = 'rgba(0,0,0,0.35)'; c.fill(EL(0, 6, 350, 16)); ink(c, RR(-366, -300, 40, 300, 10), '#6a4228', 6); ink(c, RR(326, -190, 34, 190, 8), '#6a4228', 6); ink(c, RR(-340, -112, 680, 66, 8), '#8a5a34', 6); ink(c, RR(-330, -156, 660, 52, 18), '#e6dcc8', 5); ink(c, SV('M-318-154Q-330-212-262-214Q-176-216-180-154Z'), '#f4f1e6', 5); ink(c, SV('M120-150Q150-210 230-196Q310-200 326-150L326-96Q220-84 120-100Z'), '#a8465a', 5); }); }

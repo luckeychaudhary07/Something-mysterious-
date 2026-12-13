@@ -1,0 +1,125 @@
+[
+ {
+  "s": "sm_dark_bed",
+  "at": 0.2,
+  "from": 0,
+  "dur": 28,
+  "gain": 0.58,
+  "fadeIn": 2.6,
+  "fadeOut": 3
+ },
+ {
+  "s": "graveyard_wind",
+  "at": "Maine khidki",
+  "off": -0.5,
+  "from": 0,
+  "dur": 11,
+  "gain": 0.24,
+  "fadeIn": 1.5,
+  "fadeOut": 2
+ },
+ {
+  "s": "wolf_howl",
+  "at": "Chaandni mein",
+  "off": 0.3,
+  "gain": 0.28
+ },
+ {
+  "s": "haunted_orchestra",
+  "at": "Aur uske pair",
+  "off": -0.5,
+  "from": 0,
+  "dur": 30,
+  "gain": 0.44,
+  "fadeIn": 3,
+  "fadeOut": 3
+ },
+ {
+  "s": "horror_swish",
+  "at": "Jaise keh",
+  "off": 0.5,
+  "gain": 0.31
+ },
+ {
+  "s": "wolves_forest",
+  "at": "Main torch",
+  "off": -0.2,
+  "from": 0,
+  "dur": 9.5,
+  "gain": 0.26,
+  "fadeIn": 1.5,
+  "fadeOut": 2
+ },
+ {
+  "s": "sm_tension_bed",
+  "at": "Peepal ke upar",
+  "off": -0.2,
+  "from": 0,
+  "dur": 28,
+  "gain": 0.58,
+  "fadeIn": 3,
+  "fadeOut": 0.3
+ },
+ {
+  "s": "radio_static",
+  "at": "Dhoti khulti",
+  "off": -0.2,
+  "dur": 1.6,
+  "gain": 0.13,
+  "fadeIn": 0.3,
+  "fadeOut": 0.8
+ },
+ {
+  "s": "dragon_growl",
+  "at": "Aur upar",
+  "off": 0.4,
+  "gain": 0.25
+ },
+ {
+  "s": "terror_transition",
+  "at": "ulta",
+  "hitAt": true,
+  "from": 6.3,
+  "gain": 0.42,
+  "fadeIn": 0.8,
+  "fadeOut": 1.5
+ },
+ {
+  "s": "hit_drum",
+  "at": "ulta",
+  "hitAt": true,
+  "gain": 1.0
+ },
+ {
+  "s": "zombie_growl",
+  "at": "Aankhen nahi",
+  "off": 0.3,
+  "gain": 0.22
+ },
+ {
+  "s": "sm_dark_bed",
+  "at": "Main torch phenkkar",
+  "off": 0,
+  "from": 10,
+  "dur": 16,
+  "gain": 0.51,
+  "fadeIn": 1.4,
+  "fadeOut": 2
+ },
+ {
+  "s": "trailer_sweep",
+  "at": "Par tabhi",
+  "off": 0.2,
+  "gain": 0.17
+ },
+ {
+  "s": "haunted_orchestra",
+  "at": "Par tabhi",
+  "off": 0,
+  "from": 0,
+  "dur": 16,
+  "gain": 0.44,
+  "fadeIn": 2,
+  "fadeOut": 4
+ }
+]
