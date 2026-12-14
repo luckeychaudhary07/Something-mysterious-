@@ -6,6 +6,10 @@ final twist, from `scripts/backlog-NNN.md`) in the channel's **Horror Cinema Too
 - **3 shorts a day**, scheduled on **YouTube Shorts ONLY — NOT Instagram** (the owner does not want these on Instagram), at **7:00, 7:10 and 7:20 PM IST** through Buffer;
 - every speaking character has his own voice and the sound is the louder horror mix (the owner's later orders, §3 and §3a);
 - if the SERIES automation is switched on too, both share YouTube's limit of 3 posts a day: always count what YouTube already has before scheduling (§4.2).
+- **Every short is AT MOST 50 SECONDS long in total (end card included) and VERY TERRIFYING** (owner, 2026-12-14). Voice ≈ 42–46 s, so **85–95 spoken words**, ~14–18 shots,
+  hook in the first 2 s, a creeping wrong detail every 4–5 s, one cold twist, ONE huge scare, end card ≤ 3 s. Check `ffprobe` on `out.mp4`: duration ≤ 50.0 s; if it is longer, cut words or pauses
+  (tighten.py cap 0.4, or 1.1x at most — never 1.2x) and re-render. Scripts in `backlog-NNN.md` are 170–220 words: **do not use them as they are** — rewrite each one into a 85–95-word version
+  that keeps the premise and the twist and is even scarier (cut the middle, keep the dread), and write the rewritten text into the story folder (`script_hi.txt`).
 Quality comes first: take as long as needed, but every short must be scheduled before 7:00 PM IST.
 
 (Everywhere below, references to "AUTOMATION.md §N" mean the series runbook next to this file; its §3a, §3 step 7 and §5b apply here too.)
@@ -26,7 +30,8 @@ The owner (Luckey) speaks Hindi. Any message to him is in short, plain Hindi (De
 | **YouTube limit** | Buffer refuses more than **3 YouTube posts per calendar day** (sometimes only 2; posts the owner makes directly on YouTube and posts of the series automation count too). The owner's rule: whatever does not fit goes to YouTube on the next day(s) — see §4.2 (YouTube queue) |
 | Animation | skill **`anthropic-skills:horror-cinema-toon`**, format **9:16**, plus the channel add-ons `pipeline/cinema/sm.js` |
 | Voice | Speko `audio_synthesize`, Google **Charon**, model `gemini-3.8-flash-lite-tts`, `constraints.allowedProviders.tts: ["google-tts"]`, `intent: {language: "hi", region: "IN", optimizeFor: "accuracy"}` |
-| Voice speed | natural **1.0x**. Only if a short would pass 120 s, use 1.1x. **Never 1.2x.** |
+| Length | **≤ 50 s per short** (owner, 2026-12-14), see the top of this file |
+| Voice speed | natural **1.0x**; 1.1x at most when the 50 s limit needs it. **Never 1.2x.** |
 | AI label | **off**: YouTube `isAiGenerated: false` |
 | Character voices | every speaking character has his OWN voice (owner, 2026-12-13): narrator Charon, others from `pipeline/cinema/voices.json` (generic `GEN_*` entries: man, woman, girl, elder man, ghost woman, child, ghost man; the `DAADI/BAABA/KAMLA/BALAK/PRETA` keys belong to the series). Built with `mkvo.py`, procedure in `AUTOMATION.md` §3a |
 | Story quality | the story comes first (owner, 2026-12-13): maximum fear, suspense and a real twist; take extra time, credits may be spent freely; rewrite weak scripts (`AUTOMATION.md` §5b) |
@@ -63,7 +68,7 @@ The `speed` parameter is ignored by this voice; pace is fixed afterwards with `t
 
 - First read `scripts/youtube_queue.json` (finished shorts waiting for a YouTube slot; three shorts of 2026-12-09 are in it) and list today's YouTube posts in Buffer (§4.2).
   `free` = YouTube slots still free today (cap 3, minus every YouTube post already due today, from any automation or posted by the owner).
-  Queue items are scheduled FIRST, oldest first. Then **make only `free − (queue items used)` new shorts**, never more. If that is 0, today is finished:
+  Queue items are scheduled FIRST, oldest first, **but only if the video is ≤ 50 s (`ffprobe`); longer ones (the three of 2026-12-09 are 86–91 s) are skipped and stay in the queue untouched** — they do not count as used slots. Then **make only `free − (queue items used)` new shorts**, never more. If that is 0, today is finished:
   schedule the queue items, push, end the run with one short line (no new video, no spending).
   (A short may already have been made earlier today. That is normal: make the rest.)
 - Scripts live in `scripts/backlog-NNN.md` (each `**शॉर्ट N**` block: a `टाइटल:` line + a code block). `scripts/status.json`
@@ -86,7 +91,7 @@ The `speed` parameter is ignored by this voice; pace is fixed afterwards with `t
 ## 3. Make each short (work in `/home/claude/cinema/dNN/`, NN = 01..03)
 
 1. **Voice.** `script_hi.txt` = the code block with `[tags]` removed (Devanagari). Speko voice → save as `raw.wav`.
-   `python3 ../tighten.py raw.wav 0.5 1.0` → `vo.wav` + `vo.mp3` (pauses ≤ 0.5 s, speed 1.0; if > 120 s rerun with `1.1`).
+   `python3 ../tighten.py raw.wav 0.5 1.0` → `vo.wav` + `vo.mp3` (pauses ≤ 0.5 s, speed 1.0; if the finished video would pass 50 s rerun with cap 0.4 and/or `1.1`).
 2. **Captions.** `script.txt` = the same story in **Hinglish** (Roman letters), **one spoken phrase per line** (split wherever the
    narrator pauses), ending in `. ? ! ,`. `*Stars*` make a word red (names, the impossible detail, the twist).
    `python3 $SK/scripts/words.py script.txt words.json --audio vo.wav --tail 1.5` — it prints each line's time; compare with the
@@ -181,7 +186,7 @@ Write 50 at once, numbered, same format as `backlog-001.md` (`**शॉर्ट 
 - Hindi Devanagari narration with ElevenLabs-style tags (`[whispers]`, `[scared]`, `[creepy]`, `[gasps]`, `[calm]`, `[nervous]`, `[sighs]`).
 - Title formula: *an ordinary thing* + "... par" + *an impossible truth* (e.g. "Raat 2 baje khana deliver hua... par maine order kiya hi nahi tha").
   The first spoken line = the title.
-- 170–220 spoken words (≈ 75–100 s at 1.0x). Real, relatable Indian settings (flats, hostels, villages, trains, buses, hospitals,
+- **85–95 spoken words (≈ 42–46 s at 1.0x, total video ≤ 50 s)** — owner's rule since 2026-12-14; older backlog scripts have 170–220 words and must be condensed first. Real, relatable Indian settings (flats, hostels, villages, trains, buses, hospitals,
   schools, offices, highways, weddings, temples, phones/apps). Proof in the middle that makes it more impossible, then a final cold twist.
   More twist and more fear than the previous batch; no gore, no real names, no copyrighted characters.
 - Write stories that animate well: 2–4 characters, 2–3 places, clear visible actions (a door, a photo, a phone screen, a mirror).
