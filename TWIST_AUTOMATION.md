@@ -1,0 +1,189 @@
+# Something Mysterious — daily 3 standalone twist horror shorts, YouTube only (runbook "TWIST")
+
+**This is the SECOND automation** (owner's order, 2026-12-14). The first one (`AUTOMATION.md`) makes the multi-part SERIES with happy endings and is
+paused until the owner switches it on. THIS one keeps making the classic **standalone twist horror shorts** (one complete story each, very scary, a cold
+final twist, from `scripts/backlog-NNN.md`) in the channel's **Horror Cinema Toon** style, but now:
+- **3 shorts a day**, scheduled on **YouTube Shorts ONLY — NOT Instagram** (the owner does not want these on Instagram), at **7:00, 7:10 and 7:20 PM IST** through Buffer;
+- every speaking character has his own voice and the sound is the louder horror mix (the owner's later orders, §3 and §3a);
+- if the SERIES automation is switched on too, both share YouTube's limit of 3 posts a day: always count what YouTube already has before scheduling (§4.2).
+Quality comes first: take as long as needed, but every short must be scheduled before 7:00 PM IST.
+
+(Everywhere below, references to "AUTOMATION.md §N" mean the series runbook next to this file; its §3a, §3 step 7 and §5b apply here too.)
+
+The owner (Luckey) speaks Hindi. Any message to him is in short, plain Hindi (Devanagari).
+
+---
+
+## 0. Fixed settings (do not change without the owner)
+
+| What | Value |
+|---|---|
+| Buffer organization | `6b130227ac328e2006711183` ("My organization") |
+| YouTube channel ("something mysterious") | `6b15ceed5ead0a865d38b127` |
+| Instagram ("something_mysterious21") | `6b15ced05ead0a865d38af5d` — **NOT used by this automation (owner, 2026-12-14)** |
+| NEVER post to | `6b15cf595ead0a865d38bf66` (luckey_techlab) |
+| Slots (Asia/Kolkata) | 19:00, 19:10, 19:20 on YouTube only |
+| **YouTube limit** | Buffer refuses more than **3 YouTube posts per calendar day** (sometimes only 2; posts the owner makes directly on YouTube and posts of the series automation count too). The owner's rule: whatever does not fit goes to YouTube on the next day(s) — see §4.2 (YouTube queue) |
+| Animation | skill **`anthropic-skills:horror-cinema-toon`**, format **9:16**, plus the channel add-ons `pipeline/cinema/sm.js` |
+| Voice | Speko `audio_synthesize`, Google **Charon**, model `gemini-3.8-flash-lite-tts`, `constraints.allowedProviders.tts: ["google-tts"]`, `intent: {language: "hi", region: "IN", optimizeFor: "accuracy"}` |
+| Voice speed | natural **1.0x**. Only if a short would pass 120 s, use 1.1x. **Never 1.2x.** |
+| AI label | **off**: YouTube `isAiGenerated: false` |
+| Character voices | every speaking character has his OWN voice (owner, 2026-12-13): narrator Charon, others from `pipeline/cinema/voices.json` (generic `GEN_*` entries: man, woman, girl, elder man, ghost woman, child, ghost man; the `DAADI/BAABA/KAMLA/BALAK/PRETA` keys belong to the series). Built with `mkvo.py`, procedure in `AUTOMATION.md` §3a |
+| Story quality | the story comes first (owner, 2026-12-13): maximum fear, suspense and a real twist; take extra time, credits may be spent freely; rewrite weak scripts (`AUTOMATION.md` §5b) |
+| End card | `smEnd(...)` from `sm.js`: question, `COMMENT KARO`, red `+ FOLLOW KARO` button, `SOMETHING MYSTERIOUS` — never "subscribe" |
+| Captions in video | **Hinglish** (Roman letters), word by word, `*red*` scary words |
+| Sounds | **Horror, not noisy** (owner, 2026-12-07: the background was too noisy, esp. at the start). Only monetization-safe audio: (1) the channel's OWN beds made in code by `pipeline/cinema/own_sfx.py` (`sm_dark_bed`, `sm_tension_bed`); (2) the 14 **Mixkit** sounds of the owner's SFX library (artifact `81289409-771d-4f3c-a885-f4542b9342db`; Mixkit Free License: commercial/monetized YouTube allowed, no credit); (3) the engine's synth sounds. **Never** `dark_opener` (a Pixabay music track — Pixabay tracks can carry Content ID claims), never clips from myinstants or other soundboards, games (Granny etc.), films or channels. Cue them in `sound.json`, mix with `sfxmix.py` (voice on top, beds ducked, −14 LUFS). Never commit library mp3s to git |
+| Speko budget | check `credits_balance_get`; if below $1, still make today's shorts and tell the owner in the final message |
+
+Voice `instructions` template (adapt the character lines per story):
+> Hindi horror-movie trailer narrator: deep, dark, suspenseful and gripping, with tension in every line. Keep a steady, fairly brisk storytelling pace (about 170 words per minute) like a YouTube Shorts horror narrator: short pauses only, at most half a second at '...'. Drop to a tense hush on the scary lines. *(one sentence per special voice: ghost line cold whisper, old man raspy, etc.)* The final two sentences in a normal, friendly narrator tone.
+
+Send the script text with the `[tags]` removed (they would be spoken). Keep "Something Mysterious" in Latin letters.
+The `speed` parameter is ignored by this voice; pace is fixed afterwards with `tighten.py`.
+
+---
+
+## 1. Setup (fresh session) — do §2's "how many are left" check before this
+
+1. Load the skill **`anthropic-skills:horror-cinema-toon`** with the Skill tool and read its SKILL.md fully.
+2. `SKILL_DIR=<the skill's "Base directory"> bash pipeline/cinema/setup.sh` → `/home/claude/cinema/sk` (engine copy),
+   `/home/claude/cinema/sm.js`, `tighten.py`, `sfxmix.py`, folder `sfx/`. Below, `SK=/home/claude/cinema/sk`.
+   **Sound library** (not in git, license): artifact `read_file` on slug `81289409-771d-4f3c-a885-f4542b9342db` with
+   `paths: ["manifest.json", "sfx/haunted_orchestra.mp3", "sfx/hit_drum.mp3", "sfx/terror_transition.mp3",
+   "sfx/horror_swish.mp3", "sfx/zombie_gasp.mp3", "sfx/radio_static.mp3", "sfx/wolf_howl.mp3", "sfx/graveyard_wind.mp3",
+   "sfx/wolves_forest.mp3", "sfx/trailer_sweep.mp3", "sfx/dragon_growl.mp3", "sfx/monster_laugh.mp3", "sfx/zombie_growl.mp3", "sfx/blood_pop.mp3"]`.
+   The tool saves each under a random name: copy each to `/home/claude/cinema/sfx/<name>` by matching its uri.
+   (`setup.sh` also builds the channel's own beds `sm_dark_bed.mp3` / `sm_tension_bed.mp3` there with `own_sfx.py`, ~1 min.)
+3. Read before writing any story: `$SK/examples/demo.js` + `demo.txt`, the channel example
+   `pipeline/cinema/stories/2026-12-08-01/story.js` + `sound.json` + `script.txt` (a finished short: hospital, sitting son, nurse, scare, end card),
+   and the newest story in `pipeline/cinema/stories/`. Search `$SK/examples/hospital-mystery.js` for staging ideas.
+   Match that quality and structure.
+
+## 2. How many to make today, and which scripts
+
+- First read `scripts/youtube_queue.json` (finished shorts waiting for a YouTube slot; three shorts of 2026-12-09 are in it) and list today's YouTube posts in Buffer (§4.2).
+  `free` = YouTube slots still free today (cap 3, minus every YouTube post already due today, from any automation or posted by the owner).
+  Queue items are scheduled FIRST, oldest first. Then **make only `free − (queue items used)` new shorts**, never more. If that is 0, today is finished:
+  schedule the queue items, push, end the run with one short line (no new video, no spending).
+  (A short may already have been made earlier today. That is normal: make the rest.)
+- Scripts live in `scripts/backlog-NNN.md` (each `**शॉर्ट N**` block: a `टाइटल:` line + a code block). `scripts/status.json`
+  records which ones are done (`"<file>#<N>": "<date the short goes live on YouTube>"`).
+- Take the next ones not in `status.json`, in order.
+- **If too few are left**, first write **50 new scripts** into the next `scripts/backlog-NNN.md` (rules in §6), commit, then pick.
+
+## 2b. Overrides to §3 (the owner's later orders — they win over the older text below)
+
+- **Voice**: not one voice. Segment the script per speaker and build it with `mkvo.py` as in `AUTOMATION.md` §3a (narrator Charon + `GEN_*` voices from `voices.json`
+  for every character who speaks; add a new key for a new kind of character, always clearly different from the others; ghost lines through the ghost fx).
+  The character on screen must talk while his voice plays.
+- **Sound**: louder, much more horror: after writing `sound.json` run `python3 ../loud.py sound.json` ONCE and mix with `bash ../fin2.sh NN` (instead of the plain `sfxmix.py` line in step 7;
+  the level table then shows the background ~8–12 dB under the voice, a few "background too loud" flags where the voice dips are accepted). Many more cues than the old list:
+  a bed all the time, wind/howl outdoors, swish/gasp/growl/static where the picture shows them, a hit on each reveal, ONE big scare. Ghostly vocal effects come from Speko voices
+  processed with ffmpeg into `../sfx/gv_*.mp3` (see §3a point 5); everything else is the allowed own/Mixkit sound.
+- **Story**: apply `AUTOMATION.md` §5b (maximum fear, a real twist, self-edit). The classic ending of these shorts stays a cold twist (no forced happy ending); every short is complete in itself.
+- Setup: `setup.sh` now also links `loud.py`, `fin2.sh`, `mkvo.py`, `getvo.py`, `voices.json` into `/home/claude/cinema`.
+
+## 3. Make each short (work in `/home/claude/cinema/dNN/`, NN = 01..03)
+
+1. **Voice.** `script_hi.txt` = the code block with `[tags]` removed (Devanagari). Speko voice → save as `raw.wav`.
+   `python3 ../tighten.py raw.wav 0.5 1.0` → `vo.wav` + `vo.mp3` (pauses ≤ 0.5 s, speed 1.0; if > 120 s rerun with `1.1`).
+2. **Captions.** `script.txt` = the same story in **Hinglish** (Roman letters), **one spoken phrase per line** (split wherever the
+   narrator pauses), ending in `. ? ! ,`. `*Stars*` make a word red (names, the impossible detail, the twist).
+   `python3 $SK/scripts/words.py script.txt words.json --audio vo.wav --tail 1.5` — it prints each line's time; compare with the
+   voice (`ffmpeg -i vo.wav -af silencedetect=noise=-38dB:d=0.25 -f null -`) and join/split lines until the boundaries match.
+   Word-exact alternative (used 2026-12-08, better): Speko `audio_transcribe` (language hi, `word_timestamps: true`) on the raw voice URL right after
+   synthesis, write one `start_ms end_ms` line per script word to `stt.txt` (fix count differences by hand, no stand-alone "—" in script.txt), then
+   `python3 <repo>/pipeline/cinema/stt_words.py raw.wav stt.txt script.txt vo.wav words.json`.
+3. **story.js** (shape of the channel example): cast constants with a NEW look per story (`fit`, `hs`, colours, extras — never
+   reuse the last lead), sets (`KAMRA`, `GAON`, hospital sets, or a new cached `LAY` set), scene functions `S.name = (c,t,a,b)`,
+   `SHOTS`, `scoreSound(k)`. Every moment cued with `at('spoken words', a)`. Rules that matter most:
+   - **Sitting** — always use `SIT.chair` / `SIT.bed` / `SIT.berth` from `sm.js` (`{...PERSON, ...SIT.chair, x, y, ...}`) and draw the
+     seat (`chairS`, `deskS`, charpai, berth) under the hips. Thighs level, feet on the floor in front. Never `hip: [0, 40]`-style
+     standing-sits. At a desk: chair preset + `lean: 0.1–0.14` + hands on the desk top. Falling from a chair: blend from the
+     sitting pose (see SKILL.md "Falling").
+   - **Framing (9:16)** — key action within x 560–1360; nobody cut in half by the frame edge except while entering/leaving;
+     text labels at the top (y −90 / −20), never over faces; captions own y 1150; camera z ≥ 0.04 and always moving.
+   - A new picture every 2–5 s; action lands on the spoken word; show the ghost early as a small detail, fully only once.
+   - Night: `darkness(c, 0.6–0.8, lights)`, but faces must stay readable on a phone.
+   - Sound, part 1 (`scoreSound`, synth): NO `HS.bed`, no `smBed` under speech, no long hiss or drones. Only soft sounds that
+     match the picture (`SND.beep` ≤ 0.06, `HS.step` ≤ 0.3, `HS.heart` ≤ 0.35, `HS.whisper` ≤ 0.3, crickets ≤ 0.4), exactly ONE
+     `HS.scare`, `HS.end` on the end card.
+   - Sound, part 2 (`sound.json`, the owner's horror library — copy the shape of the channel example's `sound.json`):
+     · start calm: no hit or whoosh in the first 3 s; the own bed `sm_dark_bed` (from 0) fading in over ~1.2 s, gain 0.26–0.32;
+     · one bed at a time under the story: `sm_dark_bed` (0.22–0.32), `haunted_orchestra` (0.18–0.26), `sm_tension_bed` for a long
+       build (`"off": -30` on the scare puts its peak there, 0.2–0.28); outdoors `graveyard_wind` ≤ 0.12
+       or `wolves_forest` ≤ 0.15; a calm daytime scene may have no bed;
+     · 1–3 library fx only where the picture shows it (`horror_swish` ghost passing, `zombie_gasp` breathing behind someone,
+       `radio_static` phone/radio/TV, `wolf_howl` night exterior), gain 0.2–0.3;
+     · the ONE scare: `hit_drum` (hitAt, 0.85) + `terror_transition` (hitAt, from ~6, 0.2–0.25); `haunted_orchestra` with
+       `"off": -21.91` puts its swell on the scare; after it a soft tail bed (0.15–0.2) until the end card.
+   - Story globals must not reuse engine names (e.g. `ME` is taken — `page.py check` shows such clashes).
+   - Last shot = end card: `smEnd(c, t, a, '<CTA QUESTION IN HINGLISH CAPS>', at('Something Mysterious', a))` over a dim scene.
+4. Build: `cat ../sm.js story.js > full.js && python3 $SK/scripts/build.py full.js words.json page.html --format 9:16 --vo vo.mp3 --title "<2-4 word title>"`
+5. `python3 $SK/scripts/page.py check page.html` until **NO ERRORS**.
+6. Contact sheets: `python3 $SK/scripts/page.py shots page.html s.jpg 6 t1 t2 ...` — at least one frame per shot, plus 4–6
+   frames in a row for every walk-in, sit-down, fall, turn or grab, the scare and the end card. LOOK at them (Read tool) and
+   check: every sitting person reads as sitting; hands reach what they touch; nobody floats or hides behind props; nothing cut by
+   the frame edge; no text over faces; title fits; end card clean. Fix and re-check until it is right.
+   9:16 close-ups need `face(...)` scale 3–4 (2–2.5 shows half the body); scare faces 6–7 with `smGrin`. Fade people with `fadeDraw`, never with
+   `c.filter`/`globalAlpha` around an actor.
+7. Level the voice first (the TTS starts at a whisper, up to 14 dB quieter than its end), and use `vol.wav` instead of `vo.wav` in the mix:
+   `ffmpeg -y -i vo.wav -af "dynaudnorm=f=400:g=21:p=0.7:m=3.5:r=0.12,alimiter=limit=0.8:level=0,aresample=48000" -ac 1 vol.wav`
+   Render: `python3 $SK/scripts/page.py render page.html v.mp4` (run in the background and poll), then
+   `python3 $SK/scripts/page.py fx page.html fx.wav` and
+   `python3 ../sfxmix.py v.mp4 vol.wav fx.wav words.json sound.json ../sfx out.mp4` (NOT the skill's mix.sh: it lets the
+   background drown the voice). Read its level table: the background must stay ~12 dB or more under the voice everywhere except
+   the scare, and the first seconds very quiet behind the voice; if a row says "background too loud" outside the scare, lower
+   that cue's gain (or `--fxgain`) and rerun. Verify: duration ≈ voice + tail, 1080x1920, final ≈ −14 LUFS, true peak < −0.5 dBFS.
+8. Copy `story.js`, `sound.json`, `script.txt`, `script_hi.txt` to `pipeline/cinema/stories/<date>-NN/` (so the next runs can learn from it).
+   Generic new drawing pieces (sets, props, poses) go into `pipeline/cinema/sm.js` so the kit keeps growing.
+
+## 4. Upload + schedule
+
+1. Copy each `out.mp4` to `videos/<YYYY-MM-DD>/NN-<slug>.mp4`, commit, push (`git -c push.negotiate=true push origin main`).
+   Public URL: `https://raw.githubusercontent.com/luckeychaudhary07/Something-mysterious-/main/videos/<date>/<file>.mp4`
+   (check `curl -sI` → HTTP 200).
+2. First `list_posts` for today (00:00–23:59 IST, any status) on the YouTube channel `6b15ceed5ead0a865d38b127` (and use `get_account` for the current time).
+   `used` = YouTube posts already due today; free YouTube slots = `3 − used`, at the first times among 19:00 / 19:10 / 19:20 that are not taken
+   (and still in the future). Fill them in this order: queue items first (`scripts/youtube_queue.json`: `{made, file, url, title, text}`, oldest first), then today's
+   new shorts. Remove what you scheduled from the queue; append finished shorts that did not fit (they wait for tomorrow). If Buffer says the daily limit is
+   reached, put that short back in the queue (no other tool). Never schedule on Instagram.
+   Each post: `create_post` with the YouTube channel only, `schedulingType: automatic`, `mode: customScheduled`, `dueAt: <date>T19:N0:00+05:30`:
+   - `metadata.youtube = { type: "short", title, categoryId: "24", madeForKids: false, isAiGenerated: false, privacy: "public", notifySubscribers: true }`
+   - `assets: [{ video: { url, metadata: { title } } }]`
+3. Text (Hinglish; last hashtag `#shorts`):
+   ```
+   <hook line in Hinglish = the script's first line> 😨
+
+   <2–3 lines teasing the story without giving the final twist>
+
+   <one "watch till the end" line> 👀
+
+   💬 <the script's CTA question>? Comment mein batao.
+   ➕ Aisi hi rahasyamayi kahaniyon ke liye Something Mysterious ko follow karo.
+
+   #horrorstory #hindihorror #bhootkikahani #horrorshorts #scarystories #ghoststory #<topic>horror #somethingmysterious #darrawnikahani #shorts
+   ```
+   YouTube title ≤ 100 chars: `<hook>... par <impossible twist in CAPS> 😨 #horror`.
+4. Update `scripts/status.json` (date = the day it goes live on YouTube), commit, push.
+5. Clean-up: delete a video file only when it is NOT in `youtube_queue.json` and its YouTube post shows `sent` in `list_posts`; commit.
+
+## 5. If something fails
+
+Never skip the whole day for one problem. Schedule every short that is ready; if a short cannot be finished, schedule the ready
+ones in the earliest free slots and tell the owner which one is missing and why. If Buffer rejects a post, read the error, fix,
+retry once. If the horror-cinema-toon skill cannot be loaded at all, stop and tell the owner (do not fall back to the old style
+silently). End the run with a short Hindi summary: what was scheduled (time + title), Speko balance, any problem.
+
+## 6. Writing new scripts (when the backlog runs out)
+
+Write 50 at once, numbered, same format as `backlog-001.md` (`**शॉर्ट N**`, `टाइटल: \`...\``, a code block). Rules:
+- Hindi Devanagari narration with ElevenLabs-style tags (`[whispers]`, `[scared]`, `[creepy]`, `[gasps]`, `[calm]`, `[nervous]`, `[sighs]`).
+- Title formula: *an ordinary thing* + "... par" + *an impossible truth* (e.g. "Raat 2 baje khana deliver hua... par maine order kiya hi nahi tha").
+  The first spoken line = the title.
+- 170–220 spoken words (≈ 75–100 s at 1.0x). Real, relatable Indian settings (flats, hostels, villages, trains, buses, hospitals,
+  schools, offices, highways, weddings, temples, phones/apps). Proof in the middle that makes it more impossible, then a final cold twist.
+  More twist and more fear than the previous batch; no gore, no real names, no copyrighted characters.
+- Write stories that animate well: 2–4 characters, 2–3 places, clear visible actions (a door, a photo, a phone screen, a mirror).
+- Every story different: setting, cast, ghost type, twist. Do not repeat any earlier premise (check all backlog files).
+- Last lines: a comment question + "और ऐसी ही रहस्यमयी कहानियों के लिए Something Mysterious को फ़ॉलो कर लो।"
