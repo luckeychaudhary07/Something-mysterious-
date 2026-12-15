@@ -3,9 +3,9 @@
 **This is the SECOND automation** (owner's order, 2026-12-14). The first one (`AUTOMATION.md`) makes the multi-part SERIES with happy endings and is
 paused until the owner switches it on. THIS one keeps making the classic **standalone twist horror shorts** (one complete story each, very scary, a cold
 final twist, from `scripts/backlog-NNN.md`) in the channel's **Horror Cinema Toon** style, but now:
-- **3 shorts a day**, scheduled on **YouTube Shorts ONLY — NOT Instagram** (the owner does not want these on Instagram), at **7:00, 7:10 and 7:20 PM IST** through Zapier (YouTube `upload_video`, scheduled with `publish_at`);
+- **3 shorts a day**, scheduled on **YouTube Shorts ONLY — NOT Instagram** (the owner does not want these on Instagram), at **6:00, 6:10 and 6:30 PM IST** through Zapier (YouTube `upload_video`, scheduled with `publish_at`);
 - every speaking character has his own voice and the sound is the louder horror mix (the owner's later orders, §3 and §3a);
-- if the SERIES automation is switched on too, keep the three TWIST slots at 19:00 / 19:10 / 19:20 and check for duplicates before scheduling (§4.2).
+- if the SERIES automation is switched on too, keep the three TWIST slots at 18:00 / 18:10 / 18:30 and check for duplicates before scheduling (§4.2).
 - **Every short is AT MOST 50 SECONDS long in total (end card included) and VERY TERRIFYING** (owner, 2026-12-14). Voice ≈ 42–46 s, so **85–95 spoken words**, ~14–18 shots,
   hook in the first 2 s, a creeping wrong detail every 4–5 s, one cold twist, ONE huge scare, end card ≤ 3 s. Check `ffprobe` on `out.mp4`: duration ≤ 50.0 s; if it is longer, cut words or pauses
   (tighten.py cap 0.4, or 1.1x at most — never 1.2x) and re-render. Scripts in `backlog-NNN.md` are 170–220 words: **do not use them as they are** — rewrite each one into a 85–95-word version
@@ -26,7 +26,7 @@ The owner (Luckey) speaks Hindi. Any message to him is in short, plain Hindi (De
 | YouTube channel ("something mysterious") | `6b15ceed5ead0a865d38b127` |
 | Instagram ("something_mysterious21") | `6b15ced05ead0a865d38af5d` — **NOT used by this automation (owner, 2026-12-14)** |
 | NEVER post to | `6b15cf595ead0a865d38bf66` (luckey_techlab) |
-| Slots (Asia/Kolkata) | 19:00, 19:10, 19:20 on YouTube only |
+| Slots (Asia/Kolkata) | 18:00, 18:10, 18:30 on YouTube only (owner, 2026-12-15; before that 19:00/19:10/19:20) |
 | **YouTube limit** | Zapier/YouTube take all 3 posts a day. Whatever cannot be finished goes to YouTube on the next day(s) — see §4.2 (YouTube queue) |
 | Animation | skill **`anthropic-skills:horror-cinema-toon`**, format **9:16**, plus the channel add-ons `pipeline/cinema/sm.js` |
 | Voice | Speko `audio_synthesize`, Google **Charon**, model `gemini-3.8-flash-lite-tts`, `constraints.allowedProviders.tts: ["google-tts"]`, `intent: {language: "hi", region: "IN", optimizeFor: "accuracy"}` |
@@ -153,7 +153,7 @@ The `speed` parameter is ignored by this voice; pace is fixed afterwards with `t
    - App **YouTube** (`selected_api: YouTubeV4CLIAPI`, enable it with `enable_zapier_action` if `inspect_zapier_actions` does not list it;
      it auto-connects, no login needed). Check once per run with the `find_channel` action (no params) that the channel is
      **`UCvZbA4OKJh421rCrl9EAPLg` — "something mysterious" (@something_mysterious21)**. If it is any other channel, stop and tell the owner.
-   - The three slots are 19:00, 19:10 and 19:20 IST, and YouTube itself puts no daily cap on them. **Before scheduling**, run the
+   - The three slots are 18:00, 18:10 and 18:30 IST, and YouTube itself puts no daily cap on them. **Before scheduling**, run the
      `video_in_playlist` action (`playlist_id: UUvZbA4OKJh421rCrl9EAPLg`, `privacy_status: all`) — it lists every upload including the
      private, still-scheduled ones. Skip any slot that already holds a video for that date, and skip any short whose title is already
      there, so nothing goes up twice. Free slots are filled with queue items first (`scripts/youtube_queue.json`:
@@ -176,7 +176,7 @@ The `speed` parameter is ignored by this voice; pace is fixed afterwards with `t
      title:                  <YouTube title, see step 3>
      description:            <the text of step 3>
      privacy_status:         "private"          # required for publish_at
-     publish_at:             "<date>T19:N0:00+05:30"   # YouTube makes it public itself at this time
+     publish_at:             "<date>T18:00:00+05:30" / "...T18:10:00+05:30" / "...T18:30:00+05:30"   # YouTube makes it public itself
      category_id:            "24"
      made_for_kids:          false
      notify_subscribers:     true
