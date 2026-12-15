@@ -3,9 +3,9 @@
 **This is the SECOND automation** (owner's order, 2026-12-14). The first one (`AUTOMATION.md`) makes the multi-part SERIES with happy endings and is
 paused until the owner switches it on. THIS one keeps making the classic **standalone twist horror shorts** (one complete story each, very scary, a cold
 final twist, from `scripts/backlog-NNN.md`) in the channel's **Horror Cinema Toon** style, but now:
-- **3 shorts a day**, scheduled on **YouTube Shorts ONLY — NOT Instagram** (the owner does not want these on Instagram), at **7:00, 7:10 and 7:20 PM IST** through Buffer;
+- **3 shorts a day**, scheduled on **YouTube Shorts ONLY — NOT Instagram** (the owner does not want these on Instagram), at **7:00, 7:10 and 7:20 PM IST** through Zapier (YouTube `upload_video`, scheduled with `publish_at`);
 - every speaking character has his own voice and the sound is the louder horror mix (the owner's later orders, §3 and §3a);
-- if the SERIES automation is switched on too, both share YouTube's limit of 3 posts a day: always count what YouTube already has before scheduling (§4.2).
+- if the SERIES automation is switched on too, keep the three TWIST slots at 19:00 / 19:10 / 19:20 and check for duplicates before scheduling (§4.2).
 - **Every short is AT MOST 50 SECONDS long in total (end card included) and VERY TERRIFYING** (owner, 2026-12-14). Voice ≈ 42–46 s, so **85–95 spoken words**, ~14–18 shots,
   hook in the first 2 s, a creeping wrong detail every 4–5 s, one cold twist, ONE huge scare, end card ≤ 3 s. Check `ffprobe` on `out.mp4`: duration ≤ 50.0 s; if it is longer, cut words or pauses
   (tighten.py cap 0.4, or 1.1x at most — never 1.2x) and re-render. Scripts in `backlog-NNN.md` are 170–220 words: **do not use them as they are** — rewrite each one into a 85–95-word version
@@ -22,12 +22,12 @@ The owner (Luckey) speaks Hindi. Any message to him is in short, plain Hindi (De
 
 | What | Value |
 |---|---|
-| Buffer organization | `6b130227ac328e2006711183` ("My organization") |
+| YouTube channel (Zapier) | `UCvZbA4OKJh421rCrl9EAPLg` — "something mysterious" (@something_mysterious21) |
 | YouTube channel ("something mysterious") | `6b15ceed5ead0a865d38b127` |
 | Instagram ("something_mysterious21") | `6b15ced05ead0a865d38af5d` — **NOT used by this automation (owner, 2026-12-14)** |
 | NEVER post to | `6b15cf595ead0a865d38bf66` (luckey_techlab) |
 | Slots (Asia/Kolkata) | 19:00, 19:10, 19:20 on YouTube only |
-| **YouTube limit** | Buffer refuses more than **3 YouTube posts per calendar day** (sometimes only 2; posts the owner makes directly on YouTube and posts of the series automation count too). The owner's rule: whatever does not fit goes to YouTube on the next day(s) — see §4.2 (YouTube queue) |
+| **YouTube limit** | Zapier/YouTube take all 3 posts a day. Whatever cannot be finished goes to YouTube on the next day(s) — see §4.2 (YouTube queue) |
 | Animation | skill **`anthropic-skills:horror-cinema-toon`**, format **9:16**, plus the channel add-ons `pipeline/cinema/sm.js` |
 | Voice | Speko `audio_synthesize`, Google **Charon**, model `gemini-3.8-flash-lite-tts`, `constraints.allowedProviders.tts: ["google-tts"]`, `intent: {language: "hi", region: "IN", optimizeFor: "accuracy"}` |
 | Length | **≤ 50 s per short** (owner, 2026-12-14), see the top of this file |
@@ -66,7 +66,7 @@ The `speed` parameter is ignored by this voice; pace is fixed afterwards with `t
 
 ## 2. How many to make today, and which scripts
 
-- First read `scripts/youtube_queue.json` (finished shorts waiting for a YouTube slot; three shorts of 2026-12-09 are in it) and list today's YouTube posts in Buffer (§4.2).
+- First read `scripts/youtube_queue.json` (finished shorts waiting for a YouTube slot; three shorts of 2026-12-09 are in it) and check what is already uploaded or scheduled on YouTube (§4.2).
   `free` = YouTube slots still free today (cap 3, minus every YouTube post already due today, from any automation or posted by the owner).
   Queue items are scheduled FIRST, oldest first, **but only if the video is ≤ 50 s (`ffprobe`); longer ones (the three of 2026-12-09 are 86–91 s) are skipped and stay in the queue untouched** — they do not count as used slots. Then **make only `free − (queue items used)` new shorts**, never more. If that is 0, today is finished:
   schedule the queue items, push, end the run with one short line (no new video, no spending).
@@ -148,14 +148,32 @@ The `speed` parameter is ignored by this voice; pace is fixed afterwards with `t
 1. Copy each `out.mp4` to `videos/<YYYY-MM-DD>/NN-<slug>.mp4`, commit, push (`git -c push.negotiate=true push origin main`).
    Public URL: `https://raw.githubusercontent.com/luckeychaudhary07/Something-mysterious-/main/videos/<date>/<file>.mp4`
    (check `curl -sI` → HTTP 200).
-2. First `list_posts` for today (00:00–23:59 IST, any status) on the YouTube channel `6b15ceed5ead0a865d38b127` (and use `get_account` for the current time).
-   `used` = YouTube posts already due today; free YouTube slots = `3 − used`, at the first times among 19:00 / 19:10 / 19:20 that are not taken
-   (and still in the future). Fill them in this order: queue items first (`scripts/youtube_queue.json`: `{made, file, url, title, text}`, oldest first), then today's
-   new shorts. Remove what you scheduled from the queue; append finished shorts that did not fit (they wait for tomorrow). If Buffer says the daily limit is
-   reached, put that short back in the queue (no other tool). Never schedule on Instagram.
-   Each post: `create_post` with the YouTube channel only, `schedulingType: automatic`, `mode: customScheduled`, `dueAt: <date>T19:N0:00+05:30`:
-   - `metadata.youtube = { type: "short", title, categoryId: "24", madeForKids: false, isAiGenerated: false, privacy: "public", notifySubscribers: true }`
-   - `assets: [{ video: { url, metadata: { title } } }]`
+2. Schedule each short on YouTube **through Zapier** (owner, 2026-12-15: Buffer is no longer used for these videos — Buffer only ever
+   allowed 2 YouTube posts a day and silently failed the rest; Zapier has no such daily cap, about 100 tasks a month).
+   - App **YouTube** (`selected_api: YouTubeV4CLIAPI`, enable it with `enable_zapier_action` if `inspect_zapier_actions` does not list it;
+     it auto-connects, no login needed). Check once per run with the `find_channel` action (no params) that the channel is
+     **`UCvZbA4OKJh421rCrl9EAPLg` — "something mysterious" (@something_mysterious21)**. If it is any other channel, stop and tell the owner.
+   - All **3 slots are free every day** (19:00, 19:10, 19:20 IST). Queue items go first (`scripts/youtube_queue.json`:
+     `{made, file, url, title, text}`, oldest first), then today's new shorts. Remove what you scheduled from the queue.
+     Before scheduling, run the `video_in_playlist` action (`privacy_status: all`) and skip any short whose title is already
+     uploaded or scheduled, so nothing goes up twice.
+   - One `execute_zapier_write_action` per short, `action: upload_video`, `tool_name: youtube_upload_video`:
+     ```
+     video:                  <raw.githubusercontent.com URL of the mp4>
+     title:                  <YouTube title, see step 3>
+     description:            <the text of step 3>
+     privacy_status:         "private"          # required for publish_at
+     publish_at:             "<date>T19:N0:00+05:30"   # YouTube makes it public itself at this time
+     category_id:            "24"
+     made_for_kids:          false
+     notify_subscribers:     true
+     default_language:       "hi"
+     default_audio_language: "hi"
+     tags:                   ["horror story", "hindi horror", "bhoot ki kahani", "horror shorts", "scary stories", "something mysterious"]
+     ```
+     The reply gives the video id and `publishAt` — check `publishAt` is the slot you asked for, and note the id for the owner.
+     The video stays **private** until that moment, so a wrong upload can simply be deleted on YouTube.
+   - Never post to Instagram, and never to any other YouTube channel.
 3. Text (Hinglish; last hashtag `#shorts`):
    ```
    <hook line in Hinglish = the script's first line> 😨
@@ -171,12 +189,12 @@ The `speed` parameter is ignored by this voice; pace is fixed afterwards with `t
    ```
    YouTube title ≤ 100 chars: `<hook>... par <impossible twist in CAPS> 😨 #horror`.
 4. Update `scripts/status.json` (date = the day it goes live on YouTube), commit, push.
-5. Clean-up: delete a video file only when it is NOT in `youtube_queue.json` and its YouTube post shows `sent` in `list_posts`; commit.
+5. Clean-up: delete a video file only when it is NOT in `youtube_queue.json` and its YouTube video is already public; commit.
 
 ## 5. If something fails
 
 Never skip the whole day for one problem. Schedule every short that is ready; if a short cannot be finished, schedule the ready
-ones in the earliest free slots and tell the owner which one is missing and why. If Buffer rejects a post, read the error, fix,
+ones in the earliest free slots and tell the owner which one is missing and why. If Zapier or YouTube rejects an upload, read the error, fix,
 retry once. If the horror-cinema-toon skill cannot be loaded at all, stop and tell the owner (do not fall back to the old style
 silently). End the run with a short Hindi summary: what was scheduled (time + title), Speko balance, any problem.
 
