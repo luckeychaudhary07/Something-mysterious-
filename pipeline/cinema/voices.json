@@ -64,5 +64,10 @@
   "voice": "Puck",
   "instructions": "A male ghost: deep, hollow, growling, slow and menacing.",
   "fx": "asetrate=24000*0.76,aresample=24000,atempo=1.3158,aecho=0.8:0.8:120|240:0.5|0.35,acompressor=threshold=-18dB:ratio=6"
+ },
+ "GEN_PHONE": {
+  "voice": "Charon",
+  "instructions": "A panicking, sobbing young man on an emergency phone call, crying and shouting for help, fast, breathless.",
+  "fx": "highpass=f=450,lowpass=f=2800,acompressor=threshold=-20dB:ratio=5,aecho=0.6:0.4:25:0.25"
  }
 }

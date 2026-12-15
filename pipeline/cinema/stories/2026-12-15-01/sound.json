@@ -1,0 +1,102 @@
+[
+ {
+  "s": "sm_dark_bed",
+  "at": 0.0,
+  "from": 0,
+  "dur": 20,
+  "gain": 0.51,
+  "fadeIn": 2.6,
+  "fadeOut": 3
+ },
+ {
+  "s": "hit_drum",
+  "at": 5.6,
+  "hitAt": true,
+  "gain": 0.32
+ },
+ {
+  "s": "horror_swish",
+  "at": 10.5,
+  "gain": 0.28
+ },
+ {
+  "s": "hit_drum",
+  "at": 10.95,
+  "hitAt": true,
+  "gain": 0.47
+ },
+ {
+  "s": "zombie_gasp",
+  "at": 15.4,
+  "gain": 0.22,
+  "dur": 2.0,
+  "fadeOut": 0.6
+ },
+ {
+  "s": "sm_tension_bed",
+  "at": 18.0,
+  "from": 8,
+  "dur": 18.5,
+  "gain": 0.41,
+  "fadeIn": 3,
+  "fadeOut": 1.0
+ },
+ {
+  "s": "trailer_sweep",
+  "at": 20.6,
+  "gain": 0.31,
+  "hitAt": true,
+  "dur": 4,
+  "fadeOut": 1
+ },
+ {
+  "s": "hit_drum",
+  "at": 29.65,
+  "hitAt": true,
+  "gain": 0.63
+ },
+ {
+  "s": "horror_swish",
+  "at": 34.6,
+  "gain": 0.28
+ },
+ {
+  "s": "haunted_orchestra",
+  "at": 16.99,
+  "from": 4,
+  "dur": 19.0,
+  "gain": 0.37,
+  "fadeIn": 3,
+  "fadeOut": 1.0
+ },
+ {
+  "s": "terror_transition",
+  "at": 38.9,
+  "hitAt": true,
+  "from": 6.3,
+  "gain": 0.32,
+  "fadeIn": 0.8,
+  "fadeOut": 1.5
+ },
+ {
+  "s": "hit_drum",
+  "at": 38.9,
+  "hitAt": true,
+  "gain": 0.89
+ },
+ {
+  "s": "sm_dark_bed",
+  "at": 39.5,
+  "from": 20,
+  "dur": 6.7,
+  "gain": 0.51,
+  "fadeIn": 1.0,
+  "fadeOut": 1.0
+ },
+ {
+  "s": "gv_bhaiya",
+  "at": 43.0,
+  "gain": 0.6,
+  "fadeOut": 0.4
+ }
+]
