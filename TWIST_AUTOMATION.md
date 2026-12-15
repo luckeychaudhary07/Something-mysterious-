@@ -153,10 +153,15 @@ The `speed` parameter is ignored by this voice; pace is fixed afterwards with `t
    - App **YouTube** (`selected_api: YouTubeV4CLIAPI`, enable it with `enable_zapier_action` if `inspect_zapier_actions` does not list it;
      it auto-connects, no login needed). Check once per run with the `find_channel` action (no params) that the channel is
      **`UCvZbA4OKJh421rCrl9EAPLg` — "something mysterious" (@something_mysterious21)**. If it is any other channel, stop and tell the owner.
-   - All **3 slots are free every day** (19:00, 19:10, 19:20 IST). Queue items go first (`scripts/youtube_queue.json`:
-     `{made, file, url, title, text}`, oldest first), then today's new shorts. Remove what you scheduled from the queue.
-     Before scheduling, run the `video_in_playlist` action (`privacy_status: all`) and skip any short whose title is already
-     uploaded or scheduled, so nothing goes up twice.
+   - The three slots are 19:00, 19:10 and 19:20 IST, and YouTube itself puts no daily cap on them. **Before scheduling**, run the
+     `video_in_playlist` action (`playlist_id: UUvZbA4OKJh421rCrl9EAPLg`, `privacy_status: all`) — it lists every upload including the
+     private, still-scheduled ones. Skip any slot that already holds a video for that date, and skip any short whose title is already
+     there, so nothing goes up twice. Free slots are filled with queue items first (`scripts/youtube_queue.json`:
+     `{made, file, url, title, text}`, oldest first), then today's new shorts; whatever does not fit stays in the queue.
+     The reply is large — save it and read it with `jq`/python rather than into the conversation.
+   - **Task budget (important):** each Zapier action costs one task. Keep the run to about **4 tasks a day** (one `video_in_playlist`
+     check + three `upload_video`), i.e. roughly 120 a month. If uploads start failing with a task-limit error, tell the owner at once
+     and leave the shorts in the queue — do not retry in a loop.
    - One `execute_zapier_write_action` per short, `action: upload_video`, `tool_name: youtube_upload_video`:
      ```
      video:                  <raw.githubusercontent.com URL of the mp4>
