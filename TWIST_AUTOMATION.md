@@ -159,9 +159,17 @@ The `speed` parameter is ignored by this voice; pace is fixed afterwards with `t
      there, so nothing goes up twice. Free slots are filled with queue items first (`scripts/youtube_queue.json`:
      `{made, file, url, title, text}`, oldest first), then today's new shorts; whatever does not fit stays in the queue.
      The reply is large — save it and read it with `jq`/python rather than into the conversation.
-   - **Task budget (important):** each Zapier action costs one task. Keep the run to about **4 tasks a day** (one `video_in_playlist`
-     check + three `upload_video`), i.e. roughly 120 a month. If uploads start failing with a task-limit error, tell the owner at once
-     and leave the shorts in the queue — do not retry in a loop.
+   - **2b. Record what you scheduled** in `scripts/scheduled.json`: a list of `{date, slot, title, videoId, file}`, one entry per
+     upload, committed with the rest. The next run reads it to see which of the three slots for a date are already taken, so it does
+     not have to ask YouTube. Drop entries older than ~10 days.
+   - **Task budget (important).** The owner's Zapier plan is a **Pro trial that ends 2027-01-14**, after which it falls back to
+     **Free = 100 tasks a month** (and from 2027-01-05 every action costs 1 task; before that they are free). Three uploads a day is
+     ~90 a month, which only fits under 100 if the run spends **nothing else**. So:
+     - Keep the daily run to **exactly 3 Zapier actions** — the three `upload_video` calls, nothing more.
+     - Do **not** call `video_in_playlist` or `find_channel` every day. Work out the free slots from `scripts/scheduled.json`
+       (written in step 2b below); run the playlist check only when that file and reality may have drifted (a failed run, or the
+       owner says something is missing), and say in the summary that it cost an extra task.
+     - If an upload fails with a task-limit error, stop, leave the remaining shorts in the queue, and tell the owner the same day.
    - One `execute_zapier_write_action` per short, `action: upload_video`, `tool_name: youtube_upload_video`:
      ```
      video:                  <raw.githubusercontent.com URL of the mp4>
