@@ -1,0 +1,95 @@
+[
+ {
+  "s": "sm_dark_bed",
+  "at": 0.0,
+  "from": 0,
+  "dur": 14,
+  "gain": 0.51,
+  "fadeIn": 2.6,
+  "fadeOut": 3
+ },
+ {
+  "s": "horror_swish",
+  "at": "Wo jo pichhle",
+  "gain": 0.28
+ },
+ {
+  "s": "haunted_orchestra",
+  "at": 11.5,
+  "from": 4,
+  "dur": 13,
+  "gain": 0.37,
+  "fadeIn": 3,
+  "fadeOut": 1.5
+ },
+ {
+  "s": "radio_static",
+  "at": "Hari goti",
+  "gain": 0.21,
+  "dur": 2.5,
+  "fadeIn": 0.2,
+  "fadeOut": 0.6
+ },
+ {
+  "s": "hit_drum",
+  "at": "Jeet gaya",
+  "hitAt": true,
+  "gain": 0.37
+ },
+ {
+  "s": "sm_tension_bed",
+  "at": 23.5,
+  "from": 8,
+  "dur": 15.5,
+  "gain": 0.48,
+  "fadeIn": 2.5,
+  "fadeOut": 0.8
+ },
+ {
+  "s": "zombie_gasp",
+  "at": "Ab teri",
+  "off": 0.9,
+  "gain": 0.28,
+  "dur": 2.0,
+  "fadeOut": 0.6
+ },
+ {
+  "s": "radio_static",
+  "at": "Band phone",
+  "gain": 0.2,
+  "dur": 1.6,
+  "fadeIn": 0.2,
+  "fadeOut": 0.5
+ },
+ {
+  "s": "terror_transition",
+  "at": "Ab tu bhi",
+  "hitAt": true,
+  "from": 6.3,
+  "gain": 0.34,
+  "fadeIn": 0.8,
+  "fadeOut": 1.5
+ },
+ {
+  "s": "hit_drum",
+  "at": "Ab tu bhi",
+  "hitAt": true,
+  "gain": 0.89
+ },
+ {
+  "s": "gv_aaja",
+  "at": "Ab tu bhi",
+  "off": 1.2,
+  "gain": 0.6,
+  "fadeOut": 0.4
+ },
+ {
+  "s": "sm_dark_bed",
+  "at": 39.0,
+  "from": 20,
+  "dur": 7,
+  "gain": 0.34,
+  "fadeIn": 1.0,
+  "fadeOut": 1.0
+ }
+]
