@@ -69,5 +69,10 @@
   "voice": "Charon",
   "instructions": "A panicking, sobbing young man on an emergency phone call, crying and shouting for help, fast, breathless.",
   "fx": "highpass=f=450,lowpass=f=2800,acompressor=threshold=-20dB:ratio=5,aecho=0.6:0.4:25:0.25"
+ },
+ "GEN_RADIO": {
+  "voice": "Fenrir",
+  "instructions": "An old radio news announcer: formal, flat, solemn and clipped.",
+  "fx": "highpass=f=300,lowpass=f=3400,acompressor=threshold=-20dB:ratio=5,aecho=0.5:0.4:30:0.2"
  }
 }
