@@ -1,0 +1,9 @@
+{
+ "season": 1,
+ "rule": "Each day: next part of A (18:00), B (18:10), C (18:30). done = parts already made AND scheduled. See scripts/series-twist.md",
+ "series": [
+  {"id": "A", "name": "Kuan Bulata Hai", "slot": "18:00", "parts": 5, "done": 0, "videoIds": []},
+  {"id": "B", "name": "Dudh Ke Packet", "slot": "18:10", "parts": 5, "done": 0, "videoIds": []},
+  {"id": "C", "name": "Mannat Ka Dhaaga", "slot": "18:30", "parts": 5, "done": 0, "videoIds": []}
+ ]
+}
