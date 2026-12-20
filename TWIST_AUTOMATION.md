@@ -12,6 +12,8 @@ final twist, from `scripts/backlog-NNN.md`) in the channel's **Horror Cinema Too
   that keeps the premise and the twist and is even scarier (cut the middle, keep the dread), and write the rewritten text into the story folder (`script_hi.txt`).
 Quality comes first: take as long as needed, but every short must be scheduled before 7:00 PM IST.
 
+**⚠ SERIES MODE (owner's order, 2026-12-21) overrides the "standalone" and end-card parts of this file.** From now on the daily 3 shorts are the next PARTS of the series in `scripts/series-twist.md` (same template, same ≤ 50 s / 85–95 words / multi-voice / loud mix rules): part N of three different series per day, same slot each day. Every part ends on a cliffhanger; the end card is `smEndPart(...)` from `sm.js` ("AGLA EPISODE ZAROOR DEKHNA", "COMMENT KARO: PART 2", "PART 2 KAL") — NO follow/subscribe; the last spoken line is "Agle episode mein pata chalega... Part 2 chahiye toh comment karo Part 2." Details, series outlines and the lessons from best-selling horror books are in `scripts/series-twist.md`. Titles/descriptions: see there. When all outlined series are finished, write new series from `scripts/backlog-002.md` (3–4 parts each) and tell the owner in the summary what each next part will be.
+
 (Everywhere below, references to "AUTOMATION.md §N" mean the series runbook next to this file; its §3a, §3 step 7 and §5b apply here too.)
 
 The owner (Luckey) speaks Hindi. Any message to him is in short, plain Hindi (Devanagari).
