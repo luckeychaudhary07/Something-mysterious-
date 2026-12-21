@@ -2,7 +2,7 @@
  "_doc": "One voice per character (owner, 2026-12-13). All Speko audio_synthesize, model gemini-3.8-flash-lite-tts, constraints.allowedProviders.tts [google-tts], intent {language hi, region IN, optimizeFor accuracy}. 'fx' is an ffmpeg -af chain applied by mkvo.py after synthesis. New series: keep the SAME voice for the same role, give every new character a clearly different voice+fx.",
  "NARR": {
   "voice": "Charon",
-  "instructions": "Hindi horror-movie trailer narrator: deep, dark, suspenseful and gripping, steady brisk pace, tense hush on scary lines.",
+  "instructions": "Hindi horror-movie trailer narrator: deep, dark, suspenseful and gripping, with tension in every line. Keep a steady, fairly brisk storytelling pace (about 170 words per minute) like a YouTube Shorts horror narrator: short pauses only, at most half a second at '...'. Drop to a tense hush on the scary lines.",
   "fx": ""
  },
  "DAADI": {
@@ -32,12 +32,12 @@
  },
  "GEN_MAN": {
   "voice": "Puck",
-  "instructions": "A young Indian man: natural, expressive, a little nervous.",
+  "instructions": "A young Indian man: natural, expressive, a little nervous. Brisk pace, no long pauses.",
   "fx": ""
  },
  "GEN_WOMAN": {
   "voice": "Kore",
-  "instructions": "An adult Indian woman: warm, worried and clear.",
+  "instructions": "An adult Indian woman: warm, worried and clear. Brisk pace, no long pauses.",
   "fx": ""
  },
  "GEN_GIRL": {
@@ -62,7 +62,7 @@
  },
  "GEN_GHOST_M": {
   "voice": "Puck",
-  "instructions": "A male ghost: deep, hollow, growling, slow and menacing.",
+  "instructions": "A male ghost: deep, hollow, growling, slow and menacing. Brisk pace, no long pauses.",
   "fx": "asetrate=24000*0.76,aresample=24000,atempo=1.3158,aecho=0.8:0.8:120|240:0.5|0.35,acompressor=threshold=-18dB:ratio=6"
  },
  "GEN_PHONE": {
@@ -74,5 +74,30 @@
   "voice": "Fenrir",
   "instructions": "An old radio news announcer: formal, flat, solemn and clipped.",
   "fx": "highpass=f=300,lowpass=f=3400,acompressor=threshold=-20dB:ratio=5,aecho=0.5:0.4:30:0.2"
+ },
+ "A_DADI": {
+  "voice": "Kore",
+  "instructions": "An old, frail village grandmother: hoarse, trembling, urgent and terrified, almost screaming on the last words. Brisk pace, no long pauses.",
+  "fx": "highpass=f=120,aecho=0.6:0.3:35:0.12"
+ },
+ "KUAN_MAA": {
+  "voice": "Leda",
+  "instructions": "A mother's loving voice calling her son, warm but slightly too slow and hollow, as if echoing from deep inside a well. Brisk pace, no long pauses.",
+  "fx": "aecho=0.6:0.5:70|140:0.35|0.22,lowpass=f=5200"
+ },
+ "AUNTY": {
+  "voice": "Callirrhoe",
+  "instructions": "A stern elderly neighbour aunty giving a serious, hushed warning, low and firm. Brisk pace, no long pauses.",
+  "fx": "asetrate=24000*0.95,aresample=24000,atempo=1.0526"
+ },
+ "BUDDHIYA": {
+  "voice": "Kore",
+  "instructions": "A very old village woman, cracked and raspy, slow, speaking an ancient warning like a curse. Brisk pace, no long pauses.",
+  "fx": "asetrate=24000*0.82,aresample=24000,atempo=1.2195,lowpass=f=4200"
+ },
+ "C_BABA": {
+  "voice": "Puck",
+  "instructions": "A sick old father speaking in a flat, hollow, emotionless whisper, as if something else is speaking through him. Brisk pace, no long pauses.",
+  "fx": "asetrate=24000*0.9,aresample=24000,atempo=1.1111,aecho=0.7:0.5:80|160:0.4|0.25"
  }
 }
