@@ -99,5 +99,10 @@
   "voice": "Puck",
   "instructions": "A sick old father speaking in a flat, hollow, emotionless whisper, as if something else is speaking through him. Brisk pace, no long pauses.",
   "fx": "asetrate=24000*0.9,aresample=24000,atempo=1.1111,aecho=0.7:0.5:80|160:0.4|0.25"
+ },
+ "CHHOTU_B": {
+  "voice": "Puck",
+  "instructions": "A cheerful, cheeky 8-year-old Indian boy, bright and quick, suddenly scared at the end.",
+  "fx": "asetrate=24000*1.18,aresample=24000,atempo=0.8475"
  }
 }
