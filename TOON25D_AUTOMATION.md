@@ -71,6 +71,12 @@ close-ups, a wet ghost man and a scare face) and the demo story inside the templ
 - Keep the clue-table promises (plant in the right part, pay in the right part). Re-read the previous part's last cliffhanger in `stories/<previous>/script_hi.txt` so nothing repeats or contradicts.
 - Scary but clean: no gore, no real names/places of crimes, no copyrighted characters.
 - Script file `script_hi.txt`: one line per speaker turn, `KEY: Devanagari text`. Dialogue lines are their own turns (own voice). Numbers as words ("नौ बजकर दस मिनट"). Never "फ़ॉलो / सब्सक्राइब / लाइक".
+- **Long-video-ready audio (owner's order 2026-12-24: when a series is finished, one full 16:9 video of the WHOLE series goes on YouTube, see §7).** The voice-over of every part is built so it can be played
+  one part after the other WITHOUT a cut: (1) the story lines of a part (the new beat, the dialogue, the cliffhanger) are `scope: "core"` and must read as one continuous narration that picks up exactly where the previous part's last core line
+  stopped; (2) anything that only helps a stand-alone Short — the one-line recap at the start of Parts 2-15, the comment question of Parts 3/6/9/12 and the closing "पार्ट N+1, कल।" — is its OWN clip (own speaker turn, never glued to a story line)
+  and is marked `"scope": "short"` in that part's `manifest.json`; (3) the same speaker keeps the same voice in every part (already a rule); (4) never mention "Part N" or "kal" inside a core line.
+- Keep every raw clip: after `mkvo.py` copy each Speko clip as 96 kbit mono mp3 to `<story folder>/clips/NN-<WHO>.mp3` and add `"clip": "clips/NN-WHO.mp3", "scope": "core"|"short"` to the entry of `manifest.json`
+  (`mkvo.py` ignores the extra keys). Part 1s made on 2026-12-24 (D01/E01/F01/G01) have their clips stored, and the closing "पार्ट दो। कल।" is still the tail of their last clip: cut it at the word "पार्ट" using `stt.json`.
 - Self-edit once: read it as the viewer: does the first line stop the thumb? is there one new wrong detail per 4–5 s? does the cliffhanger make them want tomorrow?
 
 ## 4. Make each part (work in `/home/claude/cinema/<series><NN>/`, e.g. `d02`)
@@ -126,3 +132,22 @@ close-ups, a wet ghost man and a scare face) and the demo story inside the templ
 Never skip the whole day for one problem: finish and schedule every part that is ready; the missing one is made the next day (the date rule then pushes its successors). Retry a failed Zernio call once; a 400 means read the error and fix the body.
 If `horror-toon-2-5d` or the template cannot be used, stop and tell the owner (do NOT fall back to the old animation silently). Never post to Instagram or another channel.
 End the run with a short Hindi message: what was scheduled (series, part, time, title), what happens in the next part of each series (one line), Speko balance, any problem (PushNotification only when the owner must act or something failed).
+
+
+## 7. The long 16:9 video of a finished series (owner's order 2026-12-24 — build it step by step, do not skip the rules)
+
+**Goal:** when all 15 parts of a series are out, ONE full-screen 16:9 (1920x1080) video of the whole story goes on YouTube (not a Short) with its own thumbnail, title, description and tags. Series D/E/F/G all started on 2026-12-25, so
+Part 15 of each goes live on 2026-01-08 (2027-01-08) and the first long videos are due from 2027-01-09. Publish at most 1–2 long videos a week (one every 2–3 days), the owner does not want more. New series that start later should be staggered so they do not all end on the same day.
+**Rules from the owner:**
+- It is NOT the 9:16 video turned into 16:9 (no crop, no letterbox, no blurred sides, no stretching). Every scene is staged again for the wide frame, in the same Horror Toon 2.5D animation style, with the same cast, voices and story.
+- Audio is NOT made again: the Speko clips of every part (`clips/`, `scope core` only, parts 1…15 in order) are joined with `mkvo.py`-style leveling and short gaps (0.3 s, 0.8 s at a night/day break) so the series plays on as one continuous story. One continuous sound bed (made in code,
+  library sounds only as in §0) runs across the whole video; the scare hits stay where the story has them.
+- Length ≈ 9–11 minutes (15 parts x ~30–35 s of core narration + the quiet shots between). No "Part N kal", no end card per part; one closing card at the very end (the next series' name, never follow/subscribe/like).
+**How (plan, to be built and tested once, then repeated per series):**
+1. The template has a portrait stage (720x1280). A landscape build needs a landscape stage (1280x720, rendered at 1920x1080) in `pipeline/toon25d/` (copy the template to `horror-toon-2.5d-wide.html`, change only the canvas size, `W/H`, the camera helpers' centre and the caption/end-card/title positions; the style kit stays). Each part gets a
+   `story_wide.js` next to its `story.js`: the same beats and the same timings (`TL`), but every shot recomposed for 16:9 (people side by side, panoramic sets, camera trucks along the room), captions one line at the bottom (CAP_Y near 940), no rule-chip/end card of the Shorts.
+2. The `story_wide.js` of a part is written one or two days after its Short (a second scheduled task does it, 4 parts a day), so all 60 are ready by the end of the series. Keep each in `pipeline/toon25d/stories/<id>/`.
+3. Assembly at the end of a series: join the 15 `story_wide.js` scene lists (one `TL` per part, offsets from the joined audio), render in chunks of ≤ 3 minutes (`render.js video` per chunk, `CRF 24`), concatenate with ffmpeg, check duration, 1920x1080, ~-14 LUFS, true peak ≤ -1 dBFS, size ≤ ~90 MB (GitHub files must stay under 100 MB).
+4. Thumbnail: 1280x720 PNG made from the series' strongest frame (the scare or the rule card) with the series title in big yellow/red Nunito, rendered with the same template. Title ≤ 100 characters (Hinglish hook + series name + "Full Story"), description (hook, the story in 4 lines without the ending, chapter timestamps for the 15 parts, comment question), tags, `categoryId 24`.
+5. Upload by Zernio `create_post` with the public raw URL, `mediaItems[0].thumbnail` = the raw URL of the thumbnail, `platformOptions` title / visibility public / `madeForKids false`, a normal (not "#shorts") title; check `list_accounts` `youtubeLongUploadsStatus` is `allowed`. Custom thumbnails need a phone-verified channel: if the thumbnail is ignored, tell the owner once.
+Until step 1–3 are built and the owner has seen one finished long video, do not publish one.
