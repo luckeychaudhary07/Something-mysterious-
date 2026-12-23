@@ -1,0 +1,147 @@
+{
+ "D_voice": 40.86,
+ "caps": [
+  [
+   0.24,
+   2.38,
+   "Teesre din *register* mein ek entry mili."
+  ],
+  [
+   2.78,
+   3.55,
+   "Meri *likhawat* mein."
+  ],
+  [
+   4.2,
+   5.4,
+   "Jo maine *likhi hi nahi thi.*"
+  ],
+  [
+   5.8,
+   6.55,
+   "*Up 1:15.*"
+  ],
+  [
+   6.95,
+   7.86,
+   "*212 yatri.*"
+  ],
+  [
+   8.25,
+   8.83,
+   "*Ticket zero.*"
+  ],
+  [
+   9.53,
+   12.2,
+   "Teen din pehle main *Bhimpur Halt* pahuncha."
+  ],
+  [
+   12.51,
+   13.26,
+   "Ghana *kohra.*"
+  ],
+  [
+   13.65,
+   15.29,
+   "Pehli raat. *Akele.*"
+  ],
+  [
+   15.47,
+   18.51,
+   "*1:15* par ghanti bajegi."
+  ],
+  [
+   18.91,
+   19.63,
+   "*Uthna mat.*"
+  ],
+  [
+   20.03,
+   22.23,
+   "*Hari laltain* mat dikhana."
+  ],
+  [
+   22.63,
+   23.86,
+   "*Ticket* mat bechna."
+  ],
+  [
+   24.13,
+   25.94,
+   "Yahan raat ko koi *gaadi* nahi rukti."
+  ],
+  [
+   26.34,
+   27.65,
+   "Phir *ghanti* kiske liye?"
+  ],
+  [
+   28.05,
+   28.78,
+   "*Ghanti baji.*"
+  ],
+  [
+   28.96,
+   32.17,
+   "*Yatrigan* kripya dhyan dein."
+  ],
+  [
+   32.55,
+   34.71,
+   "*Gaadi aa rahi hai.*"
+  ],
+  [
+   34.93,
+   36.65,
+   "Speaker saalon se *kharab* tha."
+  ],
+  [
+   37.15,
+   38.24,
+   "Line par koi *batti* nahi."
+  ],
+  [
+   38.63,
+   39.54,
+   "Phir bhi *seeti baji.*"
+  ],
+  [
+   39.94,
+   40.86,
+   "*Part 2* kal."
+  ]
+ ],
+ "clips": [
+  [
+   0.25,
+   9.14,
+   "ARYAN"
+  ],
+  [
+   9.29,
+   15.33,
+   "ARYAN"
+  ],
+  [
+   15.48,
+   23.99,
+   "RAMPHAL"
+  ],
+  [
+   24.14,
+   28.8,
+   "ARYAN"
+  ],
+  [
+   28.95,
+   34.8,
+   "STATION_PA"
+  ],
+  [
+   34.95,
+   40.86,
+   "ARYAN"
+  ]
+ ]
+}

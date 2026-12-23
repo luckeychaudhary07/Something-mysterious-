@@ -16,28 +16,28 @@ The owner (Luckey) speaks Hindi. Every message to him is short, plain Hindi (Dev
 |---|---|
 | YouTube channel (Zernio account) | id `6b2c2453c3092d9856170c7e`, `platformUserId` `UCvZbA4OKJh421rCrl9EAPLg` — "something mysterious" (@something_mysterious21). Check with `list_accounts` (platform youtube) each run: must be `connected`, `needsReconnection: false`; otherwise stop and tell the owner |
 | NEVER | Instagram, any other channel, channel `6b15cf595ead0a865d38bf66`, Metricool, Buffer, the "Wheels of Creativity" task / Learn-ai- repo |
-| Slots (Asia/Kolkata) | **D 18:00, E 18:10, F 18:30** — one part of each series a day. Never a 4th slot |
+| Slots (Asia/Kolkata) | **D 18:00, E 18:10, F 18:30, G 18:40** — one part of each series a day (owner's order 2026-12-24: 4 videos a day). No other slot unless the owner names a 5th series |
 | Video | 1080x1920, 30 fps, **≤ 50.0 s in total (end card included)**, about −14 LUFS. Voice ≈ 38–44 s (95–105 spoken words) + end card ≈ 3 s |
 | Never say / show | "follow", "subscribe", "like" (in voice, captions, end card, title, description). A COMMENT question is allowed (parts 3, 6, 9, 12) |
 | Sounds allowed | only the 13 Mixkit library files (fetched into the git-ignored `pipeline/toon25d/sfx/`, **never `dark_opener`**), sounds made in code by the template's SFX kit, and the channel's own Speko voices (processed with ffmpeg). Nothing from films / games / other channels |
-| Voices | Speko `audio_synthesize`, model `gemini-3.8-flash-lite-tts`, `constraints.allowedProviders.tts ["google-tts"]`, `intent {language "hi", region "IN", optimizeFor "accuracy"}`. One voice per speaker (`pipeline/cinema/voices.json`: `TANYA` = Leda for series D, `DADDU`, `DAADI`, `DADI_SCREAM`, `GEN_*`…; add a new key for every new speaker, clearly different from the others; narrators: D `TANYA`, E `ARYAN` (Puck), F `DEV` (Fenrir; if Speko rejects a voice name use Puck / Orus and note it in voices.json)). The same role keeps the same voice in all 15 parts |
+| Voices | Speko `audio_synthesize`, model `gemini-3.8-flash-lite-tts`, `constraints.allowedProviders.tts ["google-tts"]`, `intent {language "hi", region "IN", optimizeFor "accuracy"}`. One voice per speaker (`pipeline/cinema/voices.json`: `TANYA` = Leda for series D, `DADDU`, `DAADI`, `DADI_SCREAM`, `GEN_*`…; add a new key for every new speaker, clearly different from the others; narrators: D `TANYA`, E `ARYAN` (Puck), F `DEV` (Fenrir), G `KABIR`; if Speko rejects a voice name use another and note it in voices.json). The same role keeps the same voice in all 15 parts |
 | Speko balance | `credits_balance_get`; a part costs ≈ $0.02–0.05. Below $1 still make today's parts and tell the owner |
 | Language of captions | Hinglish (Roman letters), word by word, `*red*` for the scary words |
 | Hosting | Zernio takes the video by public URL: `https://raw.githubusercontent.com/luckeychaudhary07/Something-mysterious-/main/videos/<date>/<file>.mp4` (needs `git push`) |
 
 ## 1. Start of every run (before spending anything)
 
-1. `git pull`. Read `scripts/season2-state.json`, `scripts/scheduled.json`, this file, `scripts/series-season2.md` (the bible of the three series), `scripts/viral-analysis.md`.
+1. `git pull`. Read `scripts/season2-state.json`, `scripts/scheduled.json`, this file, `scripts/series-season2.md` (the bible of the four series D/E/F/G), `scripts/viral-analysis.md`.
 2. **GitHub write check** (once): `gh api repos/luckeychaudhary07/Something-mysterious-  --jq .permissions.push` must print `true`. If it is `false` the run cannot publish anything (videos are hosted on GitHub):
    send ONE `PushNotification` (Hindi, first sentence = "GitHub में Write इजाज़त नहीं है, इसलिए आज कोई वीडियो अपलोड नहीं हो सकती"; the owner must add the connected GitHub account as collaborator with *Write* in
    Settings → Collaborators, or reconnect the right account at https://claude.ai/customize/connectors) and **stop** (do not render, do not spend Speko credits).
 3. **Verify yesterday**: `mcp__Zernio_MCP__list_posts` (load the schema with ToolSearch `select:`; `status` published / scheduled, `platform youtube`) and `get_post` for every `zernioPostId` of the previous day in
    `season2-state.json`: `status` must be `published` with `platforms[0].platformPostId`. Write the `videoId` into the state. If a post is `failed`/`partial` read `platforms[0].error` (or `show_failed_posts`), fix the cause,
    schedule it again for the next free slot and `PushNotification` the owner at once. Open `https://www.youtube.com/shorts/<videoId>` (WebFetch) and check it is PUBLIC (not locked private by YouTube): if private → tell the owner.
-4. Zernio is the source of truth for what is scheduled: `list_posts` with `externalId` `sm-s2-<D|E|F>-p<N>-<date>` (and `status scheduled`). A part that already has a post is NEVER made twice.
-5. Decide today's work, per series X in D, E, F: `N = done + 1` from the state (skip a series with done = 15).
+4. Zernio is the source of truth for what is scheduled: `list_posts` with `externalId` `sm-s2-<D|E|F|G>-p<N>-<date>` (and `status scheduled`). A part that already has a post is NEVER made twice.
+5. Decide today's work, per series X in D, E, F, G: `N = done + 1` from the state (skip a series with done = 15).
    **Date rule:** part N goes live on `max(today, date of part N-1 + 1 day)` and in a slot nobody else uses (check `list_posts` for that day). Every part ends with "Part N+1 kal", so a part is never on the
-   same day as its predecessor. (2026-12-24: Season 1 Part 2 A/B/C occupy 18:00/18:10/18:30 that day, so the first Season 2 parts, Part 1 of D/E/F, go out on 2026-12-25.)
+   same day as its predecessor. (2026-12-24: Season 1 Part 2 A/B/C occupy 18:00/18:10/18:30 that day, so the first Season 2 parts, Part 1 of D/E/F/G, go out on 2026-12-25.)
    **Exactly one part per series per run:** if `season2-state.json` lists a *pending* part for the series (made earlier, story folder in the repo, not scheduled yet — Part 1 of series D is pending since 2026-12-24),
    that pending part is today's part: rebuild its MP4 from the folder (no new voice, no new story, see "Rebuild" below), publish and schedule it, and do NOT make another part of that series today. Otherwise make part `N = done + 1`.
    (Production runs one day ahead of the slot: the run of day X makes the parts that go live on X+1, unless the date rule says later.)
@@ -111,7 +111,7 @@ close-ups, a wet ghost man and a scare face) and the demo story inside the templ
 1. `videos/<YYYY-MM-DD>/<NN>-<series>-p<NN>.mp4` (date = the day it goes live; e.g. `videos/2026-12-25/01-D-dus-minute-p01.mp4`), commit, `git -c push.negotiate=true push origin HEAD:main`
    (if the push is rejected with 403 → `PushNotification` as in §1.2, keep going with the rest of the preparation, schedule nothing). `curl -sI <raw URL>` must be HTTP 200 before scheduling.
 2. Schedule with `mcp__Zernio_MCP__create_post` exactly as `TWIST_AUTOMATION.md` §4.2 step 2 (body template, no `profileId`, no `publishNow`, `platformOptions` for YouTube, `visibility public`, `categoryId 24`, `madeForKids false`),
-   `scheduledFor "<date>T18:00:00"` (D) / `T18:10:00` (E) / `T18:30:00` (F), `timezone Asia/Kolkata`, `externalId "sm-s2-<D|E|F>-p<N>-<date>"`. Check the answer: `status scheduled`, `scheduledFor` = 12:30Z / 12:40Z / 13:00Z.
+   `scheduledFor "<date>T18:00:00"` (D) / `T18:10:00` (E) / `T18:30:00` (F) / `T18:40:00` (G), `timezone Asia/Kolkata`, `externalId "sm-s2-<D|E|F|G>-p<N>-<date>"`. Check the answer: `status scheduled`, `scheduledFor` = 12:30Z / 12:40Z / 13:00Z / 13:10Z.
 3. YouTube text (Hinglish, title ≤ 100 chars counting an emoji as 2; no follow/subscribe/like anywhere):
    - title: `<hook of the part in Hinglish> 😨 | <Series title> Part N #shorts`
    - description: hook line 😨 / 2 lines that tease this part without the cliffhanger / `Part N+1 kal shaam <slot> baje.` / `💬 <comment question of the story> Comment mein batao.` (every part, not only 3/6/9/12) / hashtags

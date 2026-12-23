@@ -1,0 +1,17 @@
+{
+ "DEV_SHOUT": {
+  "voice": "Fenrir",
+  "instructions": "The same teenage Indian boy (17), now shouting with wild triumph across the rooftops: loud, excited, one short cry.",
+  "fx": ""
+ },
+ "PAPA": {
+  "voice": "Alnilam",
+  "instructions": "A stern Indian father in his late 40s, hoarse with terror: low, urgent, commanding, each word clipped and loud, shaking at the edge of panic.",
+  "fx": ""
+ },
+ "CHINTU": {
+  "voice": "Zephyr",
+  "instructions": "A small boy's faint laugh heard from very far away in the wind: thin, airy, playful and eerie, only two soft giggles.",
+  "fx": "asetrate=24000*1.1,aresample=24000,atempo=0.9091,aecho=0.7:0.6:90|200:0.45|0.3,highpass=f=220,lowpass=f=3600"
+ }
+}

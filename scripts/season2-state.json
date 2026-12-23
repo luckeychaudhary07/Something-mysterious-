@@ -1,6 +1,6 @@
 {
  "season": 2,
- "rule": "Each day the NEXT part of D (18:00), E (18:10), F (18:30). done = parts already made AND scheduled on Zernio. Parts 1-15 per series, see scripts/series-season2.md. One part per series per day, each on the day after the previous part.",
+ "rule": "Each day the NEXT part of D (18:00), E (18:10), F (18:30), G (18:40). done = parts already made AND scheduled on Zernio. Parts 1-15 per series, see scripts/series-season2.md. One part per series per day, each on the day after the previous part.",
  "style": "anthropic-skills:horror-toon-2-5d (see TOON25D_AUTOMATION.md)",
  "series": [
   {
@@ -16,7 +16,8 @@
      "part": 1,
      "story": "pipeline/toon25d/stories/2026-12-24-D01",
      "date": "2026-12-25",
-     "note": "made 2026-12-24 as the pilot (voice vo.mp3 + story.js in the folder, MP4 not in videos/ yet): rebuild, push, schedule for 2026-12-25 18:00"
+     "video": "videos/2026-12-25/01-D-dus-minute-p01.mp4",
+     "note": "MP4 built 2026-12-24 (checked); needs git push + Zernio schedule for 2026-12-25 18:00"
     }
    ]
   },
@@ -28,7 +29,15 @@
    "done": 0,
    "videoIds": [],
    "zernioPostIds": {},
-   "pending": []
+   "pending": [
+    {
+     "part": 1,
+     "story": "pipeline/toon25d/stories/2026-12-24-E01",
+     "date": "2026-12-25",
+     "video": "videos/2026-12-25/02-E-bhimpur-halt-p01.mp4",
+     "note": "MP4 built 2026-12-24 (checked); needs git push + Zernio schedule for 2026-12-25 18:10"
+    }
+   ]
   },
   {
    "id": "F",
@@ -38,9 +47,36 @@
    "done": 0,
    "videoIds": [],
    "zernioPostIds": {},
-   "pending": []
+   "pending": [
+    {
+     "part": 1,
+     "story": "pipeline/toon25d/stories/2026-12-24-F01",
+     "date": "2026-12-25",
+     "video": "videos/2026-12-25/03-F-kati-patang-p01.mp4",
+     "note": "MP4 built 2026-12-24 (checked); needs git push + Zernio schedule for 2026-12-25 18:30"
+    }
+   ]
+  },
+  {
+   "id": "G",
+   "name": "Maa Ka Tiffin",
+   "slot": "18:40",
+   "parts": 15,
+   "done": 0,
+   "videoIds": [],
+   "zernioPostIds": {},
+   "pending": [
+    {
+     "part": 1,
+     "story": "pipeline/toon25d/stories/2026-12-24-G01",
+     "date": "2026-12-25",
+     "video": "videos/2026-12-25/04-G-maa-ka-tiffin-p01.mp4",
+     "note": "MP4 built 2026-12-24 (checked); needs git push + Zernio schedule for 2026-12-25 18:40"
+    }
+   ]
   }
  ],
  "season1_note": "Season 1 (A Kuan Bulata Hai, B Dudh Ke Packet, C Mannat Ka Dhaaga, Horror Cinema Toon) STOPPED after Part 2 (owner 2026-12-24: forget the old animations). Never make Part 3+ of A/B/C.",
- "pending_rule": "pending = a part whose story folder is in the repo but is not scheduled on Zernio yet; it is that series' part for the run (see TOON25D_AUTOMATION.md section 1)."
+ "pending_rule": "pending = a part whose story folder is in the repo but is not scheduled on Zernio yet; it is that series' part for the run (see TOON25D_AUTOMATION.md section 1).",
+ "slots_note": "Owner 2026-12-24 asked for 4 videos a day: 18:00 D, 18:10 E, 18:30 F, 18:40 G (he also named 18:20 once: ambiguous, no 5th series yet)."
 }

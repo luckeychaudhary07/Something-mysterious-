@@ -1,0 +1,32 @@
+[
+ {
+  "who": "DEV",
+  "start": 0.0,
+  "end": 5.56
+ },
+ {
+  "who": "DEV_SHOUT",
+  "start": 5.71,
+  "end": 6.87
+ },
+ {
+  "who": "DEV",
+  "start": 7.02,
+  "end": 36.61
+ },
+ {
+  "who": "PAPA",
+  "start": 36.76,
+  "end": 39.58
+ },
+ {
+  "who": "CHINTU",
+  "start": 39.73,
+  "end": 40.791
+ },
+ {
+  "who": "DEV",
+  "start": 40.941,
+  "end": 42.921
+ }
+]

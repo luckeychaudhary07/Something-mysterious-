@@ -102,3 +102,38 @@ string as the boy leaned out for the kite, and cut it; Chintu fell. Gupta told t
 13. Gupta confesses from the edge: he cut the string for a rare kite; Chintu lunged; he lied. The lane hears it. CLIFF: the string goes slack, then pulls Dev again: "Ek kaam baaki hai."
 14. Climax: Papa, Tau, Shabbir and Dev on the roof. "Maaf kar dena yaar." The scissors cut clean at last; the kite climbs with no wind. CLIFF: a boy's laugh from very high up, exactly 5:41.
 15. Next Sankranti, Dev's first clean kite; STING: a cut kite drifts down and lands at his feet, yellow with a black eye, a new tag "Chintu 7B" and one line in a child's hand: "Is saal bhi udayenge?"
+
+---------------------------------------------------------------------------------------------------------------------------------------
+
+## G. "Maa Ka Tiffin" (18:40) (added 2026-12-24 after the owner asked for a 4th daily video at 6:40)
+
+**Hook (Part 1):** "Meri maa ko gaye teen mahine ho gaye. Phir bhi roz dopahar 1:10 par mere hostel ke darwaze par unka tiffin aata hai. Garam. Aur chautha dibba hamesha bhaari hota hai."
+**Narrator:** Kabir (19, from Gorakhpur), NEET aspirant in Kota, Room 214 of "Laxmi Boys PG". **Time signature:** 1:10 pm (lunch), the kitchen bell at 1:00.
+**Cast:** Maa Shobha (died in a bus accident on the Kota highway, 3 months ago, the night after Kabir told her on the phone "Mat aana, mujhe tumhari zaroorat nahi"; only her hands with green bangles and turmeric are ever shown),
+Papa Anil (phone, hides what Maa was doing on that bus), Girija aunty (62, hostel owner's widow, keeps the rule card), Faizan (roommate, jokes when scared), Bhola kaka (old mess cook, never steps into the kitchen after 1:00),
+"Amma" Shanti Devi (the 2008 cook, ghost, only a silhouette behind the kitchen's iron door and her ladle), three boys of 2008: Rohan, Imran, Vikas (ghosts, only seen as steam handprints and three extra empty plates).
+**Place for the 2.5D scenes:** a corridor of yellow tube-lights and doors, Room 214 (two beds, study table, a tiffin-sized empty space on the shelf), the mess hall with long benches and steel plates, the kitchen with a rusted iron fire-exit
+door that is bolted from OUTSIDE, the roof water tank, the railway bus-stand, Kabir's phone screen. A steel 4-box tiffin (lids with a dent and a green rubber band), steam.
+**The rule (Girija aunty's laminated card on the corridor wall):** "Tiffin ka chautha dibba kabhi mat kholna. Teen se zyada khaana is hostel mein bhi nahi." Boxes 1-3 hold Maa's exact food (aloo paratha, kadhi, sevaiyan). Box 4 is heavy and warm and something scratches inside.
+**What is really happening:** Dec 2008, night. The owner Mr Chauhan had the kitchen fire-exit bolted from outside to stop grain theft. A cylinder caught fire; cook Amma Shanti Devi and three boys who had come for midnight rotis (Rohan, Imran, Vikas) died behind that door.
+Chauhan paid the families and called it "short circuit". Girija aunty knew and has kept the rule card ever since. Amma still cooks: for every boy who has lost his mother she sends HIS mother's food, so he never feels alone. Boxes 1-3 are love. Box 4 is the kitchen,
+the four of them still inside; whoever opens it lets the fire out into the hostel (it happened to Ravi bhaiya of Room 214 in 2019: he opened it and was found sitting in the burnt kitchen, "missing" ever since). The real wound is Kabir's: Maa was on that bus coming to Kota with a tiffin
+because he had cried on the phone about the food. The tiffin that arrives is the one she packed. The ghosts can only be freed by someone unbolting the door from outside and ending the lie.
+**Clue table (plant -> pay):** green rubber band round the tiffin (P1) -> Maa's (P12); three extra plates in the mess (P4) -> Rohan/Imran/Vikas (P9/P13); scorch under the whitewash of the kitchen wall (P5) -> 2008 (P8);
+the card's last line "teen se zyada" (P1) -> three boys + Amma = four boxes (P10); Bhola's burnt hand (P7) -> he tried to open the door in 2008 and never forgave himself (P11/P13); Ravi bhaiya's name scratched on the shelf (P6) -> the burnt kitchen (P13); Papa's silence about the bus (P3) -> P12.
+
+1. **Cold open:** Kota, 1:10, the tiffin on the doorstep, Maa's green rubber band, the steam smells like home. He eats; box 4 scratches. CLIFF: a bangle chimes inside box 4 and Faizan whispers "Kabir, teri maa ko to..." (He knows).
+2. Recap: three months, the call, the accident. Girija aunty's card on the wall; she takes the tiffin, sniffs it: "Teen dibbe. Chautha mat chhuna." CLIFF: she is crying and washing her hands in salt water.
+3. Kabir calls Papa: "Maa kahan ja rahi thi us raat?" Papa goes quiet: "Tu tiffin kaise bhej raha hai?" CLIFF: "Tera kaun sa tiffin?" Comment Q: what food reminds you of someone you lost?
+4. The mess at 1:00: three extra empty plates always laid; Bhola kaka does not stay past 1:00. CLIFF: Faizan's plate is filled by itself, hot dal.
+5. Night: scratching behind the kitchen's fire-exit door; the whitewash flakes: black scorch. CLIFF: a child's handprint in steam on the glass.
+6. Room 214: under the shelf paper, "Ravi, 2019" is scratched in; Girija: "Wo bhi chautha dibba..." and stops. CLIFF: she steps out of the room backwards and whispers: "Kal wo tumhein bulayegi."
+7. Bhola kaka's burnt palm; he tells about 2008 in half sentences, Amma, "teen ladke aur Amma", "Chauhan sahab ne kundi lagwayi thi". CLIFF: "Kundi baahar se thi."
+8. A newspaper: "Shorting in Laxmi PG mess, 4 dead". Kabir reads names. CLIFF: Faizan: "Ye teen ladke ki tasveer... ye mere bed ke neeche rakhi photo hai."
+9. Day 5 tiffin: box 3 is sevaiyan, with a child's voice: "Aap bhi akele ho?" Rohan speaks from the steam. CLIFF: box 4 begins to lift its own lid.
+10. Girija forces it shut: "Chautha dibba Amma ka hai, usme unki aag hai." Faizan: "To fir pehle teen kisne bheje?" CLIFF: Girija: "Wo sirf unhe bhejti hai jinki maa chali gayi." Comment Q: who feeds you when you are away from home?
+11. Kabir sees the shapes behind the kitchen glass. Bhola: "Wo darwaza khulwana chahti hai, par agar andar wale nikle to hum sab jal jayenge." CLIFF: a bangle is dropped on the doorstep.
+12. Papa finally tells: Maa was on the Kota bus carrying a tiffin because Kabir had cried about the mess food. CLIFF: Kabir: "Maine usse kaha tha mat aana."
+13. Night: Girija confesses the cover-up and the owner's death by guilt; Kabir decides to unbolt the door from outside at 1:10. CLIFF: Faizan, Bhola and Girija hold the lamp; the bolt is rusted solid.
+14. Climax: the door opens; fire that is not fire rushes through the corridor; four silhouettes; a woman in a stained apron; Amma puts the ladle in Kabir's hand: "Beta, khaa le." The three boys walk out holding hands; Maa's green bangle falls. CLIFF: the corridor lights flicker and the card falls off the wall.
+15. Morning: kitchen open; Girija serves everyone; a letter in the steel tiffin in Maa's writing: "Beta, chaar dibbe laayi hoon. Chautha tere liye hai, mere liye nahi." STING: 1:10 next day, a normal delivery boy knocks: "Kabir, tiffin aaya hai." There is no order.

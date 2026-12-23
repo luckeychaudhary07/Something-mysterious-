@@ -1,0 +1,12 @@
+{
+ "RAMPHAL": {
+  "voice": "Algenib",
+  "instructions": "A very old railway porter in his seventies: a cracked, raspy, low voice, slow and weary, giving a quiet warning he has repeated for twenty years, with tired guilt under every word. Short pauses between the rules.",
+  "fx": "asetrate=24000*0.94,aresample=24000,atempo=1.0638,atempo=1.1,lowpass=f=4800,highpass=f=90"
+ },
+ "STATION_PA": {
+  "voice": "Aoede",
+  "instructions": "A railway station announcer woman from a rusted loudspeaker: formal, flat, slow and hollow, each word evenly spaced, as if a recording that should not be playing.",
+  "fx": "highpass=f=380,lowpass=f=3000,acompressor=threshold=-20dB:ratio=5,aecho=0.7:0.6:130|260:0.5|0.35"
+ }
+}

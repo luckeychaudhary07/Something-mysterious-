@@ -1,0 +1,116 @@
+[
+ {
+  "seg": 0,
+  "cap": "Maine ek *patang* kaati.",
+  "w0": 0,
+  "w1": 4
+ },
+ {
+  "seg": 0,
+  "cap": "Aur uski dor... *mere haath se kabhi utri hi nahi.*",
+  "w0": 4,
+  "w1": 15
+ },
+ {
+  "seg": 1,
+  "cap": "*WO KAATA!*"
+ },
+ {
+  "seg": 2,
+  "cap": "*Sankranti* ki subah. Jaipur, hamari chhat.",
+  "w0": 0,
+  "w1": 6
+ },
+ {
+  "seg": 2,
+  "cap": "Peeli *patang*, kaali *aankh.*",
+  "w0": 6,
+  "w1": 10
+ },
+ {
+  "seg": 2,
+  "cap": "Naani ka *niyam* tha,",
+  "w0": 10,
+  "w1": 14
+ },
+ {
+  "seg": 2,
+  "cap": "*kati dor* kabhi mat lapetna.",
+  "w0": 14,
+  "w1": 19
+ },
+ {
+  "seg": 2,
+  "cap": "Main hansa... aur *lapet li.*",
+  "w0": 19,
+  "w1": 24
+ },
+ {
+  "seg": 2,
+  "cap": "Shaam *5:41* baje.",
+  "w0": 24,
+  "w1": 27
+ },
+ {
+  "seg": 2,
+  "cap": "*Hawa* bilkul band thi.",
+  "w0": 27,
+  "w1": 31
+ },
+ {
+  "seg": 2,
+  "cap": "Phir bhi *dor kas gayi.*",
+  "w0": 31,
+  "w1": 36
+ },
+ {
+  "seg": 2,
+  "cap": "Patang aasmaan mein *ruki rahi.*",
+  "w0": 36,
+  "w1": 41
+ },
+ {
+  "seg": 2,
+  "cap": "Mere *pair* chalne lage.",
+  "w0": 41,
+  "w1": 45
+ },
+ {
+  "seg": 2,
+  "cap": "*Ek* kadam... *do* kadam...",
+  "w0": 45,
+  "w1": 49
+ },
+ {
+  "seg": 2,
+  "cap": "Chhat ke *kinare* ki taraf.",
+  "w0": 49,
+  "w1": 54
+ },
+ {
+  "seg": 2,
+  "cap": "Mere pair mere *the hi nahi.*",
+  "w0": 54,
+  "w1": 60
+ },
+ {
+  "seg": 2,
+  "cap": "*Papa* ne mujhe jakad liya.",
+  "w0": 60,
+  "w1": 65
+ },
+ {
+  "seg": 2,
+  "cap": "Unka chehra *safed* tha.",
+  "w0": 65,
+  "w1": 69
+ },
+ {
+  "seg": 3,
+  "cap": "\"Ise *kaat* de. *Abhi!*\""
+ },
+ {
+  "seg": 5,
+  "cap": "*Part 2* kal."
+ }
+]

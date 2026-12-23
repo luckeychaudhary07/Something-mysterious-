@@ -1,0 +1,128 @@
+[
+ {
+  "seg": 0,
+  "w0": 0,
+  "w1": 8,
+  "cap": "Meri *maa* ko gaye *teen mahine* ho gaye."
+ },
+ {
+  "seg": 0,
+  "w0": 8,
+  "w1": 14,
+  "cap": "Phir bhi roz dopahar *1:10* par"
+ },
+ {
+  "seg": 0,
+  "w0": 14,
+  "w1": 19,
+  "cap": "Unka *tiffin* aata hai. *Garam.*"
+ },
+ {
+  "seg": 0,
+  "w0": 19,
+  "w1": 22,
+  "cap": "*Kota.* Kamra *214.*"
+ },
+ {
+  "seg": 0,
+  "w0": 22,
+  "w1": 26,
+  "cap": "Steel ke *chaar dibbe,*"
+ },
+ {
+  "seg": 0,
+  "w0": 26,
+  "w1": 33,
+  "cap": "aur upar Maa ki *hari rubber band.*"
+ },
+ {
+  "seg": 1,
+  "w0": 0,
+  "w1": 4,
+  "cap": "Pehle teen dibbon mein,"
+ },
+ {
+  "seg": 1,
+  "w0": 4,
+  "w1": 9,
+  "cap": "Bilkul *unke haath* ka khaana."
+ },
+ {
+  "seg": 1,
+  "w0": 9,
+  "w1": 14,
+  "cap": "Aloo paratha. Kadhi. Sevaiyan."
+ },
+ {
+  "seg": 1,
+  "w0": 14,
+  "w1": 18,
+  "cap": "Main rote-rote *kha gaya.*"
+ },
+ {
+  "seg": 1,
+  "w0": 18,
+  "w1": 24,
+  "cap": "Par *chautha dibba* bhaari tha. *Garam.*"
+ },
+ {
+  "seg": 1,
+  "w0": 24,
+  "w1": 28,
+  "cap": "Aur uske andar se..."
+ },
+ {
+  "seg": 1,
+  "w0": 28,
+  "w1": 34,
+  "cap": "*Khurchne* ki aawaz aa rahi thi."
+ },
+ {
+  "seg": 2,
+  "w0": 0,
+  "w1": 7,
+  "cap": "Deewar par *Aunty ka card* laga tha."
+ },
+ {
+  "seg": 2,
+  "w0": 7,
+  "w1": 12,
+  "cap": "*Chautha dibba kabhi mat kholna.*"
+ },
+ {
+  "seg": 2,
+  "w0": 12,
+  "w1": 17,
+  "cap": "Maine dhakkan par haath rakha."
+ },
+ {
+  "seg": 2,
+  "w0": 17,
+  "w1": 18,
+  "cap": "Andar..."
+ },
+ {
+  "seg": 2,
+  "w0": 18,
+  "w1": 20,
+  "cap": "*Chudi khanki.*"
+ },
+ {
+  "seg": 3,
+  "w0": 0,
+  "w1": 1,
+  "cap": "*Kabir...*"
+ },
+ {
+  "seg": 3,
+  "w0": 1,
+  "w1": 4,
+  "cap": "Teri maa *to...*"
+ },
+ {
+  "seg": 4,
+  "w0": 0,
+  "w1": 3,
+  "cap": "*Part 2* kal."
+ }
+]

@@ -1,0 +1,137 @@
+{
+ "D_voice": 41.91,
+ "caps": [
+  [
+   0.37,
+   1.51,
+   "Maine ek *patang* kaati."
+  ],
+  [
+   1.91,
+   5.18,
+   "Aur uski dor... *mere haath se kabhi utri hi nahi.*"
+  ],
+  [
+   5.48,
+   6.57,
+   "*WO KAATA!*"
+  ],
+  [
+   6.77,
+   9.79,
+   "*Sankranti* ki subah. Jaipur, hamari chhat."
+  ],
+  [
+   10.69,
+   12.45,
+   "Peeli *patang*, kaali *aankh.*"
+  ],
+  [
+   12.82,
+   13.79,
+   "Naani ka *niyam* tha,"
+  ],
+  [
+   13.99,
+   15.57,
+   "*kati dor* kabhi mat lapetna."
+  ],
+  [
+   15.75,
+   17.72,
+   "Main hansa... aur *lapet li.*"
+  ],
+  [
+   17.99,
+   19.74,
+   "Shaam *5:41* baje."
+  ],
+  [
+   20.14,
+   21.62,
+   "*Hawa* bilkul band thi."
+  ],
+  [
+   21.98,
+   23.69,
+   "Phir bhi *dor kas gayi.*"
+  ],
+  [
+   24.06,
+   25.37,
+   "Patang aasmaan mein *ruki rahi.*"
+  ],
+  [
+   25.93,
+   27.17,
+   "Mere *pair* chalne lage."
+  ],
+  [
+   27.36,
+   28.94,
+   "*Ek* kadam... *do* kadam..."
+  ],
+  [
+   29.4,
+   30.77,
+   "Chhat ke *kinare* ki taraf."
+  ],
+  [
+   31.17,
+   32.96,
+   "Mere pair mere *the hi nahi.*"
+  ],
+  [
+   33.32,
+   34.61,
+   "*Papa* ne mujhe jakad liya."
+  ],
+  [
+   34.91,
+   36.11,
+   "Unka chehra *safed* tha."
+  ],
+  [
+   36.33,
+   38.69,
+   "\"Ise *kaat* de. *Abhi!*\""
+  ],
+  [
+   40.26,
+   41.91,
+   "*Part 2* kal."
+  ]
+ ],
+ "clips": [
+  [
+   0.25,
+   5.33,
+   "DEV"
+  ],
+  [
+   5.48,
+   6.64,
+   "DEV_SHOUT"
+  ],
+  [
+   6.79,
+   36.18,
+   "DEV"
+  ],
+  [
+   36.33,
+   38.91,
+   "PAPA"
+  ],
+  [
+   39.06,
+   40.12,
+   "CHINTU"
+  ],
+  [
+   40.27,
+   41.93,
+   "DEV"
+  ]
+ ]
+}

@@ -1,0 +1,134 @@
+[
+{
+"seg": 0,
+"w0": 0,
+"w1": 7,
+"cap": "Teesre din *register* mein ek entry mili."
+},
+{
+"seg": 0,
+"w0": 7,
+"w1": 10,
+"cap": "Meri *likhawat* mein."
+},
+{
+"seg": 0,
+"w0": 10,
+"w1": 16,
+"cap": "Jo maine *likhi hi nahi thi.*"
+},
+{
+"seg": 0,
+"w0": 16,
+"w1": 19,
+"cap": "*Up 1:15.*"
+},
+{
+"seg": 0,
+"w0": 19,
+"w1": 21,
+"cap": "*212 yatri.*"
+},
+{
+"seg": 0,
+"w0": 21,
+"w1": 23,
+"cap": "*Ticket zero.*"
+},
+{
+"seg": 1,
+"w0": 0,
+"w1": 7,
+"cap": "Teen din pehle main *Bhimpur Halt* pahuncha."
+},
+{
+"seg": 1,
+"w0": 7,
+"w1": 9,
+"cap": "Ghana *kohra.*"
+},
+{
+"seg": 1,
+"w0": 9,
+"w1": 12,
+"cap": "Pehli raat. *Akele.*"
+},
+{
+"seg": 2,
+"w0": 0,
+"w1": 4,
+"cap": "*1:15* par ghanti bajegi."
+},
+{
+"seg": 2,
+"w0": 4,
+"w1": 6,
+"cap": "*Uthna mat.*"
+},
+{
+"seg": 2,
+"w0": 6,
+"w1": 10,
+"cap": "*Hari laltain* mat dikhana."
+},
+{
+"seg": 2,
+"w0": 10,
+"w1": 13,
+"cap": "*Ticket* mat bechna."
+},
+{
+"seg": 3,
+"w0": 0,
+"w1": 7,
+"cap": "Yahan raat ko koi *gaadi* nahi rukti."
+},
+{
+"seg": 3,
+"w0": 7,
+"w1": 11,
+"cap": "Phir *ghanti* kiske liye?"
+},
+{
+"seg": 3,
+"w0": 11,
+"w1": 13,
+"cap": "*Ghanti baji.*"
+},
+{
+"seg": 4,
+"w0": 0,
+"w1": 4,
+"cap": "*Yatrigan* kripya dhyan dein."
+},
+{
+"seg": 4,
+"w0": 4,
+"w1": 8,
+"cap": "*Gaadi aa rahi hai.*"
+},
+{
+"seg": 5,
+"w0": 0,
+"w1": 5,
+"cap": "Speaker saalon se *kharab* tha."
+},
+{
+"seg": 5,
+"w0": 5,
+"w1": 10,
+"cap": "Line par koi *batti* nahi."
+},
+{
+"seg": 5,
+"w0": 10,
+"w1": 14,
+"cap": "Phir bhi *seeti baji.*"
+},
+{
+"seg": 5,
+"w0": 14,
+"w1": 17,
+"cap": "*Part 2* kal."
+}
+]

@@ -1,133 +1,168 @@
 {
- "_doc": "One voice per character (owner, 2026-12-13). All Speko audio_synthesize, model gemini-3.8-flash-lite-tts, constraints.allowedProviders.tts [google-tts], intent {language hi, region IN, optimizeFor accuracy}. 'fx' is an ffmpeg -af chain applied by mkvo.py after synthesis. New series: keep the SAME voice for the same role, give every new character a clearly different voice+fx.",
- "NARR": {
-  "voice": "Charon",
-  "instructions": "Hindi horror-movie trailer narrator: deep, dark, suspenseful and gripping, with tension in every line. Keep a steady, fairly brisk storytelling pace (about 170 words per minute) like a YouTube Shorts horror narrator: short pauses only, at most half a second at '...'. Drop to a tense hush on the scary lines.",
-  "fx": ""
- },
- "DAADI": {
-  "voice": "Kore",
-  "instructions": "An old, frail village grandmother: hoarse, trembling, slow and fearful, dropping to a scared whisper on the last words.",
-  "fx": "highpass=f=120,aecho=0.6:0.3:35:0.12"
- },
- "BAABA": {
-  "voice": "Puck",
-  "instructions": "A very old, raspy hukka baba: slow, low, gravelly and mysterious, long pauses, as if he knows terrible secrets.",
-  "fx": "asetrate=24000*0.86,aresample=24000,atempo=1.1628,lowpass=f=4200"
- },
- "KAMLA": {
-  "voice": "Aoede",
-  "instructions": "A ghost woman: a cold, hollow, breathy whisper with a hint of a sob, slow and chilling, as if speaking from far underground.",
-  "fx": "asetrate=24000*0.94,aresample=24000,atempo=1.0638,aecho=0.8:0.7:90|180:0.45|0.3,highpass=f=150"
- },
- "BALAK": {
-  "voice": "Zephyr",
-  "instructions": "A small ghost child: thin, high, innocent, flat and eerie, sing-song, slightly too calm.",
-  "fx": "asetrate=24000*1.12,aresample=24000,atempo=0.8929,aecho=0.7:0.6:70|140:0.4|0.25"
- },
- "PRETA": {
-  "voice": "Puck",
-  "instructions": "A monstrous preta: a deep, growling, rasping voice, slow, menacing, barely human.",
-  "fx": "asetrate=24000*0.74,aresample=24000,atempo=1.3514,aecho=0.8:0.8:120|240:0.5|0.35,acompressor=threshold=-18dB:ratio=6"
- },
- "GEN_MAN": {
-  "voice": "Puck",
-  "instructions": "A young Indian man: natural, expressive, a little nervous. Brisk pace, no long pauses.",
-  "fx": ""
- },
- "GEN_WOMAN": {
-  "voice": "Kore",
-  "instructions": "An adult Indian woman: warm, worried and clear. Brisk pace, no long pauses.",
-  "fx": ""
- },
- "GEN_GIRL": {
-  "voice": "Zephyr",
-  "instructions": "A young Indian woman or girl: bright, quick, frightened.",
-  "fx": ""
- },
- "GEN_ELDER_M": {
-  "voice": "Puck",
-  "instructions": "An old Indian man: slow, gravelly and weary.",
-  "fx": "asetrate=24000*0.88,aresample=24000,atempo=1.1364,lowpass=f=4500"
- },
- "GEN_GHOST_F": {
-  "voice": "Aoede",
-  "instructions": "A ghost woman: a cold, hollow, breathy whisper, slow and chilling.",
-  "fx": "asetrate=24000*0.94,aresample=24000,atempo=1.0638,aecho=0.8:0.7:90|180:0.45|0.3,highpass=f=150"
- },
- "GEN_CHILD": {
-  "voice": "Zephyr",
-  "instructions": "A small child: thin, high, innocent, flat and eerie.",
-  "fx": "asetrate=24000*1.12,aresample=24000,atempo=0.8929,aecho=0.7:0.6:70|140:0.4|0.25"
- },
- "GEN_GHOST_M": {
-  "voice": "Puck",
-  "instructions": "A male ghost: deep, hollow, growling, slow and menacing. Brisk pace, no long pauses.",
-  "fx": "asetrate=24000*0.76,aresample=24000,atempo=1.3158,aecho=0.8:0.8:120|240:0.5|0.35,acompressor=threshold=-18dB:ratio=6"
- },
- "GEN_PHONE": {
-  "voice": "Charon",
-  "instructions": "A panicking, sobbing young man on an emergency phone call, crying and shouting for help, fast, breathless.",
-  "fx": "highpass=f=450,lowpass=f=2800,acompressor=threshold=-20dB:ratio=5,aecho=0.6:0.4:25:0.25"
- },
- "GEN_RADIO": {
-  "voice": "Fenrir",
-  "instructions": "An old radio news announcer: formal, flat, solemn and clipped.",
-  "fx": "highpass=f=300,lowpass=f=3400,acompressor=threshold=-20dB:ratio=5,aecho=0.5:0.4:30:0.2"
- },
- "A_DADI": {
-  "voice": "Kore",
-  "instructions": "An old, frail village grandmother: hoarse, trembling, urgent and terrified, almost screaming on the last words. Brisk pace, no long pauses.",
-  "fx": "highpass=f=120,aecho=0.6:0.3:35:0.12"
- },
- "KUAN_MAA": {
-  "voice": "Leda",
-  "instructions": "A mother's loving voice calling her son, warm but slightly too slow and hollow, as if echoing from deep inside a well. Brisk pace, no long pauses.",
-  "fx": "aecho=0.6:0.5:70|140:0.35|0.22,lowpass=f=5200"
- },
- "AUNTY": {
-  "voice": "Callirrhoe",
-  "instructions": "A stern elderly neighbour aunty giving a serious, hushed warning, low and firm. Brisk pace, no long pauses.",
-  "fx": "asetrate=24000*0.95,aresample=24000,atempo=1.0526"
- },
- "BUDDHIYA": {
-  "voice": "Kore",
-  "instructions": "A very old village woman, cracked and raspy, slow, speaking an ancient warning like a curse. Brisk pace, no long pauses.",
-  "fx": "asetrate=24000*0.82,aresample=24000,atempo=1.2195,lowpass=f=4200"
- },
- "C_BABA": {
-  "voice": "Puck",
-  "instructions": "A sick old father speaking in a flat, hollow, emotionless whisper, as if something else is speaking through him. Brisk pace, no long pauses.",
-  "fx": "asetrate=24000*0.9,aresample=24000,atempo=1.1111,aecho=0.7:0.5:80|160:0.4|0.25"
- },
- "CHHOTU_B": {
-  "voice": "Puck",
-  "instructions": "A cheerful, cheeky 8-year-old Indian boy, bright and quick, suddenly scared at the end.",
-  "fx": "asetrate=24000*1.18,aresample=24000,atempo=0.8475"
- },
- "TANYA": {
-  "voice": "Leda",
-  "instructions": "A young Indian woman telling a true ghost story in a hushed, frightened, intimate voice: natural, fairly brisk (about 170 words per minute), short pauses only (half a second at most at '...'). Drop to a tense hush on the scary lines.",
-  "fx": ""
- },
- "DADDU": {
-  "voice": "Charon",
-  "instructions": "A drowned old man counting in the dark: a wet, hollow, slow whisper, as if speaking from under water, flat and patient, each number on its own breath.",
-  "fx": "asetrate=24000*0.88,aresample=24000,atempo=1.1364,aecho=0.8:0.6:80|170:0.4|0.28,highpass=f=100,lowpass=f=3800"
- },
- "DADI_SCREAM": {
-  "voice": "Kore",
-  "instructions": "An old village grandmother screaming in panic: hoarse, cracking, urgent, very loud, terrified.",
-  "fx": "highpass=f=120,aecho=0.6:0.3:35:0.12"
- },
- "ARYAN": {
-  "voice": "Puck",
-  "instructions": "A young Indian man (23) telling a true ghost story in a hushed, nervous, intimate voice: natural, fairly brisk (about 175 words per minute), very short pauses only. Drop to a tense hush on the scary lines.",
-  "fx": ""
- },
- "DEV": {
-  "voice": "Fenrir",
-  "instructions": "A teenage Indian boy (17) telling a true ghost story in a hushed, scared, intimate voice: natural, fairly brisk (about 175 words per minute), very short pauses only. Drop to a tense hush on the scary lines.",
-  "fx": ""
- }
+  "_doc": "One voice per character (owner, 2026-12-13). All Speko audio_synthesize, model gemini-3.8-flash-lite-tts, constraints.allowedProviders.tts [google-tts], intent {language hi, region IN, optimizeFor accuracy}. 'fx' is an ffmpeg -af chain applied by mkvo.py after synthesis. New series: keep the SAME voice for the same role, give every new character a clearly different voice+fx.",
+  "NARR": {
+    "voice": "Charon",
+    "instructions": "Hindi horror-movie trailer narrator: deep, dark, suspenseful and gripping, with tension in every line. Keep a steady, fairly brisk storytelling pace (about 170 words per minute) like a YouTube Shorts horror narrator: short pauses only, at most half a second at '...'. Drop to a tense hush on the scary lines.",
+    "fx": ""
+  },
+  "DAADI": {
+    "voice": "Kore",
+    "instructions": "An old, frail village grandmother: hoarse, trembling, slow and fearful, dropping to a scared whisper on the last words.",
+    "fx": "highpass=f=120,aecho=0.6:0.3:35:0.12"
+  },
+  "BAABA": {
+    "voice": "Puck",
+    "instructions": "A very old, raspy hukka baba: slow, low, gravelly and mysterious, long pauses, as if he knows terrible secrets.",
+    "fx": "asetrate=24000*0.86,aresample=24000,atempo=1.1628,lowpass=f=4200"
+  },
+  "KAMLA": {
+    "voice": "Aoede",
+    "instructions": "A ghost woman: a cold, hollow, breathy whisper with a hint of a sob, slow and chilling, as if speaking from far underground.",
+    "fx": "asetrate=24000*0.94,aresample=24000,atempo=1.0638,aecho=0.8:0.7:90|180:0.45|0.3,highpass=f=150"
+  },
+  "BALAK": {
+    "voice": "Zephyr",
+    "instructions": "A small ghost child: thin, high, innocent, flat and eerie, sing-song, slightly too calm.",
+    "fx": "asetrate=24000*1.12,aresample=24000,atempo=0.8929,aecho=0.7:0.6:70|140:0.4|0.25"
+  },
+  "PRETA": {
+    "voice": "Puck",
+    "instructions": "A monstrous preta: a deep, growling, rasping voice, slow, menacing, barely human.",
+    "fx": "asetrate=24000*0.74,aresample=24000,atempo=1.3514,aecho=0.8:0.8:120|240:0.5|0.35,acompressor=threshold=-18dB:ratio=6"
+  },
+  "GEN_MAN": {
+    "voice": "Puck",
+    "instructions": "A young Indian man: natural, expressive, a little nervous. Brisk pace, no long pauses.",
+    "fx": ""
+  },
+  "GEN_WOMAN": {
+    "voice": "Kore",
+    "instructions": "An adult Indian woman: warm, worried and clear. Brisk pace, no long pauses.",
+    "fx": ""
+  },
+  "GEN_GIRL": {
+    "voice": "Zephyr",
+    "instructions": "A young Indian woman or girl: bright, quick, frightened.",
+    "fx": ""
+  },
+  "GEN_ELDER_M": {
+    "voice": "Puck",
+    "instructions": "An old Indian man: slow, gravelly and weary.",
+    "fx": "asetrate=24000*0.88,aresample=24000,atempo=1.1364,lowpass=f=4500"
+  },
+  "GEN_GHOST_F": {
+    "voice": "Aoede",
+    "instructions": "A ghost woman: a cold, hollow, breathy whisper, slow and chilling.",
+    "fx": "asetrate=24000*0.94,aresample=24000,atempo=1.0638,aecho=0.8:0.7:90|180:0.45|0.3,highpass=f=150"
+  },
+  "GEN_CHILD": {
+    "voice": "Zephyr",
+    "instructions": "A small child: thin, high, innocent, flat and eerie.",
+    "fx": "asetrate=24000*1.12,aresample=24000,atempo=0.8929,aecho=0.7:0.6:70|140:0.4|0.25"
+  },
+  "GEN_GHOST_M": {
+    "voice": "Puck",
+    "instructions": "A male ghost: deep, hollow, growling, slow and menacing. Brisk pace, no long pauses.",
+    "fx": "asetrate=24000*0.76,aresample=24000,atempo=1.3158,aecho=0.8:0.8:120|240:0.5|0.35,acompressor=threshold=-18dB:ratio=6"
+  },
+  "GEN_PHONE": {
+    "voice": "Charon",
+    "instructions": "A panicking, sobbing young man on an emergency phone call, crying and shouting for help, fast, breathless.",
+    "fx": "highpass=f=450,lowpass=f=2800,acompressor=threshold=-20dB:ratio=5,aecho=0.6:0.4:25:0.25"
+  },
+  "GEN_RADIO": {
+    "voice": "Fenrir",
+    "instructions": "An old radio news announcer: formal, flat, solemn and clipped.",
+    "fx": "highpass=f=300,lowpass=f=3400,acompressor=threshold=-20dB:ratio=5,aecho=0.5:0.4:30:0.2"
+  },
+  "A_DADI": {
+    "voice": "Kore",
+    "instructions": "An old, frail village grandmother: hoarse, trembling, urgent and terrified, almost screaming on the last words. Brisk pace, no long pauses.",
+    "fx": "highpass=f=120,aecho=0.6:0.3:35:0.12"
+  },
+  "KUAN_MAA": {
+    "voice": "Leda",
+    "instructions": "A mother's loving voice calling her son, warm but slightly too slow and hollow, as if echoing from deep inside a well. Brisk pace, no long pauses.",
+    "fx": "aecho=0.6:0.5:70|140:0.35|0.22,lowpass=f=5200"
+  },
+  "AUNTY": {
+    "voice": "Callirrhoe",
+    "instructions": "A stern elderly neighbour aunty giving a serious, hushed warning, low and firm. Brisk pace, no long pauses.",
+    "fx": "asetrate=24000*0.95,aresample=24000,atempo=1.0526"
+  },
+  "BUDDHIYA": {
+    "voice": "Kore",
+    "instructions": "A very old village woman, cracked and raspy, slow, speaking an ancient warning like a curse. Brisk pace, no long pauses.",
+    "fx": "asetrate=24000*0.82,aresample=24000,atempo=1.2195,lowpass=f=4200"
+  },
+  "C_BABA": {
+    "voice": "Puck",
+    "instructions": "A sick old father speaking in a flat, hollow, emotionless whisper, as if something else is speaking through him. Brisk pace, no long pauses.",
+    "fx": "asetrate=24000*0.9,aresample=24000,atempo=1.1111,aecho=0.7:0.5:80|160:0.4|0.25"
+  },
+  "CHHOTU_B": {
+    "voice": "Puck",
+    "instructions": "A cheerful, cheeky 8-year-old Indian boy, bright and quick, suddenly scared at the end.",
+    "fx": "asetrate=24000*1.18,aresample=24000,atempo=0.8475"
+  },
+  "TANYA": {
+    "voice": "Leda",
+    "instructions": "A young Indian woman telling a true ghost story in a hushed, frightened, intimate voice: natural, fairly brisk (about 170 words per minute), short pauses only (half a second at most at '...'). Drop to a tense hush on the scary lines.",
+    "fx": ""
+  },
+  "DADDU": {
+    "voice": "Charon",
+    "instructions": "A drowned old man counting in the dark: a wet, hollow, slow whisper, as if speaking from under water, flat and patient, each number on its own breath.",
+    "fx": "asetrate=24000*0.88,aresample=24000,atempo=1.1364,aecho=0.8:0.6:80|170:0.4|0.28,highpass=f=100,lowpass=f=3800"
+  },
+  "DADI_SCREAM": {
+    "voice": "Kore",
+    "instructions": "An old village grandmother screaming in panic: hoarse, cracking, urgent, very loud, terrified.",
+    "fx": "highpass=f=120,aecho=0.6:0.3:35:0.12"
+  },
+  "ARYAN": {
+    "voice": "Puck",
+    "instructions": "A young Indian man (23) telling a true ghost story in a hushed, nervous, intimate voice: natural, fairly brisk (about 175 words per minute), very short pauses only. Drop to a tense hush on the scary lines.",
+    "fx": ""
+  },
+  "DEV": {
+    "voice": "Fenrir",
+    "instructions": "A teenage Indian boy (17) telling a true ghost story in a hushed, scared, intimate voice: natural, fairly brisk (about 175 words per minute), very short pauses only. Drop to a tense hush on the scary lines.",
+    "fx": ""
+  },
+  "RAMPHAL": {
+    "voice": "Algenib",
+    "instructions": "A very old railway porter in his seventies: a cracked, raspy, low voice, slow and weary, giving a quiet warning he has repeated for twenty years, with tired guilt under every word. Short pauses between the rules.",
+    "fx": "asetrate=24000*0.94,aresample=24000,atempo=1.0638,atempo=1.1,lowpass=f=4800,highpass=f=90"
+  },
+  "STATION_PA": {
+    "voice": "Aoede",
+    "instructions": "A railway station announcer woman from a rusted loudspeaker: formal, flat, slow and hollow, each word evenly spaced, as if a recording that should not be playing.",
+    "fx": "highpass=f=380,lowpass=f=3000,acompressor=threshold=-20dB:ratio=5,aecho=0.7:0.6:130|260:0.5|0.35"
+  },
+  "DEV_SHOUT": {
+    "voice": "Fenrir",
+    "instructions": "The same teenage Indian boy (17), now shouting with wild triumph across the rooftops: loud, excited, one short cry.",
+    "fx": ""
+  },
+  "PAPA": {
+    "voice": "Alnilam",
+    "instructions": "A stern Indian father in his late 40s, hoarse with terror: low, urgent, commanding, each word clipped and loud, shaking at the edge of panic.",
+    "fx": ""
+  },
+  "CHINTU": {
+    "voice": "Zephyr",
+    "instructions": "A small boy's faint laugh heard from very far away in the wind: thin, airy, playful and eerie, only two soft giggles.",
+    "fx": "asetrate=24000*1.1,aresample=24000,atempo=0.9091,aecho=0.7:0.6:90|200:0.45|0.3,highpass=f=220,lowpass=f=3600"
+  },
+  "KABIR": {
+    "voice": "Orus",
+    "instructions": "A 19 year old Indian boy narrating his own scary experience: natural, quiet, a little shaky and choked up, brisk pace, drops to a hushed whisper on the scary lines. No long pauses.",
+    "fx": ""
+  },
+  "FAIZAN": {
+    "voice": "Achird",
+    "instructions": "A young Indian man, 19, whispering in fear and disbelief, voice trembling, breathless, barely audible, his sentence trails off.",
+    "fx": ""
+  }
 }
