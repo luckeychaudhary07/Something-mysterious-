@@ -7,9 +7,10 @@
    "name": "Kuan Bulata Hai",
    "slot": "18:00",
    "parts": 5,
-   "done": 1,
+   "done": 2,
    "videoIds": [
-    "-RKREtlDCrg"
+    "-RKREtlDCrg",
+    null
    ]
   },
   {
@@ -17,9 +18,10 @@
    "name": "Dudh Ke Packet",
    "slot": "18:10",
    "parts": 5,
-   "done": 1,
+   "done": 2,
    "videoIds": [
-    "YG0uFzhsBso"
+    "YG0uFzhsBso",
+    null
    ]
   },
   {
@@ -27,10 +29,23 @@
    "name": "Mannat Ka Dhaaga",
    "slot": "18:30",
    "parts": 5,
-   "done": 1,
+   "done": 2,
    "videoIds": [
-    "jmKGJwZlcmo"
+    "jmKGJwZlcmo",
+    null
    ]
   }
- ]
+ ],
+ "zernioPostIds": {
+  "A": {
+   "2": "6b2c27a2189934d97c06357d"
+  },
+  "B": {
+   "2": "6b2c27a365e6914133ad4c9f"
+  },
+  "C": {
+   "2": "6b2c27a4a1a426c0b11e086e"
+  }
+ },
+ "note": "videoIds entry null = Zernio post scheduled, YouTube video id not known yet; the next run fills it with get_post -> platforms[0].platformPostId"
 }

@@ -3,7 +3,7 @@
 **This is the SECOND automation** (owner's order, 2026-12-14). The first one (`AUTOMATION.md`) makes the multi-part SERIES with happy endings and is
 paused until the owner switches it on. THIS one keeps making the classic **standalone twist horror shorts** (one complete story each, very scary, a cold
 final twist, from `scripts/backlog-NNN.md`) in the channel's **Horror Cinema Toon** style, but now:
-- **3 shorts a day**, scheduled on **YouTube Shorts ONLY — NOT Instagram** (the owner does not want these on Instagram), at **6:00, 6:10 and 6:30 PM IST** through Zapier (YouTube `upload_video`, scheduled with `publish_at`);
+- **3 shorts a day**, scheduled on **YouTube Shorts ONLY — NOT Instagram** (the owner does not want these on Instagram), at **6:00, 6:10 and 6:30 PM IST** through Zernio (`create_post` with `scheduledFor`; Zapier only as fallback);
 - every speaking character has his own voice and the sound is the louder horror mix (the owner's later orders, §3 and §3a);
 - if the SERIES automation is switched on too, keep the three TWIST slots at 18:00 / 18:10 / 18:30 and check for duplicates before scheduling (§4.2).
 - **Every short is AT MOST 50 SECONDS long in total (end card included) and VERY TERRIFYING** (owner, 2026-12-14). Voice ≈ 42–46 s, so **85–95 spoken words**, ~14–18 shots,
@@ -24,7 +24,7 @@ The owner (Luckey) speaks Hindi. Any message to him is in short, plain Hindi (De
 
 | What | Value |
 |---|---|
-| YouTube channel (Zapier) | `UCvZbA4OKJh421rCrl9EAPLg` — "something mysterious" (@something_mysterious21) |
+| YouTube channel (Zernio account `6b2c2453c3092d9856170c7e`) | `UCvZbA4OKJh421rCrl9EAPLg` — "something mysterious" (@something_mysterious21) |
 | YouTube channel ("something mysterious") | `6b15ceed5ead0a865d38b127` |
 | Instagram ("something_mysterious21") | `6b15ced05ead0a865d38af5d` — **NOT used by this automation (owner, 2026-12-14)** |
 | NEVER post to | `6b15cf595ead0a865d38bf66` (luckey_techlab) |
@@ -150,44 +150,48 @@ The `speed` parameter is ignored by this voice; pace is fixed afterwards with `t
 1. Copy each `out.mp4` to `videos/<YYYY-MM-DD>/NN-<slug>.mp4`, commit, push (`git -c push.negotiate=true push origin main`).
    Public URL: `https://raw.githubusercontent.com/luckeychaudhary07/Something-mysterious-/main/videos/<date>/<file>.mp4`
    (check `curl -sI` → HTTP 200).
-2. Schedule each short on YouTube **through Zapier** (owner, 2026-12-15: Buffer is no longer used for these videos — Buffer only ever
-   allowed 2 YouTube posts a day and silently failed the rest; Zapier has no such daily cap, about 100 tasks a month).
-   - App **YouTube** (`selected_api: YouTubeV4CLIAPI`, enable it with `enable_zapier_action` if `inspect_zapier_actions` does not list it;
-     it auto-connects, no login needed). Check once per run with the `find_channel` action (no params) that the channel is
-     **`UCvZbA4OKJh421rCrl9EAPLg` — "something mysterious" (@something_mysterious21)**. If it is any other channel, stop and tell the owner.
-   - The three slots are 18:00, 18:10 and 18:30 IST, and YouTube itself puts no daily cap on them. **Before scheduling**, run the
-     `video_in_playlist` action (`playlist_id: UUvZbA4OKJh421rCrl9EAPLg`, `privacy_status: all`) — it lists every upload including the
-     private, still-scheduled ones. Skip any slot that already holds a video for that date, and skip any short whose title is already
-     there, so nothing goes up twice. Free slots are filled with queue items first (`scripts/youtube_queue.json`:
-     `{made, file, url, title, text}`, oldest first), then today's new shorts; whatever does not fit stays in the queue.
-     The reply is large — save it and read it with `jq`/python rather than into the conversation.
-   - **2b. Record what you scheduled** in `scripts/scheduled.json`: a list of `{date, slot, title, videoId, file}`, one entry per
-     upload, committed with the rest. The next run reads it to see which of the three slots for a date are already taken, so it does
-     not have to ask YouTube. Drop entries older than ~10 days.
-   - **Task budget (important).** The owner's Zapier plan is a **Pro trial that ends 2027-01-14**, after which it falls back to
-     **Free = 100 tasks a month** (and from 2027-01-05 every action costs 1 task; before that they are free). Three uploads a day is
-     ~90 a month, which only fits under 100 if the run spends **nothing else**. So:
-     - Keep the daily run to **exactly 3 Zapier actions** — the three `upload_video` calls, nothing more.
-     - Do **not** call `video_in_playlist` or `find_channel` every day. Work out the free slots from `scripts/scheduled.json`
-       (written in step 2b below); run the playlist check only when that file and reality may have drifted (a failed run, or the
-       owner says something is missing), and say in the summary that it cost an extra task.
-     - If an upload fails with a task-limit error, stop, leave the remaining shorts in the queue, and tell the owner the same day.
-   - One `execute_zapier_write_action` per short, `action: upload_video`, `tool_name: youtube_upload_video`:
+2. Schedule each short on YouTube **through Zernio** (owner, 2026-12-24: Zapier's `upload_video` was throttled for days — 429 /
+   `system_throttled_error` — so posting moved to the Zernio MCP, free for the first 2 connected accounts, no monthly post cap;
+   Buffer is not used either). Zapier is only the fallback (see below).
+   - Tools: `mcp__Zernio_MCP__create_post`, `get_post`, `get_job`, `list_posts` (load their schemas with ToolSearch `select:`).
+     Zernio takes the video **by public URL** (the raw.githubusercontent.com URL from step 1), so no file is uploaded by Claude.
+   - Account (fixed, check once per run with `list_accounts` platform youtube): id **`6b2c2453c3092d9856170c7e`**,
+     `platformUserId` **`UCvZbA4OKJh421rCrl9EAPLg`** — "something mysterious" (@something_mysterious21). If `list_accounts` does not
+     return that exact channel as `connected` / `needsReconnection: false`, stop and tell the owner. Never post to any other account.
+   - The three slots are 18:00 (series A), 18:10 (B) and 18:30 (C) IST. **Date rule:** Part N of a series goes out on
+     `max(today, date of Part N-1 + 1 day)` — read the dates from `scripts/scheduled.json`; every part's closing line promises
+     "Part N+1 kal", so a part is never on the same day as its predecessor, and a part is never put into a slot that
+     `scheduled.json` already holds. (2026-12-24: Part 2 A/B/C go out at 18:00/18:10/18:30; the 08:47 run that day makes Part 3 for 2026-12-25.)
+     Queue items (`scripts/youtube_queue.json`, oldest first) and unposted parts take the earliest free slots first.
+   - **2b. Record what you scheduled** in `scripts/scheduled.json`: `{date, slot, title, videoId, zernioPostId, file, series, part}`.
+     `videoId` is not known until Zernio uploads (it uploads **at the scheduled time**), so write `null` and fill it in on the next run
+     with `get_post` → `platforms[0].platformPostId`, also into `scripts/series-state.json` (`videoIds`). Drop entries older than ~10 days.
+   - **Cost:** nothing per post (Zernio free tier). Do not spend Zapier actions.
+   - One `create_post` per short (parallel is fine; each has a unique `externalId`, so a retry cannot double-post):
      ```
-     video:                  <raw.githubusercontent.com URL of the mp4>
-     title:                  <YouTube title, see step 3>
-     description:            <the text of step 3>
-     privacy_status:         "private"          # required for publish_at
-     publish_at:             "<date>T18:00:00+05:30" / "...T18:10:00+05:30" / "...T18:30:00+05:30"   # YouTube makes it public itself
-     category_id:            "24"
-     made_for_kids:          false
-     notify_subscribers:     true
-     default_language:       "hi"
-     default_audio_language: "hi"
-     tags:                   ["horror story", "hindi horror", "bhoot ki kahani", "horror shorts", "scary stories", "something mysterious"]
+     body = {
+       "title":        "<YouTube title, see step 3>",
+       "content":      "<the description text of step 3>",
+       "tags":         ["horror story","hindi horror","bhoot ki kahani","horror shorts","scary stories","something mysterious","<series name>"],
+       "visibility":   "public",
+       "scheduledFor": "<date>T18:00:00",            # 18:10 / 18:30 for B / C; local time of "timezone"
+       "timezone":     "Asia/Kolkata",
+       "mediaItems":   [{"type":"video","url":"<raw URL>","mimeType":"video/mp4","filename":"<file>.mp4"}],
+       "platforms":    [{"platform":"youtube","accountId":"6b2c2453c3092d9856170c7e",
+                         "platformOptions":{"title":"<same title>","visibility":"public","categoryId":"24","madeForKids":false}}],
+       "externalId":   "sm-s<season>-<A|B|C>-p<part>-<date>"
+     }
      ```
-     The reply gives the video id and `publishAt` — check `publishAt` is the slot you asked for, and note the id for the owner.
-     The video stays **private** until that moment, so a wrong upload can simply be deleted on YouTube.
+     Do NOT send `profileId` (it is for drafts only) and not `publishNow` (that posts immediately). The answer is `status: "scheduled"` with the
+     post id; `scheduledFor` comes back in UTC (18:00 IST = 12:30Z) — check it is the slot you asked for.
+     Title must be at most 100 characters (count the emoji as 2): shorten the CAPS part if needed.
+   - **Verify the next morning** (first thing, 1 call per post, free): `get_post` for every `zernioPostId` of the previous day:
+     `status` must be `published` with a `platformPostId`. If one is `failed`/`partial`, call `show_failed_posts` (or read `platforms[0].error`),
+     fix the cause, create it again for the next free slot and tell the owner at once with PushNotification. Once a video is published,
+     open `https://www.youtube.com/shorts/<platformPostId>` and check it is public (not locked private by YouTube); if it is private, tell the owner.
+   - **Fallback only if Zernio is down** (account `needsReconnection`, repeated 5xx): Zapier `youtube_upload_video` (private + `publish_at`,
+     `connection_id` 028f30a8-b68e-8683-bf07-35a034f058e8 = the right channel; never the "Wheels Of Creativity" connection), or put the short in
+     `scripts/youtube_queue.json` and tell the owner.
    - Never post to Instagram, and never to any other YouTube channel.
 3. Text (Hinglish; last hashtag `#shorts`):
    ```
@@ -209,7 +213,7 @@ The `speed` parameter is ignored by this voice; pace is fixed afterwards with `t
 ## 5. If something fails
 
 Never skip the whole day for one problem. Schedule every short that is ready; if a short cannot be finished, schedule the ready
-ones in the earliest free slots and tell the owner which one is missing and why. If Zapier or YouTube rejects an upload, read the error, fix,
+ones in the earliest free slots and tell the owner which one is missing and why. If Zernio or YouTube rejects an upload, read the error, fix,
 retry once. If the horror-cinema-toon skill cannot be loaded at all, stop and tell the owner (do not fall back to the old style
 silently). End the run with a short Hindi summary: what was scheduled (time + title), Speko balance, any problem.
 
