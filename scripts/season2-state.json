@@ -8,72 +8,56 @@
    "name": "Dus Minute Ka Andhera",
    "slot": "18:00",
    "parts": 15,
-   "done": 0,
-   "videoIds": [],
-   "zernioPostIds": {},
-   "pending": [
-    {
-     "part": 1,
-     "story": "pipeline/toon25d/stories/2026-12-24-D01",
-     "date": "2026-12-25",
-     "video": "videos/2026-12-25/01-D-dus-minute-p01.mp4",
-     "note": "MP4 built 2026-12-24 (checked); needs git push + Zernio schedule for 2026-12-25 18:00"
-    }
-   ]
+   "done": 1,
+   "videoIds": [
+    null
+   ],
+   "zernioPostIds": {
+    "1": "6b2c3dcbc33716a44018f7cc"
+   },
+   "pending": []
   },
   {
    "id": "E",
    "name": "Bhimpur Halt 1:15",
    "slot": "18:10",
    "parts": 15,
-   "done": 0,
-   "videoIds": [],
-   "zernioPostIds": {},
-   "pending": [
-    {
-     "part": 1,
-     "story": "pipeline/toon25d/stories/2026-12-24-E01",
-     "date": "2026-12-25",
-     "video": "videos/2026-12-25/02-E-bhimpur-halt-p01.mp4",
-     "note": "MP4 built 2026-12-24 (checked); needs git push + Zernio schedule for 2026-12-25 18:10"
-    }
-   ]
+   "done": 1,
+   "videoIds": [
+    null
+   ],
+   "zernioPostIds": {
+    "1": "6b2c3dcd981bda9363e2e5d2"
+   },
+   "pending": []
   },
   {
    "id": "F",
    "name": "Kati Patang",
    "slot": "18:30",
    "parts": 15,
-   "done": 0,
-   "videoIds": [],
-   "zernioPostIds": {},
-   "pending": [
-    {
-     "part": 1,
-     "story": "pipeline/toon25d/stories/2026-12-24-F01",
-     "date": "2026-12-25",
-     "video": "videos/2026-12-25/03-F-kati-patang-p01.mp4",
-     "note": "MP4 built 2026-12-24 (checked); needs git push + Zernio schedule for 2026-12-25 18:30"
-    }
-   ]
+   "done": 1,
+   "videoIds": [
+    null
+   ],
+   "zernioPostIds": {
+    "1": "6b2c3dce193931f22c38d278"
+   },
+   "pending": []
   },
   {
    "id": "G",
    "name": "Maa Ka Tiffin",
    "slot": "18:40",
    "parts": 15,
-   "done": 0,
-   "videoIds": [],
-   "zernioPostIds": {},
-   "pending": [
-    {
-     "part": 1,
-     "story": "pipeline/toon25d/stories/2026-12-24-G01",
-     "date": "2026-12-25",
-     "video": "videos/2026-12-25/04-G-maa-ka-tiffin-p01.mp4",
-     "note": "MP4 built 2026-12-24 (checked); needs git push + Zernio schedule for 2026-12-25 18:40"
-    }
-   ]
+   "done": 1,
+   "videoIds": [
+    null
+   ],
+   "zernioPostIds": {
+    "1": "6b2c3dcfa46705b947276ca0"
+   },
+   "pending": []
   }
  ],
  "season1_note": "Season 1 (A Kuan Bulata Hai, B Dudh Ke Packet, C Mannat Ka Dhaaga, Horror Cinema Toon) STOPPED after Part 2 (owner 2026-12-24: forget the old animations). Never make Part 3+ of A/B/C.",
