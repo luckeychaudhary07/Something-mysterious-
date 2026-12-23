@@ -1,4 +1,4 @@
-# Season 2: ORIGINAL series, up to 15 parts each (length 8-15 is the writer's call, see TOON25D_AUTOMATION.md 'Series length rule') (owner's order 2026-12-24)
+# Season 2: ORIGINAL series, 2 to 19 parts each (the length is the writer's call; these 15 beats are the starting plan, see TOON25D_AUTOMATION.md 'Series length rule') (owner's order 2026-12-24)
 
 Built on the pattern in `scripts/viral-analysis.md` (inverted rule / impossible hook, one household object, a rule with a cost, an elder who
 hides the truth, two reversals, a family sin instead of a monster, atonement, a last sting). Nothing here is copied from the owner's four reference

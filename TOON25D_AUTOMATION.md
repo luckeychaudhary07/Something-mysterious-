@@ -1,6 +1,6 @@
 # Something Mysterious — daily 3 multi-part horror Shorts, Season 2, "Horror Toon 2.5D" (runbook "TOON25D")
 
-**Owner's order (2026-12-24): THIS replaces `TWIST_AUTOMATION.md` / `AUTOMATION.md` for the daily run.** Four ORIGINAL series (up to 15 parts each, see the length rule below) (bible: `scripts/series-season2.md`,
+**Owner's order (2026-12-24): THIS replaces `TWIST_AUTOMATION.md` / `AUTOMATION.md` for the daily run.** Four ORIGINAL series (2 to 19 parts each, the writer decides, see the length rule below) (bible: `scripts/series-season2.md`,
 why people watch: `scripts/viral-analysis.md`, state: `scripts/season2-state.json`), one new part per series per day, YouTube Shorts only, through Zernio.
 The animation is the owner's skill **`anthropic-skills:horror-toon-2-5d`** (template + tools are already in `pipeline/toon25d/`). **Never** use the old animation
 (Horror Cinema Toon, `pipeline/cinema/sm.js`, `horror-cinema-toon` skill) and never make Season 1 Part 3+ (A "Kuan", B "Dudh ke packet", C "Mannat ka dhaaga" stopped after Part 2 — owner's order).
@@ -10,13 +10,14 @@ The owner (Luckey) speaks Hindi. Every message to him is short, plain Hindi (Dev
 
 ---
 
-## Series length rule (owner, 2026-12-24 — this OVERRIDES every "15 parts" in this file, in `series-season2.md` and in the task prompt)
+## Series length rule (owner, 2026-12-24, final wording — this OVERRIDES every "15 parts" / "8 to 15" in this file, in `series-season2.md` and in the task prompt)
 
-The 15 beats in `scripts/series-season2.md` are a MAXIMUM plan. The owner leaves the length of each series to the writer: **8 to 15 parts, whatever the story needs**; never pad a series to reach 15, never end it before the story is resolved.
-- Decide the real length of a series no later than Part 6 (earlier is fine) and write it into `scripts/season2-state.json` (`parts`). To end earlier, merge neighbouring beats (e.g. 10+11, 13+14, 12+13) so that every clue promise in the clue table is still paid, and let the last part carry the climax + the closing sting of beats 14–15.
-- The writer may also change a beat if the story gets better; keep the rule, the hidden truth and the clue table consistent.
+The owner leaves the length of each series entirely to the writer: **any number of parts from 2 to 19** (more than 1, fewer than 20), whatever the story needs. Never pad a series, never end it before the story is resolved.
+The 15 beats in `scripts/series-season2.md` are only the starting plan: merge neighbouring beats to end sooner, or add new beats (a new clue, a new reversal, a deeper family secret) to go longer, up to 19 parts.
+- Decide the real length of a series as soon as the story shows its end, and at the latest before Part 6 for a shorter plan / before Part 12 for a longer one; write it into `scripts/season2-state.json` (`parts`, between 2 and 19).
+  When you shorten or extend, keep the rule, the hidden truth and every clue-table promise consistent (every planted clue must still be paid), and write the changed beat list into `series-season2.md`.
 - Different lengths are good: the series then end on different days, so the long 16:9 videos (§7) arrive one by one.
-- The final part has no "Part N+1 kal": last line + end card `NAYI KAHANI KAL`. Tell the owner in the daily Hindi message how many parts each series now has (when it changes) and when it will end.
+- The final part has no "Part N+1 kal": last line + end card `NAYI KAHANI KAL`. Tell the owner in the daily Hindi message how many parts each series has (when it changes) and when it will end.
 
 ## 0. Fixed settings
 
