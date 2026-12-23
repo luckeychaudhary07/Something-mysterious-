@@ -1,6 +1,6 @@
 {
  "season": 2,
- "rule": "Each day the NEXT part of D (18:00), E (18:10), F (18:30), G (18:40). done = parts already made AND scheduled on Zernio. Parts 1-15 per series, see scripts/series-season2.md. One part per series per day, each on the day after the previous part.",
+ "rule": "Each day the NEXT part of D (18:00), E (18:10), F (18:30), G (18:40). done = parts already made AND scheduled on Zernio. Parts 1-15 per series, see scripts/series-season2.md. One part per series per day, each on the day after the previous part. Series length is the writer's call, 8-15 parts (owner 2026-12-24): `parts` is the current plan (max 15) and may be lowered once the real end is decided (latest at Part 6); see TOON25D_AUTOMATION.md 'Series length rule'.",
  "style": "anthropic-skills:horror-toon-2-5d (see TOON25D_AUTOMATION.md)",
  "series": [
   {
@@ -15,7 +15,9 @@
    "zernioPostIds": {
     "1": "6b2c3dcbc33716a44018f7cc"
    },
-   "pending": []
+   "pending": [],
+   "min_parts": 8,
+   "max_parts": 15
   },
   {
    "id": "E",
@@ -29,7 +31,9 @@
    "zernioPostIds": {
     "1": "6b2c3dcd981bda9363e2e5d2"
    },
-   "pending": []
+   "pending": [],
+   "min_parts": 8,
+   "max_parts": 15
   },
   {
    "id": "F",
@@ -43,7 +47,9 @@
    "zernioPostIds": {
     "1": "6b2c3dce193931f22c38d278"
    },
-   "pending": []
+   "pending": [],
+   "min_parts": 8,
+   "max_parts": 15
   },
   {
    "id": "G",
@@ -57,7 +63,9 @@
    "zernioPostIds": {
     "1": "6b2c3dcfa46705b947276ca0"
    },
-   "pending": []
+   "pending": [],
+   "min_parts": 8,
+   "max_parts": 15
   }
  ],
  "season1_note": "Season 1 (A Kuan Bulata Hai, B Dudh Ke Packet, C Mannat Ka Dhaaga, Horror Cinema Toon) STOPPED after Part 2 (owner 2026-12-24: forget the old animations). Never make Part 3+ of A/B/C.",

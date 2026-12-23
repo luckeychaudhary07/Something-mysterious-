@@ -1,6 +1,6 @@
 # Something Mysterious — daily 3 multi-part horror Shorts, Season 2, "Horror Toon 2.5D" (runbook "TOON25D")
 
-**Owner's order (2026-12-24): THIS replaces `TWIST_AUTOMATION.md` / `AUTOMATION.md` for the daily run.** Three ORIGINAL 15-part series (bible: `scripts/series-season2.md`,
+**Owner's order (2026-12-24): THIS replaces `TWIST_AUTOMATION.md` / `AUTOMATION.md` for the daily run.** Four ORIGINAL series (up to 15 parts each, see the length rule below) (bible: `scripts/series-season2.md`,
 why people watch: `scripts/viral-analysis.md`, state: `scripts/season2-state.json`), one new part per series per day, YouTube Shorts only, through Zernio.
 The animation is the owner's skill **`anthropic-skills:horror-toon-2-5d`** (template + tools are already in `pipeline/toon25d/`). **Never** use the old animation
 (Horror Cinema Toon, `pipeline/cinema/sm.js`, `horror-cinema-toon` skill) and never make Season 1 Part 3+ (A "Kuan", B "Dudh ke packet", C "Mannat ka dhaaga" stopped after Part 2 — owner's order).
@@ -9,6 +9,14 @@ Do not retell the owner's four reference stories (Chappal / Sonu / Rajai / Kesha
 The owner (Luckey) speaks Hindi. Every message to him is short, plain Hindi (Devanagari). He wants everything automatic: never tell him to "do it yourself".
 
 ---
+
+## Series length rule (owner, 2026-12-24 — this OVERRIDES every "15 parts" in this file, in `series-season2.md` and in the task prompt)
+
+The 15 beats in `scripts/series-season2.md` are a MAXIMUM plan. The owner leaves the length of each series to the writer: **8 to 15 parts, whatever the story needs**; never pad a series to reach 15, never end it before the story is resolved.
+- Decide the real length of a series no later than Part 6 (earlier is fine) and write it into `scripts/season2-state.json` (`parts`). To end earlier, merge neighbouring beats (e.g. 10+11, 13+14, 12+13) so that every clue promise in the clue table is still paid, and let the last part carry the climax + the closing sting of beats 14–15.
+- The writer may also change a beat if the story gets better; keep the rule, the hidden truth and the clue table consistent.
+- Different lengths are good: the series then end on different days, so the long 16:9 videos (§7) arrive one by one.
+- The final part has no "Part N+1 kal": last line + end card `NAYI KAHANI KAL`. Tell the owner in the daily Hindi message how many parts each series now has (when it changes) and when it will end.
 
 ## 0. Fixed settings
 
@@ -35,7 +43,7 @@ The owner (Luckey) speaks Hindi. Every message to him is short, plain Hindi (Dev
    `season2-state.json`: `status` must be `published` with `platforms[0].platformPostId`. Write the `videoId` into the state. If a post is `failed`/`partial` read `platforms[0].error` (or `show_failed_posts`), fix the cause,
    schedule it again for the next free slot and `PushNotification` the owner at once. Open `https://www.youtube.com/shorts/<videoId>` (WebFetch) and check it is PUBLIC (not locked private by YouTube): if private → tell the owner.
 4. Zernio is the source of truth for what is scheduled: `list_posts` with `externalId` `sm-s2-<D|E|F|G>-p<N>-<date>` (and `status scheduled`). A part that already has a post is NEVER made twice.
-5. Decide today's work, per series X in D, E, F, G: `N = done + 1` from the state (skip a series with done = 15).
+5. Decide today's work, per series X in D, E, F, G: `N = done + 1` from the state (skip a series that is finished: `done` = its `parts`).
    **Date rule:** part N goes live on `max(today, date of part N-1 + 1 day)` and in a slot nobody else uses (check `list_posts` for that day). Every part ends with "Part N+1 kal", so a part is never on the
    same day as its predecessor. (2026-12-24: Season 1 Part 2 A/B/C occupy 18:00/18:10/18:30 that day, so the first Season 2 parts, Part 1 of D/E/F/G, go out on 2026-12-25.)
    **Exactly one part per series per run:** if `season2-state.json` lists a *pending* part for the series (made earlier, story folder in the repo, not scheduled yet — Part 1 of series D is pending since 2026-12-24),
@@ -67,7 +75,7 @@ close-ups, a wet ghost man and a scare face) and the demo story inside the templ
   real domestic objects, a clock time, a sound word, the folk rule with its cost.
 - Part shape: **0–2 s hook** (pay off the last cliffhanger in one line; Part 1 opens on the series hook line) / one-line recap in the narrator's voice (not Part 1) / ONE new beat / last ~8 s a cliffhanger that changes the
   meaning of the part / the last spoken line is "Part N+1 kal." (the narrator says "पार्ट N+1, कल।"). Parts 3, 6, 9, 12 end with the story's comment question (in the voice and on the end card) before "Part N+1 kal".
-  Part 15: no "next part": a last line + end card `NAYI KAHANI KAL`.
+  FINAL part (Part 15, or the last part of a shorter series): no "next part": a last line + end card `NAYI KAHANI KAL`.
 - Keep the clue-table promises (plant in the right part, pay in the right part). Re-read the previous part's last cliffhanger in `stories/<previous>/script_hi.txt` so nothing repeats or contradicts.
 - Scary but clean: no gore, no real names/places of crimes, no copyrighted characters.
 - Script file `script_hi.txt`: one line per speaker turn, `KEY: Devanagari text`. Dialogue lines are their own turns (own voice). Numbers as words ("नौ बजकर दस मिनट"). Never "फ़ॉलो / सब्सक्राइब / लाइक".
@@ -136,18 +144,18 @@ End the run with a short Hindi message: what was scheduled (series, part, time, 
 
 ## 7. The long 16:9 video of a finished series (owner's order 2026-12-24 — build it step by step, do not skip the rules)
 
-**Goal:** when all 15 parts of a series are out, ONE full-screen 16:9 (1920x1080) video of the whole story goes on YouTube (not a Short) with its own thumbnail, title, description and tags. Series D/E/F/G all started on 2026-12-25, so
-Part 15 of each goes live on 2026-01-08 (2027-01-08) and the first long videos are due from 2027-01-09. Publish at most 1–2 long videos a week (one every 2–3 days), the owner does not want more. New series that start later should be staggered so they do not all end on the same day.
+**Goal:** when all parts of a series are out, ONE full-screen 16:9 (1920x1080) video of the whole story goes on YouTube (not a Short) with its own thumbnail, title, description and tags. Series D/E/F/G all started on 2026-12-25, so
+the last part of a 15-part series goes live on 2027-01-08 (a shorter series ends earlier, so the long videos arrive on different days) and the first long videos are due from 2027-01-09. Publish at most 1–2 long videos a week (one every 2–3 days), the owner does not want more. New series that start later should be staggered so they do not all end on the same day.
 **Rules from the owner:**
 - It is NOT the 9:16 video turned into 16:9 (no crop, no letterbox, no blurred sides, no stretching). Every scene is staged again for the wide frame, in the same Horror Toon 2.5D animation style, with the same cast, voices and story.
-- Audio is NOT made again: the Speko clips of every part (`clips/`, `scope core` only, parts 1…15 in order) are joined with `mkvo.py`-style leveling and short gaps (0.3 s, 0.8 s at a night/day break) so the series plays on as one continuous story. One continuous sound bed (made in code,
+- Audio is NOT made again: the Speko clips of every part (`clips/`, `scope core` only, all parts in order) are joined with `mkvo.py`-style leveling and short gaps (0.3 s, 0.8 s at a night/day break) so the series plays on as one continuous story. One continuous sound bed (made in code,
   library sounds only as in §0) runs across the whole video; the scare hits stay where the story has them.
-- Length ≈ 9–11 minutes (15 parts x ~30–35 s of core narration + the quiet shots between). No "Part N kal", no end card per part; one closing card at the very end (the next series' name, never follow/subscribe/like).
+- Length ≈ 5–11 minutes (parts x ~30–35 s of core narration + the quiet shots between). No "Part N kal", no end card per part; one closing card at the very end (the next series' name, never follow/subscribe/like).
 **How (plan, to be built and tested once, then repeated per series):**
 1. The template has a portrait stage (720x1280). A landscape build needs a landscape stage (1280x720, rendered at 1920x1080) in `pipeline/toon25d/` (copy the template to `horror-toon-2.5d-wide.html`, change only the canvas size, `W/H`, the camera helpers' centre and the caption/end-card/title positions; the style kit stays). Each part gets a
    `story_wide.js` next to its `story.js`: the same beats and the same timings (`TL`), but every shot recomposed for 16:9 (people side by side, panoramic sets, camera trucks along the room), captions one line at the bottom (CAP_Y near 940), no rule-chip/end card of the Shorts.
 2. The `story_wide.js` of a part is written one or two days after its Short (a second scheduled task does it, 4 parts a day), so all 60 are ready by the end of the series. Keep each in `pipeline/toon25d/stories/<id>/`.
-3. Assembly at the end of a series: join the 15 `story_wide.js` scene lists (one `TL` per part, offsets from the joined audio), render in chunks of ≤ 3 minutes (`render.js video` per chunk, `CRF 24`), concatenate with ffmpeg, check duration, 1920x1080, ~-14 LUFS, true peak ≤ -1 dBFS, size ≤ ~90 MB (GitHub files must stay under 100 MB).
+3. Assembly at the end of a series: join the `story_wide.js` scene lists of all parts (one `TL` per part, offsets from the joined audio), render in chunks of ≤ 3 minutes (`render.js video` per chunk, `CRF 24`), concatenate with ffmpeg, check duration, 1920x1080, ~-14 LUFS, true peak ≤ -1 dBFS, size ≤ ~90 MB (GitHub files must stay under 100 MB).
 4. Thumbnail: 1280x720 PNG made from the series' strongest frame (the scare or the rule card) with the series title in big yellow/red Nunito, rendered with the same template. Title ≤ 100 characters (Hinglish hook + series name + "Full Story"), description (hook, the story in 4 lines without the ending, chapter timestamps for the 15 parts, comment question), tags, `categoryId 24`.
 5. Upload by Zernio `create_post` with the public raw URL, `mediaItems[0].thumbnail` = the raw URL of the thumbnail, `platformOptions` title / visibility public / `madeForKids false`, a normal (not "#shorts") title; check `list_accounts` `youtubeLongUploadsStatus` is `allowed`. Custom thumbnails need a phone-verified channel: if the thumbnail is ignored, tell the owner once.
 Until step 1–3 are built and the owner has seen one finished long video, do not publish one.
