@@ -47,5 +47,6 @@
    "2": "6b2c27a4a1a426c0b11e086e"
   }
  },
- "note": "videoIds entry null = Zernio post scheduled, YouTube video id not known yet; the next run fills it with get_post -> platforms[0].platformPostId"
+ "note": "videoIds entry null = Zernio post scheduled, YouTube video id not known yet; the next run fills it with get_post -> platforms[0].platformPostId",
+ "season1_closed": "2026-12-24: Season 1 stopped after Part 2 by the owner's order; Season 2 runs from scripts/season2-state.json"
 }

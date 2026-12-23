@@ -1,0 +1,125 @@
+{
+ "_about": "Horror Toon SFX Library. Mixkit Free License (14) + Pixabay Content License (dark_opener): safe for monetized YouTube, no credit needed. Files: sfx/<name>.mp3, trimmed, ~-16 LUFS (hit_drum -25, graveyard_wind -20, dark_opener -17). hit = seconds into the file where the main hit/peak is.",
+ "sounds": {
+  "graveyard_wind": {
+   "kind": "bed",
+   "dur": 11.77,
+   "hit": 7.03,
+   "hi": "कब्रिस्तान/सुनसान रात की हवा, धीरे उठती है",
+   "use": "outdoor night bed; gain 0.15–0.3 under VO, fadeIn 1.5",
+   "source": "Mixkit"
+  },
+  "wolves_forest": {
+   "kind": "bed",
+   "dur": 9.59,
+   "hit": 3.25,
+   "hi": "जंगल में भेड़ियों की दूर से आवाज़ें",
+   "use": "forest/village outskirts bed; gain 0.15–0.25",
+   "source": "Mixkit"
+  },
+  "haunted_orchestra": {
+   "kind": "bed",
+   "dur": 30.43,
+   "hit": 21.91,
+   "hi": "धीमा भूतिया ऑर्केस्ट्रा (30 s)",
+   "use": "slow dread under a long build or the ending; gain 0.12–0.2, never with a music beat",
+   "source": "Mixkit"
+  },
+  "dark_opener": {
+   "kind": "bed",
+   "dur": 34.03,
+   "hit": 32.75,
+   "hi": "डार्क हॉरर इंट्रो (34 s), आख़िर में ज़ोर",
+   "use": "intro or full-story underscore; use from/dur to pick a section; gain 0.12–0.2",
+   "source": "Pixabay (simplesound) dark horror opener 443328"
+  },
+  "radio_static": {
+   "kind": "fx",
+   "dur": 6.18,
+   "hit": 4.76,
+   "hi": "टूटे रेडियो/फ़ोन सिग्नल की खरखराहट",
+   "use": "radio, phone call, TV, possession glitch; gain 0.2–0.35",
+   "source": "Mixkit"
+  },
+  "wolf_howl": {
+   "kind": "fx",
+   "dur": 7.47,
+   "hit": 0.93,
+   "hi": "एक भेड़िये की लंबी हूक",
+   "use": "establishing a night exterior, a sign of danger; gain 0.25–0.4, pan to a side",
+   "source": "Mixkit"
+  },
+  "trailer_sweep": {
+   "kind": "fx",
+   "dur": 5.98,
+   "hit": 0.12,
+   "hi": "सिनेमैटिक हॉरर स्वीप, शुरू में झटका",
+   "use": "title card or a time-jump cut; hitAt 0.12; gain 0.3–0.45",
+   "source": "Mixkit"
+  },
+  "terror_transition": {
+   "kind": "fx",
+   "dur": 12.32,
+   "hit": 9.3,
+   "hi": "धीरे बढ़ता डर, ~9.3 s पर चरम",
+   "use": "long build into the scare: hitAt 9.3 on the scare time, from ~5 to keep it short; gain 0.3–0.5",
+   "source": "Mixkit"
+  },
+  "horror_swish": {
+   "kind": "fx",
+   "dur": 2.75,
+   "hit": 0.99,
+   "hi": "भूतिया सरसराहट/झपट्टा",
+   "use": "ghost passing the camera, whip cuts; hitAt 0.99; gain 0.3–0.5",
+   "source": "Mixkit"
+  },
+  "hit_drum": {
+   "kind": "hit",
+   "dur": 2.51,
+   "hit": 0.03,
+   "hi": "भारी हॉरर ड्रम हिट",
+   "use": "the ONE big scare, layered with stamp+boom; hitAt 0.03; gain 0.7–0.9 (file is quiet, -25 LUFS)",
+   "source": "Mixkit"
+  },
+  "blood_pop": {
+   "kind": "fx",
+   "dur": 2.14,
+   "hit": 0.32,
+   "hi": "खून/गीली पॉप-स्लाइड",
+   "use": "blood drop, wound, red reveal; hitAt 0.32; gain 0.3–0.45",
+   "source": "Mixkit"
+  },
+  "zombie_gasp": {
+   "kind": "fx",
+   "dur": 1.73,
+   "hit": 0.41,
+   "hi": "घरघराती, हाँफती साँस",
+   "use": "something breathing behind the character, a corpse waking; hitAt 0.41; gain 0.3–0.5",
+   "source": "Mixkit"
+  },
+  "zombie_growl": {
+   "kind": "fx",
+   "dur": 3.1,
+   "hit": 0.24,
+   "hi": "ज़ॉम्बी/राक्षस की घुर्राहट",
+   "use": "creature close by, a possessed person; hitAt 0.24; gain 0.35–0.55",
+   "source": "Mixkit"
+  },
+  "dragon_growl": {
+   "kind": "hit",
+   "dur": 4.15,
+   "hit": 0.71,
+   "hi": "बड़ी, गहरी दहाड़",
+   "use": "huge monster or the scare itself instead of hit_drum; hitAt 0.71; gain 0.4–0.6",
+   "source": "Mixkit"
+  },
+  "monster_laugh": {
+   "kind": "fx",
+   "dur": 2.51,
+   "hit": 0.51,
+   "hi": "भारी राक्षसी हँसी",
+   "use": "villain/ghost laughing after the scare or at the end; hitAt 0.51; gain 0.35–0.55",
+   "source": "Mixkit"
+  }
+ }
+}

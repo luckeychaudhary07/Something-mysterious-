@@ -2,3 +2,6 @@ pipeline/build/sfx/
 work/
 *.wav
 pipeline/build/tmp_*.js
+
+# Mixkit library sounds are not redistributed in git (license): fetched from the artifact 81289409-771d-4f3c-a885-f4542b9342db each run
+pipeline/toon25d/sfx/

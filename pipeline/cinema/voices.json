@@ -104,5 +104,30 @@
   "voice": "Puck",
   "instructions": "A cheerful, cheeky 8-year-old Indian boy, bright and quick, suddenly scared at the end.",
   "fx": "asetrate=24000*1.18,aresample=24000,atempo=0.8475"
+ },
+ "TANYA": {
+  "voice": "Leda",
+  "instructions": "A young Indian woman telling a true ghost story in a hushed, frightened, intimate voice: natural, fairly brisk (about 170 words per minute), short pauses only (half a second at most at '...'). Drop to a tense hush on the scary lines.",
+  "fx": ""
+ },
+ "DADDU": {
+  "voice": "Charon",
+  "instructions": "A drowned old man counting in the dark: a wet, hollow, slow whisper, as if speaking from under water, flat and patient, each number on its own breath.",
+  "fx": "asetrate=24000*0.88,aresample=24000,atempo=1.1364,aecho=0.8:0.6:80|170:0.4|0.28,highpass=f=100,lowpass=f=3800"
+ },
+ "DADI_SCREAM": {
+  "voice": "Kore",
+  "instructions": "An old village grandmother screaming in panic: hoarse, cracking, urgent, very loud, terrified.",
+  "fx": "highpass=f=120,aecho=0.6:0.3:35:0.12"
+ },
+ "ARYAN": {
+  "voice": "Puck",
+  "instructions": "A young Indian man (23) telling a true ghost story in a hushed, nervous, intimate voice: natural, fairly brisk (about 175 words per minute), very short pauses only. Drop to a tense hush on the scary lines.",
+  "fx": ""
+ },
+ "DEV": {
+  "voice": "Fenrir",
+  "instructions": "A teenage Indian boy (17) telling a true ghost story in a hushed, scared, intimate voice: natural, fairly brisk (about 175 words per minute), very short pauses only. Drop to a tense hush on the scary lines.",
+  "fx": ""
  }
 }
