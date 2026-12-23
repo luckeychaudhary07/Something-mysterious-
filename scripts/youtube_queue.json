@@ -29,7 +29,7 @@
   "part": 2,
   "slot": "18:00",
   "prev_video": "https://youtube.com/shorts/-RKREtlDCrg",
-  "text": "(Zapier upload throttled 2026-12-22; see series-twist.md for description format; Pichla part: https://youtube.com/shorts/-RKREtlDCrg)"
+  "text": "(Zapier upload throttled 2026-12-22; see series-twist.md for description format; Pichla part: https://youtube.com/shorts/-RKREtlDCrg) | 2026-12-23: right channel connection is id 02293e8e-3293-8b01-87ce-73176c6527b2 (the other one is 'Wheels Of Creativity'; Zapier default connection is broken); upload_video still returned 429 after retries."
  },
  {
   "made": "2026-12-22",
@@ -40,7 +40,7 @@
   "part": 2,
   "slot": "18:10",
   "prev_video": "https://youtube.com/shorts/YG0uFzhsBso",
-  "text": "(Zapier upload throttled 2026-12-22; see series-twist.md for description format; Pichla part: https://youtube.com/shorts/YG0uFzhsBso)"
+  "text": "(Zapier upload throttled 2026-12-22; see series-twist.md for description format; Pichla part: https://youtube.com/shorts/YG0uFzhsBso) | 2026-12-23: right channel connection is id 02293e8e-3293-8b01-87ce-73176c6527b2 (the other one is 'Wheels Of Creativity'; Zapier default connection is broken); upload_video still returned 429 after retries."
  },
  {
   "made": "2026-12-22",
@@ -51,6 +51,6 @@
   "part": 2,
   "slot": "18:30",
   "prev_video": "https://youtube.com/shorts/jmKGJwZlcmo",
-  "text": "(Zapier upload throttled 2026-12-22; see series-twist.md for description format; Pichla part: https://youtube.com/shorts/jmKGJwZlcmo)"
+  "text": "(Zapier upload throttled 2026-12-22; see series-twist.md for description format; Pichla part: https://youtube.com/shorts/jmKGJwZlcmo) | 2026-12-23: right channel connection is id 02293e8e-3293-8b01-87ce-73176c6527b2 (the other one is 'Wheels Of Creativity'; Zapier default connection is broken); upload_video still returned 429 after retries."
  }
 ]
