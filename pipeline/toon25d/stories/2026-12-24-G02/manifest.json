@@ -1,0 +1,44 @@
+[
+ {
+  "who": "KABIR",
+  "wav": "seg00.wav",
+  "clip": "clips/00-KABIR.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "KABIR",
+  "wav": "seg01.wav",
+  "clip": "clips/01-KABIR.mp3",
+  "scope": "short"
+ },
+ {
+  "who": "FAIZAN",
+  "wav": "seg02.wav",
+  "clip": "clips/02-FAIZAN.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "KABIR",
+  "wav": "seg03.wav",
+  "clip": "clips/03-KABIR.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "GIRIJA",
+  "wav": "seg04.wav",
+  "clip": "clips/04-GIRIJA.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "KABIR",
+  "wav": "seg05.wav",
+  "clip": "clips/05-KABIR.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "KABIR",
+  "wav": "seg06.wav",
+  "clip": "clips/06-KABIR.mp3",
+  "scope": "short"
+ }
+]

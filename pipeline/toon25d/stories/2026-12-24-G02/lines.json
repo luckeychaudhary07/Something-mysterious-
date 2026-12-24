@@ -1,0 +1,130 @@
+[
+ {
+  "seg": 0,
+  "w0": 0,
+  "w1": 5,
+  "cap": "*Chudi* ki awaaz sunte hi"
+ },
+ {
+  "seg": 0,
+  "w0": 5,
+  "w1": 9,
+  "cap": "Maine *dhakkan* chhod diya."
+ },
+ {
+  "seg": 0,
+  "w0": 9,
+  "w1": 15,
+  "cap": "*Faizan* ka chehra *safed* pad gaya tha."
+ },
+ {
+  "seg": 1,
+  "w0": 0,
+  "w1": 3,
+  "cap": "*Teen mahine* pehle"
+ },
+ {
+  "seg": 1,
+  "w0": 3,
+  "w1": 10,
+  "cap": "Maine *Maa* se kaha tha, *mat aana.*"
+ },
+ {
+  "seg": 1,
+  "w0": 10,
+  "w1": 14,
+  "cap": "Usi raat unki *bus*"
+ },
+ {
+  "seg": 1,
+  "w0": 14,
+  "w1": 18,
+  "cap": "ka *accident* ho gaya."
+ },
+ {
+  "seg": 2,
+  "cap": "*Kabir...* Aunty ko bula. *Jaldi.*"
+ },
+ {
+  "seg": 3,
+  "w0": 0,
+  "w1": 5,
+  "cap": "Gallery mein *Girija Aunty* mili."
+ },
+ {
+  "seg": 3,
+  "w0": 5,
+  "w1": 12,
+  "cap": "Maine *tiffin* unke haath mein rakh diya."
+ },
+ {
+  "seg": 3,
+  "w0": 12,
+  "w1": 16,
+  "cap": "Unhone *dhakkan* ke paas"
+ },
+ {
+  "seg": 3,
+  "w0": 16,
+  "w1": 20,
+  "cap": "naak le jaakar *soongha.*"
+ },
+ {
+  "seg": 4,
+  "w0": 0,
+  "w1": 3,
+  "cap": "*Teen dibbe* hain."
+ },
+ {
+  "seg": 4,
+  "w0": 3,
+  "w1": 7,
+  "cap": "*Chautha* mat chhuna, *beta.*"
+ },
+ {
+  "seg": 5,
+  "w0": 0,
+  "w1": 6,
+  "cap": "Maine poochha, *Aunty,* ismein kya hai?"
+ },
+ {
+  "seg": 5,
+  "w0": 6,
+  "w1": 10,
+  "cap": "Wo *kuchh nahi* boli."
+ },
+ {
+  "seg": 5,
+  "w0": 10,
+  "w1": 14,
+  "cap": "Bas *nal* par gayi,"
+ },
+ {
+  "seg": 5,
+  "w0": 14,
+  "w1": 19,
+  "cap": "Baalti mein *namak* ghola, aur"
+ },
+ {
+  "seg": 5,
+  "w0": 19,
+  "w1": 23,
+  "cap": "apne *haath dubo diye.*"
+ },
+ {
+  "seg": 5,
+  "w0": 23,
+  "w1": 25,
+  "cap": "Aur *phir...*"
+ },
+ {
+  "seg": 5,
+  "w0": 25,
+  "w1": 28,
+  "cap": "Wo *rone lagi.*"
+ },
+ {
+  "seg": 6,
+  "cap": "*Part 3* kal."
+ }
+]
