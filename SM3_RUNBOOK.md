@@ -12,7 +12,7 @@ The owner is Luckey. Every message to him: short, plain Hindi (Devanagari). Ever
 |---|---|
 | YouTube | Zernio account `6b2c2453c3092d9856170c7e` (channel `UCvZbA4OKJh421rCrl9EAPLg`, @something_mysterious21) |
 | Instagram | Buffer organization `6b130227ac328e2006711183`, channel `6b2d40cb01be4a856ce03901` (something_mysterious21, business) |
-| NEVER touch | Zernio `6b2c27024fe5daceccddf2f7`, Buffer `6b1f8d57ce80d47a49ab225e` and its posts, Buffer/YouTube `6b15cf595ead0a865d38bf66`, repos other than this one, the Wheels of Creativity / JEE / other tasks. No posting through Metricool or Zapier |
+| NEVER touch | Zernio `6b2c27024fe5daceccddf2f7`, Buffer `6b1f8d57ce80d47a49ab225e` and its posts, Buffer/YouTube `6b15cf595ead0a865d38bf66`, repos other than this one, the Wheels of Creativity / JEE / other tasks. No posting of videos through Metricool or Zapier |
 | Slots (Asia/Kolkata) | first series **12:30**, second series **18:30**, same minute on YouTube and Instagram. Long video **19:30**, YouTube only |
 | Series | 2 at a time, **6 parts each**, one part a day; the next two series start the day after |
 | Video | 1080x1920, 30 fps, 40-46 s, never over 50.0 s, -14 +-1 LUFS, true peak <= -1 dBFS; frames 0-0.2 s = the cover |
@@ -89,7 +89,7 @@ const RULES = [...]; const END = null;
 - **Instagram:** `mcp__Buffer__upload_asset {organizationId, url, name}`, wait for `ready` (`list_assets`), `mcp__Buffer__create_post {channelId, schedulingType "automatic", mode "customScheduled", dueAt "<date>T12:30:00+05:30", text, assets [{video:{id, metadata:{thumbnailOffset:100}}}], metadata {instagram:{type "reel", shouldShareToFeed true}}}`.
   The organization holds at most 10 scheduled posts and another task uses about 4: never schedule more than 2 days ahead. Limit error: tell the owner, do not delete anything that is not ours.
 - Text = the example of Part 1 (see the posts of 2026-12-26 with `get_post`): hook, 1-2 lines, question with A and B, "Comment mein batao, Part N+1 wahin se shuru hoga", "Part N+1 kal ... baje", "Usey bhejo jo ...", hashtags. Never "follow / subscribe / like".
-- A YouTube playlist per series is not possible with our tools now; skip it.
+- **Playlist per series (YouTube), through Zapier, nothing else through Zapier writes:** when Part 1 is public, check with `youtube_find_channel` that the connection is `UCvZbA4OKJh421rCrl9EAPLg` (never `UCVqIN4awG9iQS1Hk__f0Mnw`), create the public playlist "<Series> | Horror Series in Hindi" once with `youtube_make_api_mutating_request` (POST `https://www.googleapis.com/youtube/v3/playlists?part=snippet,status`), save its id in the state (`playlist`), then add every part (and at the end the long video) once it is public. One call per video. If Zapier refuses (task limit), skip it: the posts matter more.
 
 ## 7. Learning and the next series
 
