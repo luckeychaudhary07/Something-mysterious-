@@ -164,5 +164,15 @@
     "voice": "Achird",
     "instructions": "A young Indian man, 19, whispering in fear and disbelief, voice trembling, breathless, barely audible, his sentence trails off.",
     "fx": ""
+  },
+  "PINKU": {
+    "voice": "Puck",
+    "instructions": "A bright, matter-of-fact 7-year-old Indian boy speaking softly and calmly about something scary he is used to: thin, quick, innocent, not eerie.",
+    "fx": "asetrate=24000*1.22,aresample=24000,atempo=0.8197"
+  },
+  "GIRIJA": {
+    "voice": "Gacrux",
+    "instructions": "A 62 year old Indian woman, a hostel owner's widow: firm, tired, low and controlled, a crack of fear under the calm, slow on the last words.",
+    "fx": ""
   }
 }

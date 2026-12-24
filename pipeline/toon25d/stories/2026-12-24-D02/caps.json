@@ -1,0 +1,137 @@
+{
+ "D_voice": 41.6,
+ "caps": [
+  [
+   0.53,
+   3.12,
+   "Raat bhar kaan mein wahi *saans.*"
+  ],
+  [
+   3.51,
+   4.26,
+   "\"*Nau* kahan hai?\""
+  ],
+  [
+   4.53,
+   8.06,
+   "Subah Dadi se poocha: *kal raat kaun tha?*"
+  ],
+  [
+   8.26,
+   9.95,
+   "\"Koi nahi tha beta."
+  ],
+  [
+   10.83,
+   12.34,
+   "*Transformer* hai."
+  ],
+  [
+   12.74,
+   14.51,
+   "Hamesha se aisa hi hai.\""
+  ],
+  [
+   14.71,
+   17.81,
+   "Tabhi *Pinku* mere paas aa baitha."
+  ],
+  [
+   18.17,
+   20.06,
+   "\"Didi, wo *roz poochhte* hain."
+  ],
+  [
+   20.46,
+   22.03,
+   "Hum sab *chup* rehte hain.\""
+  ],
+  [
+   22.21,
+   23.72,
+   "Uski chappal utri thi."
+  ],
+  [
+   24.34,
+   26.83,
+   "Baayein pair mein *chhah ungliyan.*"
+  ],
+  [
+   27.07,
+   31.2,
+   "\"*Khaandaani nishaani* hai. Kisi se mat kehna.\""
+  ],
+  [
+   31.43,
+   33.86,
+   "Main mudi. Dada ji ki *tasveer* par"
+  ],
+  [
+   34.26,
+   36.23,
+   "gende ki maala se *paani* tapak raha tha."
+  ],
+  [
+   36.63,
+   37.74,
+   "*Sookhe* farsh par."
+  ],
+  [
+   38.14,
+   40.09,
+   "*Tap... tap... tap.*"
+  ],
+  [
+   40.11,
+   41.6,
+   "*Part 3* kal."
+  ]
+ ],
+ "clips": [
+  [
+   0.25,
+   4.4,
+   "TANYA"
+  ],
+  [
+   4.55,
+   8.1,
+   "TANYA"
+  ],
+  [
+   8.25,
+   14.55,
+   "DAADI"
+  ],
+  [
+   14.7,
+   18.03,
+   "TANYA"
+  ],
+  [
+   18.18,
+   22.07,
+   "PINKU"
+  ],
+  [
+   22.22,
+   26.92,
+   "TANYA"
+  ],
+  [
+   27.07,
+   31.27,
+   "DAADI"
+  ],
+  [
+   31.42,
+   39.95,
+   "TANYA"
+  ],
+  [
+   40.1,
+   41.61,
+   "TANYA"
+  ]
+ ]
+}

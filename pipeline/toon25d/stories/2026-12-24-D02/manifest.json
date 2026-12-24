@@ -1,0 +1,56 @@
+[
+ {
+  "who": "TANYA",
+  "wav": "c00.wav",
+  "clip": "clips/00-TANYA.mp3",
+  "scope": "short"
+ },
+ {
+  "who": "TANYA",
+  "wav": "c01.wav",
+  "clip": "clips/01-TANYA.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "DAADI",
+  "wav": "c02.wav",
+  "clip": "clips/02-DAADI.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "TANYA",
+  "wav": "c03.wav",
+  "clip": "clips/03-TANYA.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "PINKU",
+  "wav": "c04.wav",
+  "clip": "clips/04-PINKU.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "TANYA",
+  "wav": "c05.wav",
+  "clip": "clips/05-TANYA.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "DAADI",
+  "wav": "c06.wav",
+  "clip": "clips/06-DAADI.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "TANYA",
+  "wav": "c07.wav",
+  "clip": "clips/07-TANYA.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "TANYA",
+  "wav": "c08.wav",
+  "clip": "clips/08-TANYA.mp3",
+  "scope": "short"
+ }
+]

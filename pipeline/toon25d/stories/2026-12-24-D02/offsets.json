@@ -1,0 +1,47 @@
+[
+ {
+  "who": "TANYA",
+  "start": 0.0,
+  "end": 4.243
+ },
+ {
+  "who": "TANYA",
+  "start": 4.393,
+  "end": 8.253
+ },
+ {
+  "who": "DAADI",
+  "start": 8.403,
+  "end": 15.194
+ },
+ {
+  "who": "TANYA",
+  "start": 15.344,
+  "end": 18.674
+ },
+ {
+  "who": "PINKU",
+  "start": 18.824,
+  "end": 22.8
+ },
+ {
+  "who": "TANYA",
+  "start": 22.95,
+  "end": 27.76
+ },
+ {
+  "who": "DAADI",
+  "start": 27.91,
+  "end": 32.105
+ },
+ {
+  "who": "TANYA",
+  "start": 32.255,
+  "end": 42.855
+ },
+ {
+  "who": "TANYA",
+  "start": 43.005,
+  "end": 44.518
+ }
+]
