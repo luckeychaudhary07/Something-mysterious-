@@ -1,0 +1,137 @@
+{
+ "D_voice": 37.03,
+ "caps": [
+  [
+   0.23,
+   1.75,
+   "Kati dor meri *kalai* se bandhi thi."
+  ],
+  [
+   2.6,
+   4.52,
+   "Aur wo mujhe *chhat ke kinare* kheench rahi thi."
+  ],
+  [
+   4.86,
+   6.21,
+   "Papa ne *kainchi* nikali,"
+  ],
+  [
+   6.39,
+   7.64,
+   "dor par rakhi. *Kachaak!*"
+  ],
+  [
+   8.04,
+   8.98,
+   "Kainchi ki *dhaar mud gayi.*"
+  ],
+  [
+   9.53,
+   10.78,
+   "Dor par *kharonch* tak nahi."
+  ],
+  [
+   11.1,
+   12.06,
+   "Unhone phir dabaya..."
+  ],
+  [
+   12.46,
+   13.99,
+   "Kainchi ka *handle toot gaya.*"
+  ],
+  [
+   14.21,
+   16.82,
+   "Aur dor dheere se *seeti* bajane lagi."
+  ],
+  [
+   17.38,
+   18.55,
+   "Jaise *hans* rahi ho."
+  ],
+  [
+   18.81,
+   21.46,
+   "*Chintu...* nahi. Chhod de use."
+  ],
+  [
+   21.63,
+   23.04,
+   "Papa ne kisi ka *naam* liya."
+  ],
+  [
+   23.24,
+   24.64,
+   "Maine poochha, *kaun Chintu?*"
+  ],
+  [
+   25.04,
+   27.35,
+   "Unke haath *barf* jaise thande the."
+  ],
+  [
+   27.53,
+   29.93,
+   "*Kisi se mat poochhna.* Naani se bhi nahi."
+  ],
+  [
+   30.15,
+   31.61,
+   "Tabhi *dor dheeli* ho gayi."
+  ],
+  [
+   32.21,
+   33.72,
+   "Upar aasmaan mein patang ne..."
+  ],
+  [
+   34.11,
+   35.16,
+   "*mudkar mujhe dekha.*"
+  ],
+  [
+   35.42,
+   37.03,
+   "*Part 3* kal."
+  ]
+ ],
+ "clips": [
+  [
+   0.25,
+   4.73,
+   "DEV"
+  ],
+  [
+   4.88,
+   18.68,
+   "DEV"
+  ],
+  [
+   18.83,
+   21.49,
+   "PAPA_LOW"
+  ],
+  [
+   21.64,
+   27.4,
+   "DEV"
+  ],
+  [
+   27.55,
+   30.01,
+   "PAPA"
+  ],
+  [
+   30.16,
+   35.29,
+   "DEV"
+  ],
+  [
+   35.44,
+   37.04,
+   "DEV"
+  ]
+ ]
+}

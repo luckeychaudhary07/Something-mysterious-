@@ -1,0 +1,110 @@
+[
+ {
+  "seg": 0,
+  "w0": 0,
+  "w1": 7,
+  "cap": "Kati dor meri *kalai* se bandhi thi."
+ },
+ {
+  "seg": 0,
+  "w0": 7,
+  "w1": 16,
+  "cap": "Aur wo mujhe *chhat ke kinare* kheench rahi thi."
+ },
+ {
+  "seg": 1,
+  "w0": 0,
+  "w1": 4,
+  "cap": "Papa ne *kainchi* nikali,"
+ },
+ {
+  "seg": 1,
+  "w0": 4,
+  "w1": 8,
+  "cap": "dor par rakhi. *Kachaak!*"
+ },
+ {
+  "seg": 1,
+  "w0": 8,
+  "w1": 13,
+  "cap": "Kainchi ki *dhaar mud gayi.*"
+ },
+ {
+  "seg": 1,
+  "w0": 13,
+  "w1": 18,
+  "cap": "Dor par *kharonch* tak nahi."
+ },
+ {
+  "seg": 1,
+  "w0": 18,
+  "w1": 21,
+  "cap": "Unhone phir dabaya..."
+ },
+ {
+  "seg": 1,
+  "w0": 21,
+  "w1": 26,
+  "cap": "Kainchi ka *handle toot gaya.*"
+ },
+ {
+  "seg": 1,
+  "w0": 26,
+  "w1": 33,
+  "cap": "Aur dor dheere se *seeti* bajane lagi."
+ },
+ {
+  "seg": 1,
+  "w0": 33,
+  "w1": 37,
+  "cap": "Jaise *hans* rahi ho."
+ },
+ {
+  "seg": 2,
+  "cap": "*Chintu...* nahi. Chhod de use."
+ },
+ {
+  "seg": 3,
+  "w0": 0,
+  "w1": 6,
+  "cap": "Papa ne kisi ka *naam* liya."
+ },
+ {
+  "seg": 3,
+  "w0": 6,
+  "w1": 10,
+  "cap": "Maine poochha, *kaun Chintu?*"
+ },
+ {
+  "seg": 3,
+  "w0": 10,
+  "w1": 16,
+  "cap": "Unke haath *barf* jaise thande the."
+ },
+ {
+  "seg": 4,
+  "cap": "*Kisi se mat poochhna.* Naani se bhi nahi."
+ },
+ {
+  "seg": 5,
+  "w0": 0,
+  "w1": 5,
+  "cap": "Tabhi *dor dheeli* ho gayi."
+ },
+ {
+  "seg": 5,
+  "w0": 5,
+  "w1": 10,
+  "cap": "Upar aasmaan mein patang ne..."
+ },
+ {
+  "seg": 5,
+  "w0": 10,
+  "w1": 14,
+  "cap": "*mudkar mujhe dekha.*"
+ },
+ {
+  "seg": 6,
+  "cap": "*Part 3* kal."
+ }
+]
