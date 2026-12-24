@@ -1,0 +1,398 @@
+// =====================================================================================================
+// DEMO STORY: Series E "Bhimpur Halt, 1:15", Part 2  (Horror Toon 2.5D, owner's Season 2)
+// =====================================================================================================
+// times come from caps.json (voice 44.18 s) -> TL.D = voice + end card
+const TL = { D: 47.47, cut: [0, 5.2, 9.75, 14.25, 17.8, 22.5, 25.2, 29.0, 31.4, 33.6, 36.3, 38.9, 42.0, 44.3], scare: 38.9 };
+const TITLE = { t: [0.25, 3.3], l1: 'PART 2', l2: 'BHIMPUR HALT 1:15' };
+const CAPS = [
+  [0.24, 1.42, 'Maine *sheesha* ponchha.'],
+  [1.82, 2.86, 'Bahar *gaadi* khadi thi.'],
+  [3.26, 4.95, 'Engine mein koi *batti nahi.*'],
+  [5.23, 7.88, 'Kal raat: *ghanti, seeti*'],
+  [8.21, 9.63, 'aur *bina batti* ki gaadi.'],
+  [9.82, 12.19, 'Dibbon mein purani *laltenein* jal rahi thi.'],
+  [12.56, 13.85, 'Platform par *log* utar rahe the.'],
+  [14.35, 16.43, 'Purane *coat.* Purani *shaalein.*'],
+  [16.83, 17.55, '*Chupchaap.*'],
+  [17.84, 19.25, 'Bahar *mat dekho,* beta.'],
+  [19.65, 22.16, 'Ye dekhne wale ko *pehchaan* lete hain.'],
+  [22.56, 23.26, 'Maine *dekha.*'],
+  [23.84, 24.57, '*Saikdon* log.'],
+  [25.27, 26.82, '*Laltenon* ki roshni mein,'],
+  [27.09, 28.83, 'aur ek ki bhi *parchhai nahi.*'],
+  [29.11, 31.15, 'Phir ticket khidki par kisi ne *khatkhataya.*'],
+  [31.55, 33.37, 'Ek *aurat.* Godh mein *bachcha.*'],
+  [33.77, 36.02, 'Usne *20 ka mura note* sarkaya.'],
+  [36.42, 38.69, 'Saal chhapa tha, *2002.*'],
+  [38.9, 41.96, '*Babuji,* Kanpur. Ek aadha.'],
+  [42.2, 44.18, '*Part 3* kal.'],
+];
+const RULES = [];
+const END = { t: 44.48, kicker: 'AGLA PART', l1: 'PART 3:', l2: 'EK AADHA TICKET', btn: 'KAL SHAAM 6:10' };
+
+// real sounds (library): one fog bed (twice, quiet) and the one scare hit
+SAMPLE_CUES.push([5.4, 'graveyard_wind', { gain: 0.1, from: 0.8, dur: 8.0, fadeIn: 1.4, fadeOut: 1.8 }]);
+SAMPLE_CUES.push([24.0, 'graveyard_wind', { gain: 0.055, from: 1.2, dur: 7.4, fadeIn: 1.4, fadeOut: 1.2 }]);
+SAMPLE_CUES.push([TL.scare, 'hit_drum', { gain: 0.7, hitAt: 0.03 }]);
+
+
+// ---------- cast ----------
+const E_ARYAN = { jacket: '#44668f', pants: '#262b38', skin: '#d6a47e', hair: '#15101a', hairStyle: 'spiky', bag: false };
+const E_RAM = { jacket: '#8a7a50', pants: '#4b4636', shawl: '#6e5f54', skin: '#b98a64', hair: '#e8e8ee', hairStyle: 'spiky', mustache: true, beard: true, bag: false };
+const eTalk = (t, a, b) => (t >= a && t <= b && Math.sin(t * 14) > -0.25 ? 'o' : 'line');
+const FY = 944, PT = 960;      // feet line and platform top (exterior)
+const eHand = (s, a1, a2, x, y) => [x + (Math.sin(a1) * 46 + Math.sin(a1 + a2) * 42) * s, y - 178 * s + (Math.cos(a1) * 46 + Math.cos(a1 + a2) * 42) * s];
+
+// ---------- new kit pieces for this story ----------
+function eLantern(c, x, y, s, t, o = {}) {      // x,y = top ring of the lantern
+  const col = o.col || 'amber', glass = col === 'green' ? '#5af2a4' : col === 'red' ? '#ff5656' : '#ffd890';
+  const gl = col === 'green' ? 'rgba(60,255,150,0.6)' : col === 'red' ? 'rgba(255,60,60,0.55)' : 'rgba(255,190,90,0.6)', fl = 0.85 + 0.15 * FL(t * 7 + (o.seed || 0)), a = o.a == null ? 1 : o.a;
+  c.save(); c.globalAlpha *= a; c.translate(x, y); c.rotate(o.sw || 0); c.scale(s, s); c.lineJoin = c.lineCap = 'round';
+  c.beginPath(); c.arc(0, 6, 13, PI, TAU); c.lineWidth = 5; c.strokeStyle = INK; c.stroke();
+  c.beginPath(); c.roundRect(-24, 6, 48, 13, 4); inked(c, '#2a2630', 3);
+  c.beginPath(); c.roundRect(-30, 19, 60, 88, 22); inked(c, glass, 3.5);
+  c.fillStyle = 'rgba(255,255,255,0.25)'; c.beginPath(); c.roundRect(-22, 28, 9, 56, 5); c.fill();
+  c.beginPath(); c.ellipse(0, 66, 8, 17 * fl, 0, 0, TAU); c.fillStyle = '#fff7d2'; c.fill();
+  c.strokeStyle = INK; c.lineWidth = 3; c.beginPath(); c.moveTo(-30, 60); c.lineTo(30, 60); c.stroke();
+  c.beginPath(); c.roundRect(-32, 104, 64, 16, 5); inked(c, '#2a2630', 3);
+  if (a > 0.05) glow(c, 0, 66, 190, gl, fl * a);
+  c.restore();
+}
+function eClock(c, x, y, r, hh, mm) {
+  c.beginPath(); c.arc(x, y, r + 8, 0, TAU); inked(c, '#4a3a2a', 5); c.beginPath(); c.arc(x, y, r, 0, TAU); inked(c, '#e6dcc2', 4);
+  c.strokeStyle = INK; c.lineWidth = 3; for (let i = 0; i < 12; i++) { const a = i * PI / 6; c.beginPath(); c.moveTo(x + Math.sin(a) * (r - 4), y - Math.cos(a) * (r - 4)); c.lineTo(x + Math.sin(a) * (r - (i % 3 ? 10 : 16)), y - Math.cos(a) * (r - (i % 3 ? 10 : 16))); c.stroke(); }
+  const ha = (hh % 12 + mm / 60) / 12 * TAU, ma = mm / 60 * TAU; c.lineCap = 'round';
+  c.strokeStyle = INK; c.lineWidth = 6; c.beginPath(); c.moveTo(x, y); c.lineTo(x + Math.sin(ha) * r * 0.5, y - Math.cos(ha) * r * 0.5); c.stroke();
+  c.lineWidth = 4; c.beginPath(); c.moveTo(x, y); c.lineTo(x + Math.sin(ma) * r * 0.78, y - Math.cos(ma) * r * 0.78); c.stroke();
+  c.beginPath(); c.arc(x, y, 5, 0, TAU); c.fillStyle = INK; c.fill();
+}
+function eHangBell(c, x, y, s, ang, t) {       // brass station bell on an iron bracket; (x,y) = hanging point
+  c.save(); c.translate(x, y); c.scale(s, s); c.lineJoin = c.lineCap = 'round';
+  c.beginPath(); c.moveTo(-110, -6); c.lineTo(-110, 14); c.lineTo(0, 14); c.lineTo(0, 0); c.lineTo(-96, -6); c.closePath(); inked(c, '#1f1b24', 3);
+  c.beginPath(); c.moveTo(-100, 12); c.lineTo(-44, 50); c.lineTo(-40, 42); c.lineTo(-96, 6); c.closePath(); inked(c, '#1f1b24', 2.5);
+  c.rotate(ang);
+  c.beginPath(); c.roundRect(-6, 0, 12, 22, 4); inked(c, '#3a3036', 3);
+  c.beginPath(); c.moveTo(-26, 22); c.bezierCurveTo(-28, 50, -52, 84, -66, 112); c.lineTo(66, 112); c.bezierCurveTo(52, 84, 28, 50, 26, 22); c.closePath(); inked(c, '#cd9a2e', 4);
+  c.fillStyle = 'rgba(255,240,170,0.35)'; c.beginPath(); c.moveTo(-14, 30); c.bezierCurveTo(-18, 56, -34, 84, -44, 104); c.lineTo(-30, 104); c.bezierCurveTo(-24, 80, -8, 54, -4, 30); c.fill();
+  c.beginPath(); c.ellipse(0, 112, 66, 10, 0, 0, TAU); inked(c, '#8a6418', 3.5);
+  c.beginPath(); c.arc(0, 124 + Math.abs(Math.sin(ang * 3)) * 3, 11, 0, TAU); inked(c, '#4a3a1a', 3);
+  c.strokeStyle = '#b9a98a'; c.lineWidth = 5; c.beginPath(); c.moveTo(0, 130); c.quadraticCurveTo(-8 + ang * 70, 230, 3 + ang * 120, 330); c.stroke();
+  c.restore();
+}
+function eLeverFrame(c, x, base) {
+  c.beginPath(); c.rect(x - 8, base - 170, 150, 170); inked(c, '#1a1620', 4);
+  [['#c8302e', 0], ['#c8302e', 1], ['#e0b02a', 2]].forEach(([col, i]) => { const lx = x + 24 + i * 44; c.beginPath(); c.rect(lx - 6, base - 360, 12, 200); inked(c, '#2a2630', 3); c.beginPath(); c.roundRect(lx - 14, base - 392, 28, 40, 6); inked(c, col, 3); });
+}
+function eCalendar(c, x, y) {
+  c.save(); c.translate(x, y); c.rotate(-0.07); c.beginPath(); c.rect(0, 0, 92, 128); inked(c, '#dcd0b0', 4); c.beginPath(); c.rect(0, 0, 92, 36); inked(c, '#b02a2a', 4);
+  c.fillStyle = '#f4ecd8'; c.beginPath(); c.arc(46, 10, 6, 0, TAU); c.fill();
+  c.strokeStyle = 'rgba(30,24,20,0.5)'; c.lineWidth = 2; for (let i = 1; i < 5; i++) { c.beginPath(); c.moveTo(6, 40 + i * 17); c.lineTo(86, 40 + i * 17); c.stroke(); } for (let j = 1; j < 6; j++) { c.beginPath(); c.moveTo(6 + j * 13, 42); c.lineTo(6 + j * 13, 122); c.stroke(); }
+  c.restore();
+}
+function ePaleFace(c, x, y, s, t, o = {}) {
+  c.save(); c.translate(x, y); c.scale(s, s); c.lineJoin = c.lineCap = 'round';
+  c.beginPath(); c.moveTo(-70, -50); c.bezierCurveTo(-82, -110, 82, -110, 70, -50); c.lineTo(76, 40); c.bezierCurveTo(60, 120, -60, 120, -76, 40); c.closePath(); inked(c, o.skin || '#c3c8d2', 5);
+  c.fillStyle = 'rgba(20,30,50,0.28)'; c.beginPath(); c.moveTo(20, -80); c.bezierCurveTo(70, -60, 90, 40, 40, 112); c.lineTo(76, 40); c.lineTo(70, -50); c.closePath(); c.fill();
+  c.strokeStyle = '#0a0d14'; c.lineWidth = 7; for (let i = 0; i < 7; i++) { c.beginPath(); c.moveTo(-60 + i * 20, -92); c.quadraticCurveTo(-64 + i * 20 + BRZ(t + i) * 6, -50, -60 + i * 20 + BRZ(t * 1.2 + i) * 10, -10); c.stroke(); }
+  [-30, 30].forEach((ex, k) => { c.beginPath(); c.ellipse(ex, -8, 17, 24 + Math.sin(t * 2 + k) * 1.5, 0, 0, TAU); inked(c, '#04060a', 3.5); });
+  c.beginPath(); c.ellipse(0, 64, 17, 27 + Math.sin(t * 3) * 3, 0, 0, TAU); inked(c, '#020306', 4);
+  c.restore();
+}
+// head-on dark locomotive with no head-lamp light, pale faces in the cab windows, number plate 212
+function eTrainFront(c, cx, cy, s, t) {
+  c.save(); c.translate(cx, cy); c.scale(s, s); c.lineJoin = c.lineCap = 'round';
+  c.strokeStyle = 'rgba(8,10,16,0.9)'; c.lineWidth = 12; [[-110, -330], [110, 330]].forEach(([a, b]) => { c.beginPath(); c.moveTo(a * 0.2, 290); c.lineTo(a * 3.2, 1300); c.stroke(); });
+  c.beginPath(); c.roundRect(-270, -380, 540, 680, 46); inked(c, '#131b2a', 6);
+  c.fillStyle = 'rgba(80,100,130,0.16)'; c.beginPath(); c.roundRect(-250, -366, 80, 640, 30); c.fill();
+  c.beginPath(); c.roundRect(-240, -350, 480, 70, 20); inked(c, '#131a26', 4);
+  [-1, 1].forEach((sd, k) => { c.beginPath(); c.roundRect(sd * 128 - 100, -270, 200, 140, 18); inked(c, '#030509', 5); c.save(); c.beginPath(); c.roundRect(sd * 128 - 100, -270, 200, 140, 18); c.clip(); ePaleFace(c, sd * 128, -178, 0.78, t + k * 3); c.restore(); });
+  c.beginPath(); c.arc(0, -30, 78, 0, TAU); inked(c, '#2a3548', 6); [0, 1, 2, 3, 4, 5, 6, 7].forEach((i) => { c.beginPath(); c.arc(Math.cos(i * PI / 4) * 70, -30 + Math.sin(i * PI / 4) * 70, 4, 0, TAU); inked(c, '#58647a', 2); }); c.beginPath(); c.arc(0, -30, 58, 0, TAU); inked(c, '#05070b', 4);
+  c.strokeStyle = 'rgba(160,190,220,0.4)'; c.lineWidth = 3; c.beginPath(); c.moveTo(-30, -70); c.lineTo(-6, -30); c.lineTo(-22, 8); c.moveTo(-6, -30); c.lineTo(34, -40); c.stroke();
+  c.beginPath(); c.roundRect(-90, 68, 180, 62, 8); inked(c, '#0a0b10', 4); txt(c, '212', 0, 114, { f: TITLE_F(46), c: '#e8e4d8', a: 'center' });
+  c.beginPath(); c.roundRect(-310, 190, 620, 52, 8); inked(c, '#2a1c16', 5); [-220, 220].forEach((bx) => { c.beginPath(); c.arc(bx, 216, 34, 0, TAU); inked(c, '#4a4c56', 4); });
+  c.beginPath(); c.moveTo(-200, 242); c.lineTo(-250, 330); c.lineTo(250, 330); c.lineTo(200, 242); c.closePath(); inked(c, '#12161f', 5);
+  c.restore();
+}
+
+// ---------- exterior: station platform at night ----------
+function eTrackArt(c, x0, x1, y) {
+  c.fillStyle = lg(c, 0, y, 0, y + 190, [[0, '#2a2e3a'], [1, '#12141b']]); c.fillRect(x0, y, x1 - x0, 300);
+  const R = rng('ebal'); c.fillStyle = 'rgba(255,255,255,0.07)'; for (let i = 0; i < (x1 - x0) / 5; i++) { c.beginPath(); c.ellipse(x0 + R() * (x1 - x0), y + 4 + R() * 180, 2 + R() * 4, 1.5 + R() * 2, 0, 0, TAU); c.fill(); }
+  for (let x = x0; x < x1; x += 58) { c.beginPath(); c.moveTo(x + 10, y + 26); c.lineTo(x + 44, y + 26); c.lineTo(x + 32, y + 120); c.lineTo(x - 8, y + 120); c.closePath(); inked(c, '#3a2a22', 2.5); }
+  c.beginPath(); c.rect(x0, y + 32, x1 - x0, 8); inked(c, '#59616f', 2.5); c.beginPath(); c.rect(x0, y + 94, x1 - x0, 14); inked(c, '#8e96a4', 3); c.fillStyle = 'rgba(255,255,255,0.3)'; c.fillRect(x0, y + 96, x1 - x0, 3);
+}
+function ePlatArt(c, x0, x1, top) {
+  c.fillStyle = '#4a566b'; c.fillRect(x0, top - 30, x1 - x0, 30); c.fillStyle = '#323b4c'; c.fillRect(x0, top, x1 - x0, 62);
+  c.strokeStyle = 'rgba(0,0,0,0.35)'; c.lineWidth = 3; for (let x = x0; x < x1; x += 70) { c.beginPath(); c.moveTo(x, top); c.lineTo(x, top + 62); c.stroke(); }
+  c.fillStyle = INK; c.fillRect(x0, top - 2, x1 - x0, 5); c.fillRect(x0, top + 60, x1 - x0, 4); c.fillStyle = '#d6b032'; c.fillRect(x0, top - 20, x1 - x0, 6); c.fillStyle = 'rgba(255,255,255,0.06)'; c.fillRect(x0, top - 30, x1 - x0, 6);
+}
+function eRoomArt(c, x, base, w, h) {
+  c.beginPath(); c.rect(x, base - h, w, h); inked(c, '#6a4540', 4);
+  c.strokeStyle = 'rgba(0,0,0,0.22)'; c.lineWidth = 2; for (let y = base - h + 14; y < base; y += 26) { c.beginPath(); c.moveTo(x, y); c.lineTo(x + w, y); c.stroke(); }
+  c.fillStyle = 'rgba(0,0,0,0.2)'; c.fillRect(x, base - 26, w, 26);
+  const dx = x + 36; c.beginPath(); c.rect(dx, base - 176, 84, 176); inked(c, '#20150f', 4); c.strokeStyle = 'rgba(0,0,0,0.5)'; c.lineWidth = 3; for (let i = 1; i < 4; i++) { c.beginPath(); c.moveTo(dx + i * 21, base - 176); c.lineTo(dx + i * 21, base); c.stroke(); } c.beginPath(); c.arc(dx + 70, base - 86, 5, 0, TAU); c.fillStyle = '#c9a050'; c.fill();
+  glow(c, x + 240, base - 120, 150, 'rgba(255,190,90,0.34)'); c.beginPath(); c.rect(x + 190, base - 176, 100, 100); inked(c, '#ffc064', 4); c.strokeStyle = INK; c.lineWidth = 4; [1, 2].forEach((i) => { c.beginPath(); c.moveTo(x + 190 + i * 33, base - 176); c.lineTo(x + 190 + i * 33, base - 76); c.stroke(); }); c.beginPath(); c.moveTo(x + 190, base - 126); c.lineTo(x + 290, base - 126); c.stroke();
+  c.beginPath(); c.rect(x + 184, base - 72, 112, 10); inked(c, '#4a3a30', 3);
+  c.beginPath(); c.rect(x + 336, base - 170, 72, 96); inked(c, '#150f0c', 4); c.strokeStyle = '#6a6672'; c.lineWidth = 3; for (let i = 1; i < 5; i++) { c.beginPath(); c.moveTo(x + 336 + i * 14, base - 170); c.lineTo(x + 336 + i * 14, base - 74); c.stroke(); }
+  c.beginPath(); c.rect(x + 330, base - 214, 84, 32); inked(c, '#2a4a7a', 3); txt(c, 'TICKET', x + 372, base - 191, { f: TITLE_F(17), c: '#fff', a: 'center' });
+  c.beginPath(); c.moveTo(x - 36, base - h + 6); c.lineTo(x - 6, base - h - 78); c.lineTo(x + w + 6, base - h - 78); c.lineTo(x + w + 36, base - h + 6); c.closePath(); inked(c, '#3b4756', 4);
+  c.strokeStyle = 'rgba(0,0,0,0.28)'; c.lineWidth = 2.5; for (let i = x - 20; i < x + w + 30; i += 15) { c.beginPath(); c.moveTo(i, base - h - 74); c.lineTo(i - 3, base - h + 2); c.stroke(); }
+  c.fillStyle = 'rgba(150,80,40,0.28)'; [[60, 30], [210, 50], [350, 24]].forEach(([a, b]) => { c.beginPath(); c.ellipse(x + a, base - h - 70 + b, 22, 8, 0.1, 0, TAU); c.fill(); });
+}
+function eBoardArt(c, x, base) {
+  c.beginPath(); c.rect(x + 8, base - 420, 14, 420); inked(c, '#2a2630', 3); c.beginPath(); c.rect(x + 268, base - 420, 14, 420); inked(c, '#2a2630', 3);
+  c.beginPath(); c.roundRect(x - 14, base - 476, 326, 80, 8); inked(c, '#d9b43a', 5); c.strokeStyle = INK; c.lineWidth = 4; c.strokeRect(x - 4, base - 466, 306, 60);
+  txt(c, 'BHIMPUR HALT', x + 148, base - 422, { f: TITLE_F(36), c: '#1a1410', a: 'center' });
+}
+function eSignalArt(c, x, base) {
+  c.beginPath(); c.rect(x - 9, base - 440, 18, 440); inked(c, '#25222d', 3); c.strokeStyle = 'rgba(0,0,0,0.5)'; c.lineWidth = 3; for (let y = base - 430; y < base - 20; y += 42) { c.beginPath(); c.moveTo(x - 9, y); c.lineTo(x + 9, y + 42); c.moveTo(x + 9, y); c.lineTo(x - 9, y + 42); c.stroke(); }
+  c.beginPath(); c.rect(x - 4, base - 430, 128, 26); inked(c, '#8a2a2a', 3.5); c.fillStyle = '#e6e0d4'; c.fillRect(x + 54, base - 430, 22, 26); c.beginPath(); c.rect(x - 22, base - 360, 44, 52); inked(c, '#0c0a10', 3);
+}
+function eTimetable(c, x, base) {
+  c.beginPath(); c.rect(x + 8, base - 190, 10, 190); inked(c, '#2a2630', 3); c.beginPath(); c.rect(x + 150, base - 190, 10, 190); inked(c, '#2a2630', 3);
+  c.beginPath(); c.roundRect(x - 12, base - 250, 192, 124, 6); inked(c, '#1e3a5a', 4); c.strokeStyle = '#e6e0d4'; c.lineWidth = 2; c.strokeRect(x - 4, base - 242, 176, 108);
+  txt(c, 'TRAIN TIMES', x + 84, base - 214, { f: TITLE_F(15), c: '#e6e0d4', a: 'center' }); txt(c, 'UP 05:10', x + 84, base - 184, { f: MONO(16), c: '#f0d890', a: 'center' }); txt(c, 'DN 21:35', x + 84, base - 162, { f: MONO(16), c: '#f0d890', a: 'center' });
+  txt(c, 'RAAT:  KOI NAHI', x + 84, base - 138, { f: MONO(14), c: '#ff9a8a', a: 'center' });
+}
+function eTrees(c, x0, x1, base, seed, col) { const R = rng(seed); for (let x = x0 + 80; x < x1; x += 160 + R() * 240) deadTreeArt(c, x, base, 300 + R() * 240, col, seed + Math.floor(x), 12 + R() * 8); }
+function ePole(c, x, base, h) { c.beginPath(); c.rect(x - 7, base - h, 14, h); inked(c, '#1a1a22', 3); c.beginPath(); c.rect(x - 60, base - h + 14, 120, 10); inked(c, '#1a1a22', 3); }
+const E_SKY = { d: 10, cache: ['e_sky', -700, -700, 1500, 1300, (c) => skyArt(c, -700, -700, 1500, 1300, { top: '#05080f', bot: '#1d2a3c', moon: [560, 170, 40], stars: 70, seed: 'esky', horizon: 760 })] };
+const E_FAR = { d: 5, cache: ['e_far', -1000, 380, 1900, 1000, (c) => { hillsArt(c, -1000, 1900, 780, 70, '#0a111c', 'efar'); eTrees(c, -1000, 1900, 820, 'efT', '#070d17'); hillsArt(c, -1000, 1900, 870, 40, '#0e1724', 'efar2'); }] };
+const E_MID = { d: 2.6, cache: ['e_mid', -900, 300, 1900, 1000, (c) => { for (let x = -700; x < 1800; x += 520) ePole(c, x, 900, 520); c.strokeStyle = 'rgba(8,10,16,0.9)'; c.lineWidth = 3; for (let k = 0; k < 3; k++) { c.beginPath(); c.moveTo(-760, 396 + k * 22); for (let x = -760; x < 1800; x += 520) c.quadraticCurveTo(x + 260, 440 + k * 22, x + 520, 396 + k * 22); c.stroke(); } }] };
+const E_ROOM = { d: 1.1, cache: ['e_room', -500, 330, 1800, 980, (c) => { eRoomArt(c, 560, 932, 440, 250); eSignalArt(c, 1420, 932); eTimetable(c, 1150, 932); lampArt(c, -60, 932, 330); lampArt(c, 1080, 932, 330); }], live: (c, t) => { lampGlow(c, -60, 932, t, 330, 1); lampGlow(c, 1080, 932, t, 330, 2); } };
+const E_BOARD = { d: 1.1, cache: ['e_board', -500, 330, 1800, 980, (c) => eBoardArt(c, 90, 932)] };
+const E_PLAT = (chars) => ({ d: 0.9, cache: ['e_plat', -900, 880, 2200, 1040, (c) => ePlatArt(c, -900, 2200, PT)], live: chars });
+const E_TRACK = { d: 0.55, cache: ['e_track', -1400, 1000, 3000, 1400, (c) => eTrackArt(c, -1400, 3000, 1024)] };
+const eFg = (seed, a) => ({ d: -0.15, live: (c, t) => fog(c, t, 960, 260, a, seed) });
+const eLight = (cam, d, px, py, r, k) => { const [sx, sy] = toScreen(cam, d, px, py); return { x: sx, y: sy, r, k }; };
+
+// ---------- interior: the station office ----------
+const E_IWIN = { x: 40, y: 290, w: 200, h: 260 };
+function eInnerWall(c) {
+  roomWallArt(c, -420, 1300, E_IWIN, { wall: '#34413f', wainscot: '#232d2c', floor: '#3a2d27' });
+  c.fillStyle = 'rgba(0,0,0,0.14)'; [[300, 380, 60, 120], [760, 330, 90, 70], [980, 560, 60, 90]].forEach(([a, b, w, h]) => { c.beginPath(); c.ellipse(a, b, w, h / 2, 0.3, 0, TAU); c.fill(); });
+  c.beginPath(); c.rect(500, 470, 250, 330); inked(c, '#150f0c', 4); c.strokeStyle = '#6a6672'; c.lineWidth = 4; for (let i = 1; i < 9; i++) { c.beginPath(); c.moveTo(500 + i * 27.7, 470); c.lineTo(500 + i * 27.7, 800); c.stroke(); }
+  c.beginPath(); c.rect(480, 796, 290, 22); inked(c, '#5a4030', 4); c.beginPath(); c.rect(480, 818, 290, 124); inked(c, '#46332a', 4);
+  c.beginPath(); c.roundRect(500, 410, 250, 44, 6); inked(c, '#2a4a7a', 4); txt(c, 'TICKET  WINDOW', 625, 441, { f: TITLE_F(24), c: '#fff', a: 'center' });
+  eLeverFrame(c, 900, 940); eCalendar(c, 290, 330);
+  c.beginPath(); c.rect(-330, 300, 14, 80); inked(c, '#2a2630', 3);
+}
+const E_INWALL = { d: 1.2, cache: ['e_inwall', -420, -420, 1300, 1480, eInnerWall] };
+const E_OUT = { d: 4, live: (c) => { const g = lg(c, 0, 200, 0, 700, [[0, 'rgba(16,26,40,1)'], [1, 'rgba(60,78,100,1)']]); c.fillStyle = g; c.fillRect(-200, 100, 700, 700); } };
+function eDesk(c, t) {
+  c.beginPath(); c.rect(100, 822, 520, 26); inked(c, '#6a4a34', 4); c.beginPath(); c.rect(114, 848, 492, 140); inked(c, '#4a3224', 4);
+  c.strokeStyle = 'rgba(0,0,0,0.4)'; c.lineWidth = 3; [0, 1].forEach((i) => { c.beginPath(); c.rect(130 + i * 240, 866, 220, 90); c.stroke(); c.beginPath(); c.arc(240 + i * 240, 910, 6, 0, TAU); c.fillStyle = '#c9a050'; c.fill(); });
+  c.beginPath(); c.moveTo(220, 820); c.lineTo(470, 820); c.lineTo(500, 790); c.lineTo(250, 790); c.closePath(); inked(c, '#d9ceb2', 3.5);   // the open register (seen from the front)
+  c.strokeStyle = 'rgba(40,50,80,0.55)'; c.lineWidth = 2; for (let i = 0; i < 4; i++) { c.beginPath(); c.moveTo(250 + i * 8, 800 + i * 5); c.lineTo(480 + i * 6, 800 + i * 5); c.stroke(); }
+  c.beginPath(); c.roundRect(540, 790, 36, 32, 8); inked(c, '#cfd6e0', 3);
+}
+const eGlass = (() => { let L = null; return () => L || (L = CM.layer(W, H)); })();
+
+// ---------- new kit pieces for Part 2 ----------
+function eCarriages(c, x0, x1, base, s) {      // a row of old coaches, every window lit amber, dark seated heads
+  const w = 430 * s, h = 250 * s, R = rng('ecar');
+  for (let x = x0, k = 0; x < x1; x += w + 12 * s, k++) {
+    c.beginPath(); c.roundRect(x, base - h, w, h, 10 * s); inked(c, k % 2 ? '#26352f' : '#2b2f3a', 4);
+    c.beginPath(); c.moveTo(x - 6 * s, base - h + 6 * s); c.quadraticCurveTo(x + w / 2, base - h - 46 * s, x + w + 6 * s, base - h + 6 * s); c.lineTo(x + w, base - h + 22 * s); c.lineTo(x, base - h + 22 * s); c.closePath(); inked(c, '#151a1b', 4);
+    c.beginPath(); c.rect(x, base - 62 * s, w, 24 * s); inked(c, '#7a2a28', 3);
+    for (let i = 0; i < 5; i++) {
+      const wx = x + 26 * s + i * 78 * s, wy = base - h + 56 * s, ww = 54 * s, wh = 78 * s;
+      glow(c, wx + ww / 2, wy + wh / 2, 120 * s, 'rgba(255,190,90,0.28)');
+      c.beginPath(); c.roundRect(wx, wy, ww, wh, 6 * s); inked(c, '#ffd27a', 3);
+      if (R() > 0.35) { c.fillStyle = '#10131a'; c.beginPath(); c.ellipse(wx + ww / 2, wy + wh - 20 * s, 15 * s, 19 * s, 0, 0, TAU); c.fill(); c.beginPath(); c.roundRect(wx + 6 * s, wy + wh - 6 * s, ww - 12 * s, 12 * s, 4); c.fill(); }
+      c.strokeStyle = INK; c.lineWidth = 3 * s; c.beginPath(); c.moveTo(wx + ww / 2, wy); c.lineTo(wx + ww / 2, wy + wh); c.stroke();
+    }
+    c.beginPath(); c.rect(x + w - 16 * s, base - 14 * s, 22 * s, 8 * s); inked(c, '#1a1a22', 2);
+  }
+}
+const E_CARS = { d: 1.3, cache: ['e_cars', -900, 400, 1700, 1000, (c) => eCarriages(c, -880, 1680, 930, 1)] };
+function eLegs(c, x, yTop, yFloor, ph, col, shoe) {
+  [0, 1].forEach((k) => { const a = Math.sin(ph + k * PI) * 0.32; c.save(); c.translate(x + (k ? 16 : -16), yTop); c.rotate(a); c.beginPath(); c.roundRect(-14, 0, 28, yFloor - yTop - 12, 12); inked(c, col, 3); c.translate(0, yFloor - yTop - 12); c.beginPath(); c.ellipse(10, 6, 26, 12, 0, 0, TAU); inked(c, shoe, 3); c.restore(); });
+}
+// ghost passengers: pale, old coats and shawls, a lantern each, NO shadow under any of them
+const PAX = [
+  { jacket: '#5a4a3a', pants: '#2e2a2a', shawl: '#7a6a58', skin: '#c3bcb8', hair: '#dcdce2', hairStyle: 'spiky', mustache: true },
+  { jacket: '#3f4a52', pants: '#26262e', shawl: '#8a5a4a', skin: '#bdb2ae', hair: '#18141c', hairStyle: 'long' },
+  { jacket: '#6a5a3a', pants: '#2c2a24', shawl: '#4a5a6a', skin: '#c0bab6', hair: '#222028', hairStyle: 'spiky' },
+  { jacket: '#4a3a4a', pants: '#26222c', shawl: '#6a4a52', skin: '#bfb4b0', hair: '#18141c', hairStyle: 'bun' },
+  { jacket: '#58604a', pants: '#2a2c26', shawl: '#7a7a62', skin: '#c4bdb8', hair: '#d0d0d8', hairStyle: 'spiky', beard: true },
+  { jacket: '#6a4a3a', pants: '#2a2424', shawl: '#5a5a70', skin: '#bcb0ac', hair: '#18141c', hairStyle: 'long' },
+  { jacket: '#44505a', pants: '#24262c', shawl: '#80684a', skin: '#c2bab6', hair: '#26222a', hairStyle: 'spiky' },
+  { jacket: '#5e4e44', pants: '#2c2826', shawl: '#6a7062', skin: '#bdb4b0', hair: '#e0e0e6', hairStyle: 'spiky', mustache: true },
+  { jacket: '#4a4a5e', pants: '#26262c', shawl: '#7a5a5a', skin: '#c1b8b4', hair: '#18141c', hairStyle: 'bun' },
+];
+function ePax(c, t, i, x, y, s, o = {}) {
+  const p = PAX[i % PAX.length], ar = [0.5, 0.55, 0.1, 0.3], lantern = o.lantern != null ? o.lantern : (i % 2 === 0);
+  toon(c, Object.assign({}, p, { x, y, s, f: o.f || 1, pose: o.walk ? 'walk' : 'idle', ph: o.walk ? x * 0.055 + i : 0, t: t + i * 1.7, eyes: 'normal', mouth: 'line', look: [0.3, 0], bag: false, arms: o.walk ? (lantern ? [0.5, 0.55, -0.4, 0.3] : null) : (lantern ? ar : null) }));
+  if (lantern) { const [lx, ly] = eHand(s, 0.5, 0.55, x, y); eLantern(c, lx, ly + 4, 0.5 * s, t, { seed: i, sw: HAND(t + i) * 0.05 }); }
+}
+
+// ---------- scenes ----------
+function sWin2(c, t) {      // HOOK: he wipes the fogged glass; the lit train stands at the halt
+  const lt = t - TL.cut[0], cam = camAt([[0, 0, 0, 0.0], [5.2, 10, -6, 0.1]], lt), wipe = ez.out3(span(lt, 0.3, 1.5));
+  view(c, cam, [E_SKY, E_FAR, E_MID, { d: 2.0, live: (c, t) => { c.save(); c.translate(0, -330); eCarriages(c, -500, 1300, 930, 0.9); ePlatArt(c, -900, 1500, 900); eTrackArt(c, -900, 1500, 964); c.restore(); } }, eFg(7, 0.3),
+    { d: 1.0, cache: ['e_winwall', -400, -420, 1300, 1480, (c) => { roomWallArt(c, -420, 1300, { x: 70, y: 230, w: 580, h: 520 }, { wall: '#34413f', wainscot: '#232d2c', floor: '#3a2d27' }); }] },
+    { d: 0.9, live: (c, t) => { c.fillStyle = 'rgba(190,210,225,0.32)'; c.fillRect(70, 230, 580, 520); } }], t);
+  const G = eGlass(); const x = G.getContext('2d'); x.setTransform(1, 0, 0, 1, 0, 0); x.globalCompositeOperation = 'source-over'; x.clearRect(0, 0, W, H); x.fillStyle = 'rgba(205,220,232,0.5)'; x.fillRect(0, 0, W, H);
+  x.fillStyle = 'rgba(255,255,255,0.35)'; const R = rng('drops'); for (let i = 0; i < 60; i++) { x.beginPath(); x.ellipse(R() * W, R() * H, 2 + R() * 3, 4 + R() * 9, 0, 0, TAU); x.fill(); }
+  x.globalCompositeOperation = 'destination-out'; const wx = lerp(230, 380, wipe), wy = lerp(520, 480, wipe), rr0 = 330 * wipe + 10, g2 = x.createRadialGradient(wx, wy, 0, wx, wy, rr0); g2.addColorStop(0, 'rgba(0,0,0,1)'); g2.addColorStop(0.85, 'rgba(0,0,0,0.97)'); g2.addColorStop(1, 'rgba(0,0,0,0)'); x.fillStyle = g2; x.beginPath(); x.arc(wx, wy, rr0, 0, TAU); x.fill();
+  c.save(); c.globalAlpha = 0.9; c.beginPath(); c.rect(70 - cam.x * 0.5, 230, 580, 520); c.clip(); c.drawImage(G, 0, 0); c.restore();
+  if (lt < 1.5) handArt(c, lerp(200, 400, wipe) + 20, lerp(640, 500, wipe) + 180, 0.7, { rot: 0.3 + Math.sin(lt * 14) * 0.15, sleeve: E_ARYAN.jacket, skin: E_ARYAN.skin, wound: false });
+  glow(c, 360, 480, 380, 'rgba(255,190,90,' + (0.12 * span(lt, 1, 2.5)) + ')');
+  darkness(c, 0.5, [{ x: 360, y: 520, r: 460, k: 0.55 }]); vignette(c, 0.5, 0.25, 0.75);
+}
+function sRecap(c, t) {      // short recap: last night, the lightless line
+  const lt = t - TL.cut[1], z = lt * 0.5, VX = 360, VY = 600;
+  c.fillStyle = lg(c, 0, 0, 0, 1280, [[0, '#04060b'], [0.5, '#101a28'], [1, '#05070c']]); c.fillRect(0, 0, W, H);
+  glow(c, VX, VY, 300, 'rgba(120,150,190,0.22)');
+  c.fillStyle = '#0c1018'; c.beginPath(); c.moveTo(0, 1280); c.lineTo(0, 700); c.lineTo(VX, VY); c.lineTo(W, 700); c.lineTo(W, 1280); c.closePath(); c.fill();
+  for (let i = 0; i < 26; i++) { const p = ((i - z * 3) % 26 + 26) % 26, k = Math.pow(p / 26, 2.2), y = lerp(VY, 1300, k), hw = lerp(8, 340, k), th = lerp(1, 14, k); c.fillStyle = '#2a1e18'; c.fillRect(VX - hw * 1.9, y, hw * 3.8, th); }
+  c.strokeStyle = '#8a92a2'; c.lineWidth = 7; [-1, 1].forEach((sd) => { c.beginPath(); c.moveTo(VX, VY); c.lineTo(VX + sd * 360, 1320); c.stroke(); });
+  eHangBell(c, 560, 180 + Math.max(0, 1 - lt * 0.6) * 0, 0.8, 0.32 * Math.exp(-lt * 0.5) * Math.sin(lt * 8.5), t);
+  fog(c, t, 520, 360, 0.42, 9); fog(c, t + 20, 800, 300, 0.3, 10);
+  darkness(c, 0.35, [{ x: VX, y: VY + 40, r: 500, k: 0.5 }]); vignette(c, 0.6, 0.2, 0.7);
+  hud(c, 'KAL RAAT  -  1:15 AM', 36, 190, { col: '#ff6b6b', alpha: span(lt, 0.2, 0.5) });
+}
+function sPlat(c, t) {      // passengers climb down on the platform
+  const lt = t - TL.cut[2], cam = camAt([[0, -120, 0, 0.0], [4.5, 140, -10, 0.08]], lt);
+  view(c, cam, [E_SKY, E_FAR, E_CARS, E_PLAT((c, t) => { for (let i = 8; i >= 0; i--) { const sc = 0.82 + (i % 3) * 0.08, x = 20 + i * 92 + lt * (36 + (i % 3) * 10); ePax(c, t, i, x, FY - (2 - i % 3) * 6, sc, { walk: true }); } }), E_TRACK, eFg(2, 0.24)], t);
+  darkness(c, 0.5, [eLight(cam, 1.3, 360, 760, 520, 0.8), eLight(cam, 0.9, 360, 860, 420, 0.5)]); vignette(c, 0.4, 0.25, 0.75);
+}
+function sCoats(c, t) {      // close: old coats, old shawls, nobody makes a sound
+  const lt = t - TL.cut[3], cam = camAt([[0, 0, 10, 0.0], [3.55, 0, -20, 0.2]], lt);
+  view(c, cam, [{ d: 5, live: (c) => { c.fillStyle = lg(c, 0, 0, 0, 1280, [[0, '#05080f'], [1, '#141c28']]); c.fillRect(-400, -300, 1500, 1900); glow(c, 360, 520, 500, 'rgba(255,190,90,0.12)'); } },
+    { d: 0.3, live: (c, t) => { [[1, 170], [4, 360], [3, 560]].forEach(([i, x], k) => ePax(c, t, i, x, 1030, 1.55 - k * 0.08, { lantern: k !== 1 })); } }, eFg(12, 0.3)], t);
+  darkness(c, 0.5, [{ x: 360, y: 560, r: 620, k: 0.6 }]); vignette(c, 0.55, 0.2, 0.7);
+}
+function sRam(c, t) {      // Ramphal, from the doorway: do not look
+  const lt = t - TL.cut[4], cam = camAt([[0, 20, 0, 0.0], [4.7, -110, -10, 0.28]], lt);
+  view(c, cam, [E_SKY, E_OUT, E_INWALL, { d: 1.15, live: (c, t) => { eClock(c, 440, 300, 54, 1, 16); glow(c, 140, 420, 320, 'rgba(255,190,90,0.3)'); } },
+    { d: 0.9, live: (c, t) => {
+      toon(c, Object.assign({}, E_RAM, { x: 250, y: 958, s: 1.2, pose: 'point', t, eyes: 'normal', mouth: eTalk(t, 17.8, 22.4), look: [0.7, -0.3], arms: [1.55 + 0.06 * Math.sin(t * 3), 0.1, 0.1, 0.3] }));
+      toon(c, Object.assign({}, E_ARYAN, { x: 540, y: 958, s: 1.2, f: -1, pose: 'idle', t, eyes: 'wide', mouth: 'line', look: [0.6, -0.1], bag: false, sweat: true }));
+    } }], t);
+  darkness(c, 0.5, [eLight(cam, 1.15, 140, 420, 330, 0.5), eLight(cam, 0.9, 400, 780, 520, 0.7)]); vignette(c, 0.4, 0.25, 0.75);
+}
+function sCrowd(c, t) {      // hundreds of them, in the lantern light
+  const lt = t - TL.cut[5], cam = camAt([[0, 80, 0, 0.0], [2.7, -20, -10, 0.2]], lt);
+  view(c, cam, [E_SKY, E_FAR, E_CARS, E_PLAT((c, t) => { for (let i = 13; i >= 0; i--) { const row = i % 3, sc = 0.7 + row * 0.1, x = -60 + i * 60 + lt * 12 * (row + 1); ePax(c, t, i + 2, x, FY - (2 - row) * 8, sc, { walk: row !== 1, lantern: i % 3 !== 1 }); } }), E_TRACK, eFg(3, 0.3)], t);
+  darkness(c, 0.5, [eLight(cam, 0.9, 360, 820, 560, 0.8)]); vignette(c, 0.45, 0.25, 0.75);
+  hud(c, 'SAIKDON YATRI', 36, 190, { col: '#ffd23f', alpha: span(lt, 0.2, 0.5) });
+}
+function sGround(c, t) {      // the floor under the lanterns: lit feet, no shadows at all
+  const lt = t - TL.cut[6], cam = camAt([[0, 190, 0, 0.0], [3.8, -140, 0, 0.06]], lt);
+  view(c, cam, [{ d: 3, live: (c) => { c.fillStyle = lg(c, 0, 0, 0, 1280, [[0, '#05080f'], [0.5, '#0b111c'], [1, '#161e2c']]); c.fillRect(-400, -300, 1500, 1900); } },
+    { d: 0.9, live: (c, t) => {
+      c.fillStyle = lg(c, 0, 820, 0, 1400, [[0, '#2f394c'], [1, '#141a26']]); c.fillRect(-500, 840, 1800, 700); c.fillStyle = '#d6b032'; c.fillRect(-500, 850, 1800, 8);
+      c.strokeStyle = 'rgba(0,0,0,0.4)'; c.lineWidth = 3; for (let x = -500; x < 1300; x += 90) { c.beginPath(); c.moveTo(x, 858); c.lineTo(x - 30, 1500); c.stroke(); }
+      for (let i = 0; i < 6; i++) { const x = -120 + i * 190 + lt * 55, ph = x * 0.05 + i; glow(c, x, 1030, 190, 'rgba(255,190,90,0.42)'); eLegs(c, x, 640, 1020 + (i % 2) * 14, ph, i % 2 ? '#2a2a32' : '#3a3228', '#1c1622'); c.beginPath(); c.moveTo(x - 46, 500); c.lineTo(x + 46, 500); c.lineTo(x + 58, 690); c.lineTo(x - 58, 690); c.closePath(); inked(c, i % 2 ? '#4a4a5e' : '#5a4a3a', 3.5); eLantern(c, x + 36, 690 + Math.sin(ph) * 6, 0.5, t, { seed: i, sw: Math.sin(ph) * 0.1 }); }
+      // Aryan's own shoes: he does have a shadow
+      const ax = 640; c.fillStyle = 'rgba(0,0,0,0.65)'; c.beginPath(); c.ellipse(ax + 120, 1040, 190, 24, -0.05, 0, TAU); c.fill(); eLegs(c, ax, 640, 1020, 0, '#262b38', '#15101a');
+    } }, eFg(14, 0.22)], t);
+  darkness(c, 0.45, [{ x: 360, y: 1000, r: 600, k: 0.5 }]); vignette(c, 0.5, 0.2, 0.7);
+  hud(c, 'PARCHHAI: SIRF MERI', 36, 190, { col: '#ff6b6b', alpha: span(lt, 1.6, 1.9) });
+}
+function sKnock(c, t) {      // someone knocks on the ticket window
+  const lt = t - TL.cut[7], cam = camAt([[0, 0, 0, 0.0], [2.4, 60, -20, 0.2]], lt), kn = [30.55, 30.9, 31.25];
+  const hit = kn.some((k) => t > k && t < k + 0.12);
+  view(c, cam, [E_SKY, E_OUT, E_INWALL, { d: 1.15, live: (c, t) => eClock(c, 440, 300, 50, 1, 16) },
+    { d: 0.9, live: (c, t) => { toon(c, Object.assign({}, E_ARYAN, { x: 330, y: 958, s: 1.12, pose: 'look', t, eyes: t > 30.5 ? 'scared' : 'wide', mouth: 'line', look: [0.9, 0.2], blink: false, sweat: true, arms: [0.9, -0.3, 0.7, -0.2] })); eDesk(c, t); kn.forEach((k) => waves(c, 625, 600 + (hit ? 4 : 0), t, k, k + 0.5, 1)); } }], t);
+  darkness(c, 0.5, [eLight(cam, 0.9, 625, 640, 480, 0.8), eLight(cam, 0.9, 330, 760, 360, 0.5)]); vignette(c, 0.4, 0.25, 0.75);
+}
+const eBars = (c, x, y0, y1, n, w) => { c.strokeStyle = INK; for (let i = 0; i <= n; i++) { const bx = x + i * w / n; c.lineWidth = 11; c.beginPath(); c.moveTo(bx, y0); c.lineTo(bx, y1); c.stroke(); c.strokeStyle = '#6a6672'; c.lineWidth = 5; c.stroke(); c.strokeStyle = INK; } };
+function sGrill(c, t) {      // a woman and a child behind the ticket window bars
+  const lt = t - TL.cut[8], cam = camAt([[0, 0, 0, 0.0], [2.2, 0, -20, 0.16]], lt);
+  view(c, cam, [{ d: 4, live: (c) => { c.fillStyle = lg(c, 0, 0, 0, 1280, [[0, '#0a1018'], [1, '#1a2430']]); c.fillRect(-300, -200, 1400, 1700); glow(c, 360, 520, 420, 'rgba(255,190,90,0.18)'); } },
+    { d: 0.4, live: (c, t) => {
+      toon(c, Object.assign({}, PAX[1], { x: 330, y: 1060, s: 2.0, pose: 'idle', t, eyes: 'normal', mouth: 'line', look: [0.2, 0], bag: false, arms: [0.3, 0.4, 0.2, 0.3] }));
+      toon(c, Object.assign({}, PAX[2], { x: 560, y: 1060, s: 0.95, pose: 'idle', t: t + 2, eyes: 'wide', mouth: 'line', look: [0.1, 0.2], bag: false }));
+    } },
+    { d: 0.05, live: (c) => { c.beginPath(); c.rect(80, 330, 560, 40); inked(c, '#2a4a7a', 4); eBars(c, 120, 380, 960, 8, 480); c.beginPath(); c.rect(70, 930, 580, 40); inked(c, '#5a4030', 4); c.beginPath(); c.rect(60, 960, 600, 320); inked(c, '#46332a', 4); } }, eFg(15, 0.2)], t);
+  darkness(c, 0.5, [{ x: 360, y: 640, r: 560, k: 0.6 }]); vignette(c, 0.55, 0.2, 0.7);
+}
+function eNote(c, x, y, s, rot) {      // a crumpled old twenty-rupee note
+  c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s); c.lineJoin = 'round';
+  c.beginPath(); c.moveTo(-120, -52); c.lineTo(-40, -58); c.lineTo(40, -50); c.lineTo(122, -56); c.lineTo(116, 0); c.lineTo(124, 54); c.lineTo(36, 48); c.lineTo(-44, 56); c.lineTo(-124, 50); c.lineTo(-114, 0); c.closePath(); inked(c, '#d8a45c', 4);
+  c.strokeStyle = 'rgba(80,40,10,0.35)'; c.lineWidth = 2.5; [[-80, -50, -60, 50], [0, -56, 30, 50], [70, -52, 50, 54], [-120, 10, 120, -6]].forEach(([a, b, d1, e1]) => { c.beginPath(); c.moveTo(a, b); c.lineTo(d1, e1); c.stroke(); });
+  c.beginPath(); c.rect(-100, -38, 200, 76); c.strokeStyle = 'rgba(80,40,10,0.5)'; c.lineWidth = 3; c.stroke();
+  txt(c, '20', 0, 18, { f: TITLE_F(54), c: '#5a2a10', a: 'center' }); txt(c, 'BEES RUPAYE', 0, -16, { f: MONO(13), c: '#5a2a10', a: 'center' });
+  c.restore();
+}
+function sNote(c, t) {      // the hand slides the note across the counter
+  const lt = t - TL.cut[9], cam = camAt([[0, 0, 0, 0.0], [2.7, 10, -10, 0.12]], lt), push = ez.inout3(span(t, 33.75, 35.6));
+  view(c, cam, [{ d: 3, live: (c) => { c.fillStyle = '#1c1511'; c.fillRect(-300, -200, 1400, 1800); } },
+    { d: 0.7, live: (c, t) => { c.beginPath(); c.rect(-60, 700, 840, 160); inked(c, '#6a4a34', 5); c.strokeStyle = 'rgba(0,0,0,0.3)'; c.lineWidth = 3; for (let x = -40; x < 780; x += 90) { c.beginPath(); c.moveTo(x, 704); c.lineTo(x + 20, 856); c.stroke(); }
+      eNote(c, lerp(900, 330, push), 640, 1.15, -0.12 + push * 0.08); } },
+    { d: 0.3, live: (c, t) => { const hx = lerp(1020, 480, push), hy = 640 + (1 - push) * 10; handArt(c, hx, hy, 1.1, { rot: -PI / 2 - 0.15, sleeve: '#6a5a48', skin: '#bdb4b0', wound: false }); } }], t);
+  darkness(c, 0.5, [{ x: 360, y: 660, r: 560, k: 0.7 }]); vignette(c, 0.5, 0.2, 0.7);
+}
+function sYear(c, t) {      // extreme close-up: the printed year
+  const lt = t - TL.cut[10], cam = camAt([[0, 0, 0, 0.0], [2.6, 10, 8, 0.0]], lt), z = 2.6 + lt * 0.08, circ = ez.out3(span(t, 37.6, 38.4));
+  view(c, cam, [{ d: 3, live: (c) => { c.fillStyle = '#16100c'; c.fillRect(-300, -200, 1400, 1800); } },
+    { d: 0.2, live: (c, t) => { eNote(c, 360, 560, z, -0.05);
+      c.save(); c.translate(360, 560); c.scale(z, z); txt(c, 'MUDRAN: 2002', 0, 44, { f: MONO(17, 800), c: '#3a1a08', a: 'center' }); c.restore();
+      c.strokeStyle = 'rgba(210,20,30,0.85)'; c.lineWidth = 7; c.beginPath(); c.ellipse(360, 560 + 44 * z, 150 * z / 1.5 * circ + 1, 36 * circ + 1, -0.04, 0, TAU * circ); c.stroke(); } }], t);
+  darkness(c, 0.45, [{ x: 360, y: 640, r: 560, k: 0.75 }]); vignette(c, 0.55, 0.2, 0.7);
+  hud(c, 'SAAL: 2002', 36, 190, { col: '#ff6b6b', alpha: span(lt, 1.6, 1.9) });
+}
+function sScare(c, t) {      // her face at the bars: "Kanpur, ek aadha."
+  const lt = t - TL.cut[11], u = span(lt, 0.0, 0.45), s = lerp(0.5, 2.1, ez.out3(u)) + (lt > 0.45 ? (lt - 0.45) * 0.05 : 0);
+  c.fillStyle = '#04070b'; c.fillRect(0, 0, W, H); glow(c, 360, 560, 560, 'rgba(120,150,195,0.4)'); fog(c, t, 700, 300, 0.4, 16);
+  c.save(); shake(c, t, [TL.scare + 0.05, TL.scare + 0.25], 16, 0.5); ePaleFace(c, 360, 560 + (1 - u) * 60, s, t); c.restore();
+  eBars(c, 70, 250, 1010, 8, 580); c.beginPath(); c.rect(50, 1000, 620, 60); inked(c, '#5a4030', 4);
+  c.fillStyle = 'rgba(40,90,150,' + 0.2 * (1 - span(lt, 0.2, 1.2)) + ')'; c.fillRect(0, 0, W, H);
+}
+function sFinal(c, t) {
+  const lt = t - TL.cut[12], cam = camAt([[0, 0, 0, 0.0], [2.3, 6, -6, 0.12]], lt);
+  view(c, cam, [{ d: 3, live: (c) => { c.fillStyle = '#0a0f17'; c.fillRect(-100, 0, 900, 1400); } },
+    { d: 0, live: (c, t) => { toon(c, Object.assign({}, E_ARYAN, { x: 200, y: 1560, s: 2.9, pose: 'pant', t, eyes: 'wide', mouth: 'o', look: [0.9, -0.2], blink: false, sweat: true })); } }], t);
+  breath(c, 30, 1000, t, TL.cut[12] + 0.1, TL.cut[13]); darkness(c, 0.5, [{ x: 380, y: 780, r: 560, k: 0.7 }]); vignette(c, 0.6, 0.15, 0.7);
+}
+function sEnd(c, t) { c.fillStyle = '#04070b'; c.fillRect(0, 0, W, H); glow(c, W / 2, 680, 420, 'rgba(40,90,130,0.25)'); endCard(c, t); }
+const SCENES = [sWin2, sRecap, sPlat, sCoats, sRam, sCrowd, sGround, sKnock, sGrill, sNote, sYear, sScare, sFinal, sEnd];
+const CUTS = [{ t: 5.2, d: 0.3, type: 'fade' }, { t: 9.75, d: 0.35, type: 'fade' }, { t: 14.25, d: 0.001 }, { t: 17.8, d: 0.001 }, { t: 22.5, d: 0.001 }, { t: 25.2, d: 0.001 }, { t: 29.0, d: 0.001 }, { t: 31.4, d: 0.001 }, { t: 33.6, d: 0.001 }, { t: 36.3, d: 0.001 }, { t: 38.9, d: 0.001 }, { t: 42.0, d: 0.001 }, { t: 44.3, d: 0.5, type: 'fade' }];
+
+
+function explainer(ctx, t) {
+  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.filter = 'none'; ctx.globalCompositeOperation = 'source-over';
+  composite(ctx, t, SCENES, CUTS, (c) => { c.fillStyle = '#000'; c.fillRect(0, 0, W, H); });
+  if (t >= TL.scare && t < TL.scare + 0.5) { const r = rng('gl' + Math.floor(t * 30)); for (let i = 0; i < 8; i++) { const y = r() * H, h = 10 + r() * 70; ctx.drawImage(ctx.canvas, 0, y, W, h, (r() - 0.5) * 90, y, W, h); } }
+  ctx.setTransform(1, 0, 0, 1, 0, 0); vignette(ctx, 0.55, 0.3, 0.85); grain(ctx, t, 0.045);
+  if (t >= TL.scare && t < TL.scare + 0.15) { ctx.fillStyle = '#fff'; ctx.globalAlpha = 0.7 * (1 - span(t, TL.scare, TL.scare + 0.15)); ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
+  title(ctx, t); ruleChip(ctx, t); captions(ctx, t);
+  const fb = span(t, TL.D - 0.4, TL.D); if (fb > 0) { ctx.fillStyle = '#000'; ctx.globalAlpha = fb; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
+}
+
+// =================================== SOUND SCORE ===================================
+// Quiet on purpose: a low bed, a train that idles, gravel steps, three knocks, paper, ONE scare.
+function scoreSound(k) {
+  k = gainKit(k, 1.7);
+  const S = TL.scare;
+  k.drone(0, 17.8, { note: 'A1', gain: 0.5 }); k.drone(17.8, S, { note: 'D1', gain: 0.6 }); k.drone(S + 0.3, TL.D, { note: 'F1', gain: 0.8 });
+  k.hiss(0, { color: 'pink', dur: S, filter: 'bandpass', ff: [[0, 260], [22, 420], [S, 300]], q: 0.6, gain: 0.03, a: 3, hold: S - 6, bus: 'amb' });
+  // wiping the glass, an idling engine far away
+  for (let t = 0.4; t < 1.5; t += 0.09) k.hiss(t, { dur: 0.07, filter: 'bandpass', ff: 3200 + ((t * 977) % 900), q: 2, gain: 0.05, soft: true });
+  k.voice(1.2, { type: 'sawtooth', f: [[0, 48], [4, 52]], dur: 4.2, gain: 0.05, a: 1.0, hold: 2, filter: 'lowpass', ff: 160, verb: 0.2 });
+  for (let t = 1.6; t < 5.1; t += 0.62) k.voice(t, { f: [[0, 90], [0.08, 50]], dur: 0.14, gain: 0.07, soft: true });
+  // recap: the bell far away, then one thin whistle
+  k.play('ping', 5.4, { gain: 0.35, soft: true });
+  k.voice(7.0, { type: 'sawtooth', f: [[0, 500], [0.25, 745], [1.6, 725]], dur: 1.7, gain: 0.04, a: 0.2, hold: 0.8, filter: 'bandpass', ff: 1500, q: 2.5, verb: 0.6, pan: [-0.3, 0.1] });
+  // gravel steps of the passengers + door clinks
+  for (let t = 9.9; t < 14.2; t += 0.31) { k.hiss(t, { color: 'brown', dur: 0.09, filter: 'lowpass', ff: 900, gain: 0.06, soft: true, pan: ((t * 7) % 1) - 0.5 }); k.hiss(t + 0.02, { dur: 0.04, filter: 'bandpass', ff: 3000, q: 1.5, gain: 0.025, soft: true }); }
+  for (let t = 10.4; t < 14; t += 1.3) k.voice(t, { f: 2400 + ((t * 311) % 600), dur: 0.2, gain: 0.03, a: 0.003, verb: 0.3, soft: true });
+  for (let t = 22.6; t < 25.1; t += 0.28) k.hiss(t, { color: 'brown', dur: 0.08, filter: 'lowpass', ff: 800, gain: 0.05, soft: true, pan: ((t * 5) % 1) - 0.5 });
+  for (let t = 25.3; t < 28.9; t += 0.34) k.hiss(t, { color: 'brown', dur: 0.09, filter: 'lowpass', ff: 700, gain: 0.04, soft: true, pan: ((t * 5) % 1) - 0.5 });
+  // Ramphal's warning: a low breath under it
+  k.voice(17.8, { f: [[0, 98], [3.0, 92]], dur: 4.4, gain: 0.04, a: 1.2, hold: 1.2, filter: 'lowpass', ff: 400, verb: 0.5 });
+  // three knocks on the ticket window
+  [30.55, 30.9, 31.25].forEach((t) => { k.voice(t, { f: [[0, 190], [0.07, 85]], dur: 0.2, gain: 0.22, a: 0.002, soft: true }); k.hiss(t, { dur: 0.04, filter: 'bandpass', ff: 1400, q: 1.2, gain: 0.07, soft: true }); });
+  // paper slides across the wood
+  k.hiss(33.8, { dur: 1.6, filter: 'bandpass', ff: 2600, q: 0.9, gain: 0.05, a: 0.4, hold: 0.8, soft: true }); k.play('click', 35.6, { gain: 0.3 });
+  // heartbeat from the knock to the scare
+  for (let t = 31.6; t < S - 0.5; t += 0.9) { k.voice(t, { f: [[0, 80], [0.1, 42]], dur: 0.22, gain: 0.06, soft: true }); k.voice(t + 0.17, { f: [[0, 70], [0.1, 38]], dur: 0.2, gain: 0.04, soft: true }); }
+  k.play('riser', S - 1.5, { dur: 1.4, gain: 0.14 });
+  k.play('stamp', S, { gain: 0.9 }); k.play('boom', S, { gain: 0.8 }); k.play('glitch', S, { gain: 0.5 });
+  k.voice(S, { type: 'sawtooth', f: [[0, 700], [0.1, 2200], [0.5, 1400]], dur: 0.6, gain: 0.09, a: 0.003, filter: 'bandpass', ff: 2200, q: 1.2, verb: 0.3 });
+  SND.chord(k, TL.cut[13] + 0.2, ['D3', 'F3', 'Ab3'], 0.6, 3.0); k.play('pop', TL.cut[13] + 1.2, { f: 800, gain: 0.5 });
+}
+

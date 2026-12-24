@@ -1,0 +1,7 @@
+{
+ "SAVITRI": {
+  "voice": "Vindemiatrix",
+  "instructions": "A poor village woman waiting at a ticket window at night: soft, tired, polite, hollow and calm, slightly too still, a faint pleading in each word.",
+  "fx": "asetrate=24000*0.96,aresample=24000,atempo=1.0417,aecho=0.7:0.5:80:0.25,highpass=f=110"
+ }
+}
