@@ -2,7 +2,7 @@
 // Render tool for a Horror Toon 2.5D page (see TOON25D_AUTOMATION.md).
 //   node render.js sheet  page.html out.png  t1,t2,t3,...      contact sheet (JPEG frames tiled 4 per row) for checking shots
 //   node render.js fx     page.html out.wav                    effects/sound-score + library samples only, 48 kHz stereo WAV
-//   node render.js video  page.html out.mp4  [vo.wav|vo.mp3]   full render: 30 fps frames + effects (+ voiceover) -> 1080x1920 H.264, about -14 LUFS
+//   node render.js video  page.html out.mp4  [vo.wav|vo.mp3]   full render: 30 fps frames + effects (+ voiceover) -> 1080x1920 (portrait page) or 1920x1080 (wide page) H.264, about -14 LUFS
 // env: FRAMES=n renders only the first n frames (test); FPS=30; FXVOL=0.7; PW=/path/to/playwright (default: require('playwright'))
 // The page must define window.seek, window.DURATION, window.scoreSound, window.SFX and set window.__ready (the template does).
 const { spawn, spawnSync } = require('child_process');
@@ -22,6 +22,8 @@ async function open() {
   page.on('pageerror', (e) => console.error('[pageerror]', String(e).slice(0, 400)));
   await page.goto(page_url);
   await page.waitForFunction('window.__ready === true', null, { timeout: 120000 });
+  const cs = await page.evaluate(() => { const c = document.getElementById('stage'); return [c.width, c.height]; });
+  page.__out = [Math.round(cs[0] * 1.5), Math.round(cs[1] * 1.5)];  // 720x1280 -> 1080x1920, 1280x720 -> 1920x1080
   return { browser, page };
 }
 
@@ -60,8 +62,8 @@ async function effectsWav(page, outWav) {
     const times = (extra || '1,5,10,15,20,25').split(',').map(Number).filter((x) => x >= 0 && x <= dur);
     const dir = fs.mkdtempSync(path.join(path.dirname(path.resolve(outArg)), 'sheet-'));
     for (let i = 0; i < times.length; i++) fs.writeFileSync(path.join(dir, `f${String(i).padStart(3, '0')}.jpg`), await frameJpeg(page, times[i], 0.9));
-    const cols = Math.min(4, times.length), rows = Math.ceil(times.length / cols);
-    const r = spawnSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', '1', '-i', path.join(dir, 'f%03d.jpg'), '-vf', `scale=360:640,tile=${cols}x${rows}`, '-frames:v', '1', outArg]);
+    const cols = Math.min(page.__out[0] > page.__out[1] ? 3 : 4, times.length), rows = Math.ceil(times.length / cols);
+    const r = spawnSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', '1', '-i', path.join(dir, 'f%03d.jpg'), '-vf', `scale=${page.__out[0] > page.__out[1] ? 480 : 360}:${page.__out[0] > page.__out[1] ? 270 : 640},tile=${cols}x${rows}`, '-frames:v', '1', outArg]);
     if (r.status !== 0) throw new Error('ffmpeg tile failed: ' + r.stderr);
     fs.rmSync(dir, { recursive: true, force: true });
     console.log('sheet ->', outArg, 'times', times.join(','));
@@ -75,7 +77,7 @@ async function effectsWav(page, outWav) {
     await effectsWav(page, fxWav);
     const total = Math.min(Math.round(dur * FPS), +(process.env.FRAMES || Infinity));
     const silent = outArg + '.silent.mp4';
-    const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', process.env.CRF || '22', '-pix_fmt', 'yuv420p', '-vf', 'scale=1080:1920:flags=lanczos', silent], { stdio: ['pipe', 'inherit', 'inherit'] });
+    const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', process.env.CRF || '22', '-pix_fmt', 'yuv420p', '-vf', `scale=${page.__out[0]}:${page.__out[1]}:flags=lanczos`, silent], { stdio: ['pipe', 'inherit', 'inherit'] });
     const done = new Promise((res, rej) => { ff.on('close', (c) => (c === 0 ? res() : rej(new Error('ffmpeg exit ' + c)))); });
     const t0 = Date.now();
     for (let i = 0; i < total; i++) {

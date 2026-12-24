@@ -165,3 +165,9 @@ the last part of a 15-part series goes live on 2027-01-08 (a shorter series ends
 - Phase B (every run): build the `story_wide.js` of every part whose Short story exists but has no wide version yet (oldest first, up to 4 per run, each checked with contact sheets), commit + push; record in `scripts/season2-state.json` `series[].wide_done` (list of part numbers).
 - Phase C (every run): for a series whose last part is scheduled and whose `wide_done` covers all parts and has no `long` post yet: assemble, render, make the thumbnail, schedule on Zernio for `last part date + 1 day` 19:30 IST with `externalId sm-s2-<series>-long-<date>`, record it in the state (`series[].long = {zernioPostId, date}`) and `scripts/scheduled.json`, push.
 - If a series' long video cannot be ready in time, say so in the Hindi message and publish it as soon as it is ready; never publish a Short-format file as the long video.
+
+### §7 tooling notes (built 2026-12-24, Phase A done)
+- Wide template: `pipeline/toon25d/horror-toon-2.5d-wide.html` (1280x720, CAP_Y 668, CAP_PX 38, title/end card repositioned; kit untouched). Build: `python3 pipeline/toon25d/build_page.py stories/<id>/story_wide.js page.html --template pipeline/toon25d/horror-toon-2.5d-wide.html --sfx ... --vo <core audio mp3>`.
+- `render.js` now reads the canvas size from the page (portrait 1080x1920, wide 1920x1080; sheet tiles 3 per row for wide).
+- `story_wide.js` example: `stories/2026-12-24-D01/story_wide.js` (same TL/CAPS as the Short minus the "Part N kal" caption and rule chips; `RULES = []`, `END = null`; people at FY 585 with scale ~1.1, captions below y 650; kit pieces copied from story.js). Cast stays at y <= 640 so captions at 668 are clear.
+- State: `series[].wide_done` = list of part numbers that have a `story_wide.js`.

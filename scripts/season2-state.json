@@ -19,7 +19,10 @@
    },
    "pending": [],
    "min_parts": 2,
-   "max_parts": 19
+   "max_parts": 19,
+   "wide_done": [
+    1
+   ]
   },
   {
    "id": "E",
@@ -37,7 +40,8 @@
    },
    "pending": [],
    "min_parts": 2,
-   "max_parts": 19
+   "max_parts": 19,
+   "wide_done": []
   },
   {
    "id": "F",
@@ -55,7 +59,8 @@
    },
    "pending": [],
    "min_parts": 2,
-   "max_parts": 19
+   "max_parts": 19,
+   "wide_done": []
   },
   {
    "id": "G",
@@ -73,7 +78,8 @@
    },
    "pending": [],
    "min_parts": 2,
-   "max_parts": 19
+   "max_parts": 19,
+   "wide_done": []
   }
  ],
  "season1_note": "Season 1 (A Kuan Bulata Hai, B Dudh Ke Packet, C Mannat Ka Dhaaga, Horror Cinema Toon) STOPPED after Part 2 (owner 2026-12-24: forget the old animations). Never make Part 3+ of A/B/C.",
