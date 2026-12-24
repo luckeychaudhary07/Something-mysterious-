@@ -1,0 +1,150 @@
+[
+{
+"seg": 0,
+"w0": 0,
+"w1": 6,
+"cap": "Tum raat *1 baje* ghar laute."
+},
+{
+"seg": 0,
+"w0": 6,
+"w1": 11,
+"cap": "Maa ne *darwaza nahi khola.*"
+},
+{
+"seg": 1,
+"cap": "\"Kaun hai?\""
+},
+{
+"seg": 2,
+"w0": 0,
+"w1": 3,
+"cap": "\"Maa, main hoon."
+},
+{
+"seg": 2,
+"w0": 3,
+"w1": 5,
+"cap": "Kholo na.\""
+},
+{
+"seg": 3,
+"w0": 0,
+"w1": 3,
+"cap": "\"*Jhooth* mat bolo."
+},
+{
+"seg": 3,
+"w0": 3,
+"w1": 6,
+"cap": "Mera bachcha toh..."
+},
+{
+"seg": 3,
+"w0": 6,
+"w1": 10,
+"cap": "*ANDAR SO RAHA HAI.*\""
+},
+{
+"seg": 4,
+"w0": 0,
+"w1": 4,
+"cap": "Tumne khidki se jhaanka."
+},
+{
+"seg": 4,
+"w0": 4,
+"w1": 9,
+"cap": "Bistar par *koi leta tha.*"
+},
+{
+"seg": 4,
+"w0": 9,
+"w1": 12,
+"cap": "*Tumhare kapdon mein.*"
+},
+{
+"seg": 5,
+"w0": 0,
+"w1": 6,
+"cap": "Phir tumne Maa ko phone milaya."
+},
+{
+"seg": 5,
+"w0": 6,
+"w1": 9,
+"cap": "Andar ghanti baji..."
+},
+{
+"seg": 5,
+"w0": 9,
+"w1": 15,
+"cap": "aur wo *uthkar baith gaya.*"
+},
+{
+"seg": 6,
+"w0": 0,
+"w1": 4,
+"cap": "\"Phone mat uthana, Maa."
+},
+{
+"seg": 6,
+"w0": 4,
+"w1": 8,
+"cap": "Baahar jo khada hai..."
+},
+{
+"seg": 6,
+"w0": 8,
+"w1": 12,
+"cap": "*WO MAIN NAHI HOON.*\""
+},
+{
+"seg": 7,
+"w0": 0,
+"w1": 4,
+"cap": "Awaaz... bilkul *tumhari* thi."
+},
+{
+"seg": 7,
+"w0": 4,
+"w1": 10,
+"cap": "Maa ne baari-baari dono ko dekha."
+},
+{
+"seg": 8,
+"cap": "\"Tum dono mein se... *MERA KAUN HAI?*\""
+},
+{
+"seg": 9,
+"cap": "Phir... andar wala *muskuraya.*"
+},
+{
+"seg": 10,
+"w0": 0,
+"w1": 7,
+"cap": "\"Us din *chhat par* kya hua tha..."
+},
+{
+"seg": 10,
+"w0": 7,
+"w1": 9,
+"cap": "*bata doon?*\""
+},
+{
+"seg": 11,
+"w0": 0,
+"w1": 3,
+"cap": "*Asli* kaun hai?"
+},
+{
+"seg": 11,
+"w0": 3,
+"w1": 7,
+"cap": "*Andar wala,* ya *tum?*"
+},
+{
+"seg": 12,
+"cap": "*Part 2,* kal."
+}
+]

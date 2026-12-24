@@ -21,6 +21,8 @@ a = ap.parse_args()
 
 html = open(a.template, encoding='utf-8').read()
 story = open(a.story, encoding='utf-8').read().rstrip() + '\n\n'
+for kit in re.findall(r'^// @USE ([\w-]+)\s*$', story, re.M):   # shared kit files, e.g. "// @USE sm3-kit"
+    story = story.replace('// @USE ' + kit, open(os.path.join(here, kit + '.js'), encoding='utf-8').read(), 1)
 m = re.search(r'\n// =+\n// DEMO STORY', html)
 assert m, 'DEMO STORY header not found in template'
 start = m.start() + 1

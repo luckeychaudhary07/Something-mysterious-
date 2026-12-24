@@ -1,0 +1,202 @@
+{
+ "D_voice": 44.43,
+ "caps": [
+  [
+   0.44,
+   2.12,
+   "Tum raat *1 baje* ghar laute."
+  ],
+  [
+   2.52,
+   3.65,
+   "Maa ne *darwaza nahi khola.*"
+  ],
+  [
+   3.92,
+   4.5,
+   "\"Kaun hai?\""
+  ],
+  [
+   4.71,
+   6.33,
+   "\"Maa, main hoon."
+  ],
+  [
+   6.35,
+   7.13,
+   "Kholo na.\""
+  ],
+  [
+   7.35,
+   8.48,
+   "\"*Jhooth* mat bolo."
+  ],
+  [
+   8.99,
+   9.97,
+   "Mera bachcha toh..."
+  ],
+  [
+   10.38,
+   11.53,
+   "*ANDAR SO RAHA HAI.*\""
+  ],
+  [
+   11.82,
+   13.25,
+   "Tumne khidki se jhaanka."
+  ],
+  [
+   13.65,
+   14.86,
+   "Bistar par *koi leta tha.*"
+  ],
+  [
+   15.26,
+   16.67,
+   "*Tumhare kapdon mein.*"
+  ],
+  [
+   17.05,
+   18.52,
+   "Phir tumne Maa ko phone milaya."
+  ],
+  [
+   18.92,
+   19.94,
+   "Andar ghanti baji..."
+  ],
+  [
+   20.34,
+   21.37,
+   "aur wo *uthkar baith gaya.*"
+  ],
+  [
+   21.63,
+   23.06,
+   "\"Phone mat uthana, Maa."
+  ],
+  [
+   23.46,
+   24.69,
+   "Baahar jo khada hai..."
+  ],
+  [
+   25.1,
+   26.03,
+   "*WO MAIN NAHI HOON.*\""
+  ],
+  [
+   26.47,
+   28.76,
+   "Awaaz... bilkul *tumhari* thi."
+  ],
+  [
+   29.16,
+   30.64,
+   "Maa ne baari-baari dono ko dekha."
+  ],
+  [
+   30.83,
+   33.46,
+   "\"Tum dono mein se... *MERA KAUN HAI?*\""
+  ],
+  [
+   33.76,
+   36.4,
+   "Phir... andar wala *muskuraya.*"
+  ],
+  [
+   36.76,
+   39.29,
+   "\"Us din *chhat par* kya hua tha..."
+  ],
+  [
+   39.69,
+   40.25,
+   "*bata doon?*\""
+  ],
+  [
+   40.48,
+   41.31,
+   "*Asli* kaun hai?"
+  ],
+  [
+   41.7,
+   43.02,
+   "*Andar wala,* ya *tum?*"
+  ],
+  [
+   43.27,
+   44.43,
+   "*Part 2,* kal."
+  ]
+ ],
+ "clips": [
+  [
+   0.25,
+   3.79,
+   "TANYA"
+  ],
+  [
+   3.94,
+   4.58,
+   "ANDAR_MAA"
+  ],
+  [
+   4.73,
+   7.21,
+   "TUM"
+  ],
+  [
+   7.36,
+   11.68,
+   "ANDAR_MAA"
+  ],
+  [
+   11.83,
+   16.91,
+   "TANYA"
+  ],
+  [
+   17.06,
+   21.49,
+   "TANYA"
+  ],
+  [
+   21.64,
+   26.15,
+   "ANDAR_WALA"
+  ],
+  [
+   26.3,
+   30.7,
+   "TANYA"
+  ],
+  [
+   30.85,
+   33.63,
+   "ANDAR_MAA"
+  ],
+  [
+   33.78,
+   36.62,
+   "TANYA"
+  ],
+  [
+   36.77,
+   40.35,
+   "ANDAR_WALA"
+  ],
+  [
+   40.5,
+   43.13,
+   "TANYA"
+  ],
+  [
+   43.28,
+   44.44,
+   "TANYA"
+  ]
+ ]
+}

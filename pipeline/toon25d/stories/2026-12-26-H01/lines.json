@@ -1,0 +1,136 @@
+[
+{
+"seg": 0,
+"w0": 0,
+"w1": 4,
+"cap": "Tumne *light* band ki..."
+},
+{
+"seg": 0,
+"w0": 4,
+"w1": 9,
+"cap": "aur andhere mein *Maa boli.*"
+},
+{
+"seg": 1,
+"w0": 0,
+"w1": 3,
+"cap": "\"So gaye kya?\""
+},
+{
+"seg": 1,
+"w0": 3,
+"w1": 6,
+"cap": "\"*Light jala do.*\""
+},
+{
+"seg": 2,
+"cap": "Par Maa toh *kitchen* mein bartan dho rahi hain."
+},
+{
+"seg": 3,
+"cap": "\"Maa, aapne bulaya?\""
+},
+{
+"seg": 4,
+"cap": "\"*Nahi toh.* Maine kuch nahi kaha.\""
+},
+{
+"seg": 5,
+"w0": 0,
+"w1": 3,
+"cap": "Tumne light jalayi."
+},
+{
+"seg": 5,
+"w0": 3,
+"w1": 6,
+"cap": "Kamra *khaali* tha."
+},
+{
+"seg": 5,
+"w0": 6,
+"w1": 13,
+"cap": "Phir light... *apne aap band ho gayi.*"
+},
+{
+"seg": 6,
+"cap": "\"*Paas aao na...*\""
+},
+{
+"seg": 7,
+"w0": 0,
+"w1": 3,
+"cap": "Is baar awaaz..."
+},
+{
+"seg": 7,
+"w0": 3,
+"w1": 8,
+"cap": "*bistar ke neeche* se aayi."
+},
+{
+"seg": 7,
+"w0": 8,
+"w1": 11,
+"cap": "Maa daudkar aayi."
+},
+{
+"seg": 7,
+"w0": 11,
+"w1": 13,
+"cap": "Chehra *safed.*"
+},
+{
+"seg": 8,
+"cap": "\"Usne tumhara *GHAR KA NAAM* liya?\""
+},
+{
+"seg": 9,
+"cap": "\"Nahi... nahi liya.\""
+},
+{
+"seg": 10,
+"w0": 0,
+"w1": 8,
+"cap": "\"Jab tak wo ghar ka naam na le..."
+},
+{
+"seg": 10,
+"w0": 8,
+"w1": 12,
+"cap": "use *JAWAB MAT DENA.*\""
+},
+{
+"seg": 11,
+"cap": "Tabhi andhere mein... *koi hansa.*"
+},
+{
+"seg": 12,
+"w0": 1,
+"w1": 4,
+"cap": "\"*Ghar ka naam...*"
+},
+{
+"seg": 12,
+"w0": 4,
+"w1": 6,
+"cap": "*bata do.*\""
+},
+{
+"seg": 13,
+"w0": 0,
+"w1": 2,
+"cap": "*Naam bataoge...*"
+},
+{
+"seg": 13,
+"w0": 2,
+"w1": 5,
+"cap": "ya *chup rahoge?*"
+},
+{
+"seg": 14,
+"cap": "*Part 2,* kal."
+}
+]
