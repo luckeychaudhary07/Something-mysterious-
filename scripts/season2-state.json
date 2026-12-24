@@ -91,5 +91,6 @@
  ],
  "season1_note": "Season 1 (A Kuan Bulata Hai, B Dudh Ke Packet, C Mannat Ka Dhaaga, Horror Cinema Toon) STOPPED after Part 2 (owner 2026-12-24: forget the old animations). Never make Part 3+ of A/B/C.",
  "pending_rule": "pending = a part whose story folder is in the repo but is not scheduled on Zernio yet; it is that series' part for the run (see TOON25D_AUTOMATION.md section 1).",
- "slots_note": "Owner 2026-12-24 asked for 4 videos a day: 18:00 D, 18:10 E, 18:30 F, 18:40 G (he also named 18:20 once: ambiguous, no 5th series yet)."
+ "slots_note": "Owner 2026-12-24 asked for 4 videos a day: 18:00 D, 18:10 E, 18:30 F, 18:40 G (he also named 18:20 once: ambiguous, no 5th series yet).",
+ "status": "STOPPED 2026-12-24 by the owner; all scheduled posts were deleted. See scripts/sm3-state.json"
 }

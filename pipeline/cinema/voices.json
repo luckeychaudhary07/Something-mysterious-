@@ -204,5 +204,30 @@
   "voice": "Puck",
   "instructions": "Series K, the one inside; the SAME voice as TUM but too calm: 'A young Indian man speaking to his mother in a low, flat, too calm voice, chilling, brisk, every word clear.' Threatening: 'smiling while he threatens softly: slow, quiet, amused.'",
   "fx": "asetrate=24000*0.97,aresample=24000,atempo=1.0309,aecho=0.8:0.5:45:0.18"
+ },
+ "NAKLI_DADI": {
+  "voice": "Kore",
+  "instructions": "Something imitating an old, loving Indian grandmother from inside a cupboard: sweet, slow, too soft, with a hidden wrongness.",
+  "fx": "highpass=f=120,asetrate=24000*0.955,aresample=24000,atempo=1.0471,aecho=0.8:0.6:60|130:0.32|0.2,highpass=f=120"
+ },
+ "NAKLI_TUM": {
+  "voice": "Puck",
+  "instructions": "Something imitating a young Indian man from inside a wall: his exact voice, but flat, slow and too calm.",
+  "fx": "asetrate=24000*0.955,aresample=24000,atempo=1.0471,aecho=0.8:0.6:60|130:0.32|0.2,highpass=f=120"
+ },
+ "NAAM_PAPA": {
+  "voice": "Orus",
+  "instructions": "An Indian father, about 50, on a phone call: warm, ordinary, tired; on the last question a little too slow.",
+  "fx": "highpass=f=350,lowpass=f=3300,acompressor=threshold=-20dB:ratio=4"
+ },
+ "PADOSI": {
+  "voice": "Charon",
+  "instructions": "An Indian neighbour uncle, about 60, opening his door in the middle of the night: sleepy, confused, looking past the person in front of him.",
+  "fx": ""
+ },
+ "PADOSAN": {
+  "voice": "Callirrhoe",
+  "instructions": "An Indian neighbour aunty behind a closed door early in the morning: suspicious, scared, sharp.",
+  "fx": ""
  }
 }

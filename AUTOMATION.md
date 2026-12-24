@@ -1,3 +1,5 @@
+> **OLD, NOT IN FORCE (owner, 2026-12-24).** Follow `SM3_RUNBOOK.md`. Do not run anything from this file.
+
 # Something Mysterious — daily 3 horror series episodes (automation runbook)
 
 **NEW MODE from 2026-12-13 (owner's order):** the channel now publishes **SERIES**. Every story is a scary twist story with a very

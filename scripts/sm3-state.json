@@ -1,0 +1,12 @@
+{
+ "system": "SM3 (SM3_RUNBOOK.md), 2 videos a day on YouTube + Instagram, started 2026-12-26",
+ "series": [
+  {"id": "K", "name": "Andar Kaun Hai?", "slot": "12:30", "parts": 6, "first_date": "2026-12-26", "made": [1], "wide_done": [1],
+   "posts": {"1": {"date": "2026-12-26", "dir": "pipeline/toon25d/stories/2026-12-26-K01", "file": "videos/2026-12-26/01-K-andar-kaun-hai-p01.mp4", "zernio": "6b2d59bcb58c072d3c0e6d8d", "buffer": "6b2d59cc7d6a8c0c22832f4d", "videoId": null, "instagram": null, "vote": {"A": "ANDAR WALA", "B": "TUM"}}},
+   "votes": {}, "long": {"date": "2027-01-01", "time": "19:30", "zernio": null}},
+  {"id": "H", "name": "Ghar Ka Naam", "slot": "18:30", "parts": 6, "first_date": "2026-12-26", "made": [1], "wide_done": [1],
+   "posts": {"1": {"date": "2026-12-26", "dir": "pipeline/toon25d/stories/2026-12-26-H01", "file": "videos/2026-12-26/02-H-ghar-ka-naam-p01.mp4", "zernio": "6b2d59bdfc5b7fef1bc1deb8", "buffer": "6b2d59cca2e9933895f8f232", "videoId": null, "instagram": null, "vote": {"A": "NAAM BATAOGE", "B": "CHUP RAHOGE"}}},
+   "votes": {}, "long": {"date": "2027-01-02", "time": "19:30", "zernio": null}}
+ ],
+ "next_series_first_date": "2027-01-01"
+}

@@ -7,6 +7,9 @@ story.js = the NEW story block. It replaces everything in the template from the 
 "// DEMO STORY ..." (with the "// ====" rule line above it) down to the "// ==== PLAYER" banner, so story.js must contain, in this order:
   TL, TITLE, CAPS, RULES, END, SAMPLE_CUES.push(...) lines, set layers, scene functions, SCENES, CUTS, explainer, function scoreSound.
 --vo   voice-over mp3, embedded as a data URL and wired to voAudio (so the page plays with the voice)
+--caps / --open   fill the lines "// @CAPS" and "// @OPEN" of story.js (see SM3_RUNBOOK.md: three openings per part)
+--wide  automatic 16:9 version for the long video
+In story.js:  // @USE sm3-kit  = insert sm3-kit.js ;  // @INCLUDE <path> = insert another story file
 --sfx  library sounds to embed (names from manifest.json, never dark_opener); each must have a SAMPLE_CUES entry in story.js
 """
 import sys, re, os, base64, argparse
@@ -17,12 +20,26 @@ ap.add_argument('story'); ap.add_argument('out')
 ap.add_argument('--vo'); ap.add_argument('--sfx', default='')
 ap.add_argument('--template', default=os.path.join(here, 'horror-toon-2.5d.html'))
 ap.add_argument('--sfxdir', default=os.path.join(here, 'sfx'))
+ap.add_argument('--caps', help='caps json for the line // @CAPS in story.js (default: caps.json next to story.js)')
+ap.add_argument('--open', default='N', help='which opening this build uses (N, A or B): fills the line // @OPEN')
+ap.add_argument('--wide', action='store_true', help='automatic 16:9 version of a portrait SM3 story (uses the wide template)')
 a = ap.parse_args()
+if a.wide: a.template = os.path.join(here, 'horror-toon-2.5d-wide.html')
 
 html = open(a.template, encoding='utf-8').read()
 story = open(a.story, encoding='utf-8').read().rstrip() + '\n\n'
+import json
+if re.search(r'^// @OPEN\s*$', story, re.M): story = re.sub(r'^// @OPEN\s*$', "const OPEN = '" + a.open + "';", story, count=1, flags=re.M)
+if re.search(r'^// @CAPS\s*$', story, re.M):
+    cj = json.load(open(a.caps or os.path.join(os.path.dirname(os.path.abspath(a.story)), 'caps.json'), encoding='utf-8'))
+    story = re.sub(r'^// @CAPS\s*$', lambda _: 'const CAPS = [\n' + ''.join('  ' + json.dumps(c, ensure_ascii=False) + ',\n' for c in cj['caps']) + '];', story, count=1, flags=re.M)
+for inc in re.findall(r'^// @INCLUDE (\S+)\s*$', story, re.M):   # reuse another story file, e.g. for a thumbnail: // @INCLUDE stories/2026-12-26-H01/story.js
+    story = story.replace('// @INCLUDE ' + inc, open(os.path.join(here, inc), encoding='utf-8').read(), 1)
 for kit in re.findall(r'^// @USE ([\w-]+)\s*$', story, re.M):   # shared kit files, e.g. "// @USE sm3-kit"
     story = story.replace('// @USE ' + kit, open(os.path.join(here, kit + '.js'), encoding='utf-8').read(), 1)
+if a.wide:
+    rd = lambda n: open(os.path.join(here, n), encoding='utf-8').read()
+    story = '// DEMO STORY (wide)\n' + rd('sm3-wide-head.js') + story.replace('window.THUMB', 'window.__THUMB_PORTRAIT') + rd('sm3-wide-tail.js') + '\n'
 m = re.search(r'\n// =+\n// DEMO STORY', html)
 assert m, 'DEMO STORY header not found in template'
 start = m.start() + 1

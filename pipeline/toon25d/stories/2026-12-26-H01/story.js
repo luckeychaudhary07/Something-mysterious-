@@ -130,7 +130,7 @@ function hTumBed(c, t, o = {}) { toon(c, Object.assign({}, H_TUM, { x: 96, y: 75
 // ---------- scenes ----------
 function sSwitch(c, t) {           // 0-1.46 HOOK: your finger, the switch, darkness
   const lit = t < TL.off, press = ez.inout3(span(t, 0.35, 1.05)), cam = camAt([[0, 0, 0, 0.02], [1.46, 10, 10, 0.16]], t);
-  view(c, cam, [{ d: 1.2, live: (c) => { c.fillStyle = '#5d5580'; c.fillRect(-300, -300, 1400, 1900); c.fillStyle = 'rgba(0,0,0,0.10)'; for (let x = -300; x < 1100; x += 120) c.fillRect(x, -300, 8, 1900); } },
+  view(c, cam, [{ d: 1.2, live: (c) => { c.fillStyle = '#5d5580'; c.fillRect(-1000, -700, 2800, 3000); c.fillStyle = 'rgba(0,0,0,0.10)'; for (let x = -900; x < 1700; x += 120) c.fillRect(x, -700, 8, 3000); } },
     { d: 0.9, live: (c) => hSwitch(c, 320, 540, 1.22, lit ? 1 : 0, lit) },
     { d: 0.3, live: (c, t) => { const x = lerp(760, 470, press) + (t > TL.off ? (t - TL.off) * 60 : 0), y = lerp(1120, 640, press); c.save(); c.translate(x, y); c.rotate(-0.62); c.beginPath(); c.moveTo(0, 330); c.lineTo(0, 170); stroke2(c, H_TUM.skin, 92); c.beginPath(); c.roundRect(-62, 40, 124, 150, 44); inked(c, H_TUM.skin, 6); [[34, 60, 74], [8, 40, 70]].forEach(([fx, fy, L]) => { c.beginPath(); c.roundRect(fx - 8, fy, 40, L, 18); inked(c, H_TUM.skin, 5); }); c.beginPath(); c.roundRect(-56, -86, 42, 170, 21); inked(c, H_TUM.skin, 6); c.beginPath(); c.roundRect(-49, -80, 28, 32, 12); inked(c, '#f0c8a8', 3); c.restore(); } }], t);
   if (lit) { glow(c, 360, 120, 760, 'rgba(240,245,255,0.28)'); } else { blueNight(c, 0.75); darkness(c, 0.78, [{ x: 260, y: 520, r: 420, k: 0.32 }]); }
@@ -154,7 +154,7 @@ function sKitchen(c, t) {          // 6.42-8.78 but Maa is in the kitchen
   const lt = t - TL.cut[3], cam = camAt([[0, -60, 10, 0.02], [2.4, 40, -10, 0.24]], lt), sc = Math.sin(t * 9) * 0.16;
   view(c, cam, [H_KIT, { d: 1.0, live: (c, t) => { hWater(c, t); glow(c, 330, 130, 420, 'rgba(255,215,130,0.7)'); c.strokeStyle = INK; c.lineWidth = 4; c.beginPath(); c.moveTo(330, -100); c.lineTo(330, 96); c.stroke(); c.beginPath(); c.arc(330, 122, 24, 0, TAU); inked(c, '#fff0c0', 3.5); } },
     { d: 0.8, live: (c, t) => { maa(c, Object.assign({}, H_MAA, { x: 318, y: 956, s: 1.42, t, look: [0.5, 0.7], mouth: 'smile', arms: [1.02 + sc, 0.35, 0.86 - sc, 0.42] })); c.beginPath(); c.ellipse(474 + sc * 40, 690, 44, 30, 0.5 + sc, 0, TAU); inked(c, '#d6dbe2', 4); } },
-    { d: -0.12, live: (c) => { c.fillStyle = '#0c0814'; c.fillRect(-200, -100, 250, 1600); c.fillRect(690, -100, 260, 1600); } }], t);
+    { d: -0.12, live: (c) => { c.fillStyle = '#0c0814'; if (isWide) { c.fillRect(-900, -100, 640, 1600); c.fillRect(1010, -100, 700, 1600); } else { c.fillRect(-200, -100, 250, 1600); c.fillRect(690, -100, 260, 1600); } } }], t);
   vignette(c, 0.4, 0.25, 0.8);
 }
 function sCall(c, t) {             // 8.78-10.32 "Maa, aapne bulaya?"
@@ -177,14 +177,14 @@ function sLightOn(c, t) {          // 12.28-15.45 light on: the room is empty
 }
 function sSwitchSelf(c, t) {       // 15.45-18.12 nobody touches it: the switch goes down by itself
   const lit = t < TL.self, tr = t > 16.1 && t < TL.self ? TREM(t * 26) * 5 * span(t, 16.1, 17.3) : 0, cam = camAt([[0, 0, 20, 0.0], [2.6, 14, 16, 0.3]], t - TL.cut[7]);
-  view(c, cam, [{ d: 1.2, live: (c) => { c.fillStyle = '#5d5580'; c.fillRect(-300, -300, 1400, 1900); c.fillStyle = 'rgba(0,0,0,0.10)'; for (let x = -300; x < 1100; x += 120) c.fillRect(x, -300, 8, 1900); } },
+  view(c, cam, [{ d: 1.2, live: (c) => { c.fillStyle = '#5d5580'; c.fillRect(-1000, -700, 2800, 3000); c.fillStyle = 'rgba(0,0,0,0.10)'; for (let x = -900; x < 1700; x += 120) c.fillRect(x, -700, 8, 3000); } },
     { d: 0.9, live: (c, t) => { hSwitch(c, 350 + tr, 560, 1.22, lit ? 1 : 0, lit); } }], t);
   if (lit) { glow(c, 360, 120, 760, 'rgba(240,245,255,0.26)'); const f = FL(t * 24) > 0.45 && t > 16.4 ? 0.35 : 0; if (f) { c.fillStyle = `rgba(4,2,12,${f})`; c.fillRect(0, 0, W, H); } } else { blueNight(c, 0.8); darkness(c, 0.86, [{ x: 360, y: 560, r: 420, k: 0.32 }]); }
   popWord(c, 'KHAT!', 520, 330, t, TL.self, { px: 74, col: '#ff3b4a', hold: 0.35, r: 0.08 }); vignette(c, 0.5, 0.22, 0.78);
 }
 function sPaas(c, t) {             // 18.12-19.3 "Paas aao na..." right behind you
   const lt = t - TL.cut[8], cam = camAt([[0, 0, 0, 0], [1.2, -14, 0, 0.12]], lt);
-  view(c, cam, [{ d: 3, live: (c) => { c.fillStyle = '#0b0916'; c.fillRect(-300, -200, 1400, 1900); } },
+  view(c, cam, [{ d: 3, live: (c) => { c.fillStyle = '#0b0916'; c.fillRect(-1000, -700, 2800, 3000); } },
     { d: 0.6, live: (c, t) => { const a = span(lt, 0.1, 0.7); darkEyes(c, 178, 470, 2.0, t, a * 0.9); c.save(); c.globalAlpha = a * 0.75; c.strokeStyle = 'rgb(220,228,245)'; c.lineWidth = 7; c.lineCap = 'round'; c.beginPath(); c.arc(178, 500, 62, 0.4, PI - 0.4); c.stroke(); c.restore(); } },
     { d: 0, live: (c, t) => toon(c, Object.assign({}, H_TUM, { x: 420, y: 1400, s: 3.0, t, eyes: 'scared', blink: false, look: [-1, -0.1], mouth: 'wobble', sweat: true })) }], t);
   blueNight(c, 0.55); darkness(c, 0.62, [{ x: 470, y: 690, r: 400, k: 0.8 }, { x: 178, y: 490, r: 200, k: 0.7 }]); waves(c, 262, 560, t, 18.2, 19.3, 1); vignette(c, 0.55, 0.15, 0.7);
@@ -200,7 +200,7 @@ function sMaaRun(c, t) {           // 22.62-25.46 Maa comes running, white as pa
     view(c, cam, [H_OUT, hHall(true), { d: 1.6, live: (c, t) => maa(c, Object.assign({}, H_MAA, { x: px, y: 922, s: 1.44, f: -1, t, pose: lt < 1.4 ? 'run' : 'pant', ph: lt * 13, eyes: 'scared', blink: false, look: [0.8, 0], mouth: 'o' })) }, H_WALL, H_FLOOR], t);
     blueNight(c, 0.25); darkness(c, 0.5, [hDoorL(cam, 1), { x: toScreen(cam, 1.6, px, 700)[0], y: 640, r: 360, k: 0.7 }]); }
   else { const lt = t - 24.3, cam = camAt([[0, 0, 0, 0], [1.2, 0, -6, 0.14]], lt);
-    view(c, cam, [{ d: 2, live: (c) => { c.fillStyle = '#7a5530'; c.fillRect(-300, -200, 1400, 1900); glow(c, 420, 380, 620, 'rgba(255,205,120,0.5)'); } }, { d: 0, live: (c, t) => maa(c, Object.assign({}, H_MAA, { skin: '#e6e2dc', x: 420, y: 1420, s: 3.1, f: -1, t, eyes: 'scared', blink: false, look: [0.7, 0], mouth: 'wobble', sweat: true, arms: [0.9, 1.5, 0.5, 1.3] })) }], t); darkness(c, 0.25, [{ x: 360, y: 640, r: 560, k: 0.9 }]); }
+    view(c, cam, [{ d: 2, live: (c) => { c.fillStyle = '#7a5530'; c.fillRect(-1000, -700, 2800, 3000); glow(c, 420, 380, 620, 'rgba(255,205,120,0.5)'); } }, { d: 0, live: (c, t) => maa(c, Object.assign({}, H_MAA, { skin: '#e6e2dc', x: 420, y: 1420, s: 3.1, f: -1, t, eyes: 'scared', blink: false, look: [0.7, 0], mouth: 'wobble', sweat: true, arms: [0.9, 1.5, 0.5, 1.3] })) }], t); darkness(c, 0.25, [{ x: 360, y: 640, r: 560, k: 0.9 }]); }
   vignette(c, 0.45, 0.2, 0.75);
 }
 function hTwo(c, t, cam, o) {      // Maa holds you by the shoulders in the light of the door
@@ -210,12 +210,12 @@ function hTwo(c, t, cam, o) {      // Maa holds you by the shoulders in the ligh
 function sGhar(c, t) { const lt = t - TL.cut[11]; hTwo(c, t, camAt([[0, ...aimAt(0.7, 366, 660, 0.12)], [2.1, ...aimAt(0.7, 380, 640, 0.42)]], lt), { maa: { mouth: talk(t, 25.57, 27.26, 18) } }); }
 function sNahi(c, t) {             // 27.6-28.98
   const lt = t - TL.cut[12], sh = Math.sin(t * 13) * 5 * (t > 27.7 && t < 28.7 ? 1 : 0), cam = camAt([[0, 0, 0, 0], [1.4, 8, -6, 0.1]], lt);
-  view(c, cam, [{ d: 2, live: (c) => { c.fillStyle = '#1b1630'; c.fillRect(-300, -200, 1400, 1900); glow(c, 660, 500, 460, 'rgba(255,190,110,0.35)'); } }, { d: 0, live: (c, t) => toon(c, Object.assign({}, H_TUM, { x: 310 + sh, y: 1410, s: 3.05, t, eyes: 'scared', blink: false, look: [0.8, -0.1], mouth: talk(t, 27.65, 28.85, 15), sweat: true })) }], t);
+  view(c, cam, [{ d: 2, live: (c) => { c.fillStyle = '#1b1630'; c.fillRect(-1000, -700, 2800, 3000); glow(c, 660, 500, 460, 'rgba(255,190,110,0.35)'); } }, { d: 0, live: (c, t) => toon(c, Object.assign({}, H_TUM, { x: 310 + sh, y: 1410, s: 3.05, t, eyes: 'scared', blink: false, look: [0.8, -0.1], mouth: talk(t, 27.65, 28.85, 15), sweat: true })) }], t);
   darkness(c, 0.32, [{ x: 380, y: 660, r: 460, k: 0.9 }]); vignette(c, 0.5, 0.18, 0.72);
 }
 function sRule(c, t) {             // 28.98-32.4 the rule
   const lt = t - TL.cut[13], cam = camAt([[0, 0, 0, 0], [3.4, -10, -14, 0.16]], lt);
-  view(c, cam, [{ d: 2, live: (c) => { c.fillStyle = '#5a3f2a'; c.fillRect(-300, -200, 1400, 1900); glow(c, 520, 360, 620, 'rgba(255,205,120,0.5)'); } }, { d: 0, live: (c, t) => { maa(c, Object.assign({}, H_MAA, { skin: '#dcd2c8', x: 410, y: 1420, s: 3.05, f: -1, t, eyes: 'scared', blink: false, look: [0.6, 0], mouth: talk(t, 29.04, 32.2, 16), arms: [1.9, 0.7 + 0.05 * Math.sin(t * 7), 0.3, 0.6] })); c.beginPath(); c.moveTo(199, 716); c.lineTo(194 + Math.sin(t * 7) * 4, 650); stroke2(c, '#dcd2c8', 21); } }], t);
+  view(c, cam, [{ d: 2, live: (c) => { c.fillStyle = '#5a3f2a'; c.fillRect(-1000, -700, 2800, 3000); glow(c, 520, 360, 620, 'rgba(255,205,120,0.5)'); } }, { d: 0, live: (c, t) => { maa(c, Object.assign({}, H_MAA, { skin: '#dcd2c8', x: 410, y: 1420, s: 3.05, f: -1, t, eyes: 'scared', blink: false, look: [0.6, 0], mouth: talk(t, 29.04, 32.2, 16), arms: [1.9, 0.7 + 0.05 * Math.sin(t * 7), 0.3, 0.6] })); c.beginPath(); c.moveTo(199, 716); c.lineTo(194 + Math.sin(t * 7) * 4, 650); stroke2(c, '#dcd2c8', 21); } }], t);
   darkness(c, 0.34, [{ x: 350, y: 660, r: 500, k: 0.9 }]); vignette(c, 0.5, 0.18, 0.74);
 }
 function sHansa(c, t) {            // 32.4-35.45 something laughs in the dark above them
@@ -236,7 +236,7 @@ function sUlta(c, t) {             // 35.45-39.6 it hangs from the ceiling. it i
 }
 function sQ(c, t) {                // 39.6-41.75 the vote
   const lt = t - TL.cut[16], cam = camAt([[0, 0, 0, 0], [2.2, 0, -8, 0.08]], lt);
-  view(c, cam, [{ d: 2, live: (c) => { c.fillStyle = '#0d0a1c'; c.fillRect(-300, -200, 1400, 1900); } }, { d: 0.3, live: (c, t) => { c.save(); c.globalAlpha = 0.55; hBachcha(c, 360, 60, 1.0, t, { rot: PI, wide: 1 }); c.restore(); } }, { d: 0, live: (c, t) => toon(c, Object.assign({}, H_TUM, { x: 330, y: 1230, s: 2.5, t, eyes: 'scared', blink: false, look: [0.1, -0.8], mouth: 'wobble', sweat: true, arms: [1.57, 2.05, 1.37, 2.37] })) }], t);
+  view(c, cam, [{ d: 2, live: (c) => { c.fillStyle = '#0d0a1c'; c.fillRect(-1000, -700, 2800, 3000); } }, { d: 0.3, live: (c, t) => { c.save(); c.globalAlpha = 0.55; hBachcha(c, 360, 60, 1.0, t, { rot: PI, wide: 1 }); c.restore(); } }, { d: 0, live: (c, t) => toon(c, Object.assign({}, H_TUM, { x: 330, y: 1230, s: 2.5, t, eyes: 'scared', blink: false, look: [0.1, -0.8], mouth: 'wobble', sweat: true, arms: [1.57, 2.05, 1.37, 2.37] })) }], t);
   blueNight(c, 0.4); darkness(c, 0.45, [{ x: 360, y: 600, r: 460, k: 0.9 }]); choiceCards(c, t, 'NAAM|BATAOGE', 'CHUP|RAHOGE', 39.68, 40.8, 880); vignette(c, 0.45, 0.2, 0.78);
 }
 function sEnd(c, t) { sm3End(c, t, { t0: TL.cut[17], kicker: 'COMMENT MEIN LIKHO', lines: ['TUMHARA', 'GHAR KA NAAM', 'KYA HAI?'], btn: 'PART 2 KAL', bg: (c) => glow(c, W / 2, 640, 460, 'rgba(60,80,170,0.28)') }); }

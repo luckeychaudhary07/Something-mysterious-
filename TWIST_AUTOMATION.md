@@ -1,3 +1,5 @@
+> **OLD, NOT IN FORCE (owner, 2026-12-24).** Follow `SM3_RUNBOOK.md`. Do not run anything from this file.
+
 # Something Mysterious — daily 3 standalone twist horror shorts, YouTube only (runbook "TWIST")
 
 **This is the SECOND automation** (owner's order, 2026-12-14). The first one (`AUTOMATION.md`) makes the multi-part SERIES with happy endings and is

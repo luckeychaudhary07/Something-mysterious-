@@ -67,6 +67,10 @@ async function effectsWav(page, outWav) {
     if (r.status !== 0) throw new Error('ffmpeg tile failed: ' + r.stderr);
     fs.rmSync(dir, { recursive: true, force: true });
     console.log('sheet ->', outArg, 'times', times.join(','));
+  } else if (mode === 'thumb') {
+    // node render.js thumb page.html out.jpg   : draws window.THUMB(ctx) once (1280x720 with the wide template) -> JPEG thumbnail
+    const d = await page.evaluate(() => { const c = document.getElementById('stage'), x = c.getContext('2d'); x.setTransform(1, 0, 0, 1, 0, 0); x.globalAlpha = 1; x.globalCompositeOperation = 'source-over'; window.THUMB(x); return c.toDataURL('image/jpeg', 0.93); });
+    fs.writeFileSync(outArg, Buffer.from(d.split(',')[1], 'base64')); console.log('thumb ->', outArg);
   } else if (mode === 'fx') {
     await effectsWav(page, outArg);
     console.log('fx ->', outArg);

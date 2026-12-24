@@ -1,3 +1,5 @@
+> **OLD, NOT IN FORCE (owner, 2026-12-24).** Follow `SM3_RUNBOOK.md`. Only the tool notes in §2 and §4 are still useful; the series D to G, the four slots and "never Instagram" no longer apply.
+
 # Something Mysterious — daily 3 multi-part horror Shorts, Season 2, "Horror Toon 2.5D" (runbook "TOON25D")
 
 **Owner's order (2026-12-24): THIS replaces `TWIST_AUTOMATION.md` / `AUTOMATION.md` for the daily run.** Four ORIGINAL series (2 to 19 parts each, the writer decides, see the length rule below) (bible: `scripts/series-season2.md`,
