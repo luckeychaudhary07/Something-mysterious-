@@ -8,12 +8,14 @@
    "name": "Dus Minute Ka Andhera",
    "slot": "18:00",
    "parts": 15,
-   "done": 1,
+   "done": 2,
    "videoIds": [
+    null,
     null
    ],
    "zernioPostIds": {
-    "1": "6b2c3dcbc33716a44018f7cc"
+    "1": "6b2c3dcbc33716a44018f7cc",
+    "2": "6b2c90eae2cbc46155437676"
    },
    "pending": [],
    "min_parts": 2,
@@ -24,12 +26,14 @@
    "name": "Bhimpur Halt 1:15",
    "slot": "18:10",
    "parts": 15,
-   "done": 1,
+   "done": 2,
    "videoIds": [
+    null,
     null
    ],
    "zernioPostIds": {
-    "1": "6b2c3dcd981bda9363e2e5d2"
+    "1": "6b2c3dcd981bda9363e2e5d2",
+    "2": "6b2c91cfb1fc4c2213a04d2c"
    },
    "pending": [],
    "min_parts": 2,
@@ -40,12 +44,14 @@
    "name": "Kati Patang",
    "slot": "18:30",
    "parts": 15,
-   "done": 1,
+   "done": 2,
    "videoIds": [
+    null,
     null
    ],
    "zernioPostIds": {
-    "1": "6b2c3dce193931f22c38d278"
+    "1": "6b2c3dce193931f22c38d278",
+    "2": "6b2c91e29990e14041174fff"
    },
    "pending": [],
    "min_parts": 2,
@@ -56,12 +62,14 @@
    "name": "Maa Ka Tiffin",
    "slot": "18:40",
    "parts": 15,
-   "done": 1,
+   "done": 2,
    "videoIds": [
+    null,
     null
    ],
    "zernioPostIds": {
-    "1": "6b2c3dcfa46705b947276ca0"
+    "1": "6b2c3dcfa46705b947276ca0",
+    "2": "6b2c9311d3c2462b9f30532d"
    },
    "pending": [],
    "min_parts": 2,
