@@ -6,7 +6,7 @@ English words are written in Devanagari for the voice (लाइट, फ़ो�
 
 ---
 
-## Series K "Andar Kaun Hai?" (12:30, 6 parts, 26 to 31 Dec 2026, long video 1 Jan 2027 19:30)
+## Series K "Andar Kaun Hai?" (12:30, 6 parts, 25 to 30 Dec 2026, long video 31 Dec 2026 19:30)
 
 You come home at night, but Maa will not open: "you" are already asleep inside.
 - **Night rule:** रात को चौखट पर पलटकर किसी को "आ जाओ" मत कहना।  **Object:** the blue door with the brass bolt.
@@ -99,7 +99,7 @@ Vote bar: A `MAA, KHOL DO`, B `MAA, MAT KHOLO`
 
 ---
 
-## Series H "Ghar Ka Naam" (18:30, 6 parts, 26 to 31 Dec 2026, long video 2 Jan 2027 19:30)
+## Series H "Ghar Ka Naam" (18:30, 6 parts, 25 to 30 Dec 2026, long video 1 Jan 2027 19:30)
 
 A voice in the dark imitates everybody in the family, but it does not know your घर का नाम (the name used only at home).
 - **Night rule:** जब तक वो घर का नाम न ले, उसे जवाब मत देना।  **Object:** the light switch.
@@ -191,5 +191,5 @@ Vote bar: A `MAA KO PUKARO`, B `USKA NAAM LO`
 
 ---
 
-## Next series (Part 1s on 1 Jan 2027, and again every 6 days)
+## Next series (Part 1s on 31 Dec 2026, and again every 6 days)
 Written by the 08:47 run when it is preparing Part 5 (that is two days before the last part goes out). How to choose: `SM3_RUNBOOK.md` §7. Add them here in the same form (truth, rule, object, cast, clues, all 6 finished scripts), next free letters L, M, N, P, Q, R, S, T...

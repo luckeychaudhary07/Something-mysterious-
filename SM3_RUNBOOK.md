@@ -1,4 +1,4 @@
-# Something Mysterious: THE system since 2026-12-26 (runbook "SM3")
+# Something Mysterious: THE system since 2026-12-25 (runbook "SM3")
 
 **This file is the only runbook in force.** Owner's order 2026-12-24 (final): forget every older series and video; **2 videos a day**, the SAME file on YouTube Shorts and Instagram Reels; when a series ends, ONE long 16:9 video on YouTube only;
 no other automation runs. `AUTOMATION.md`, `TWIST_AUTOMATION.md` and the rules of `TOON25D_AUTOMATION.md` are history. Only the TOOL descriptions in `TOON25D_AUTOMATION.md` §2 and §4 are still useful (where this file says something else, this file wins).
@@ -19,6 +19,8 @@ The owner is Luckey. Every message to him: short, plain Hindi (Devanagari). Ever
 | Voices | Speko only, `audio_synthesize` as in §4; every character his own key in `pipeline/cinema/voices.json`; narrator always `TANYA`; the hero "तुम" always `TUM` |
 | Never say / show | follow, subscribe, like; a real viewer's name, ID or comment text; invented numbers or percentages; gore |
 | Sounds | only the 13 Mixkit files of artifact `81289409-771d-4f3c-a885-f4542b9342db` (never `dark_opener`), code-made sounds, own voices |
+
+**Start: the owner moved it one day earlier (24 Dec, 23:28): Part 1 went out on 2026-12-25.** The story folders and video files of Part 1 keep the old date 2026-12-26 in their names (posts and thumbnails use those paths): never rename them. Every later part is named by its real go-live date.
 
 State: `scripts/sm3-state.json`. Stories: `scripts/sm3-bible.md` (finished scripts). What we learned: `scripts/sm3-learning.md`. Best examples: `pipeline/toon25d/stories/2026-12-26-K01` and `-H01` (read both `story.js` completely before writing one).
 
@@ -86,9 +88,10 @@ const RULES = [...]; const END = null;
 ## 6. Scheduling
 
 - **YouTube:** `mcp__Zernio_MCP__create_post`: `title`, `content`, `tags`, `visibility public`, `scheduledFor "<date>T12:30:00"` or `T18:30:00`, `timezone Asia/Kolkata`, `mediaItems [{type video, url raw, mimeType video/mp4, filename}]`, `platforms [{platform youtube, accountId, platformOptions {title, visibility public, categoryId "24", madeForKids false}}]`, `externalId "sm3-<S>-p<N>-<date>"`. No profileId, no publishNow. Answer must be `scheduled` at 07:00Z / 13:00Z.
+- To move a post or change its file: Zernio `call_operation` `updatePost` `{postId, body:{scheduledFor, timezone, externalId}}` and Buffer `edit_post {postId, mode "customScheduled", dueAt}` both work (used on 2026-12-24).
 - **Instagram:** `mcp__Buffer__upload_asset {organizationId, url, name}`, wait for `ready` (`list_assets`), `mcp__Buffer__create_post {channelId, schedulingType "automatic", mode "customScheduled", dueAt "<date>T12:30:00+05:30", text, assets [{video:{id, metadata:{thumbnailOffset:100}}}], metadata {instagram:{type "reel", shouldShareToFeed true}}}`.
   The organization holds at most 10 scheduled posts and another task uses about 4: never schedule more than 2 days ahead. Limit error: tell the owner, do not delete anything that is not ours.
-- Text = the example of Part 1 (see the posts of 2026-12-26 with `get_post`): hook, 1-2 lines, question with A and B, "Comment mein batao, Part N+1 wahin se shuru hoga", "Part N+1 kal ... baje", "Usey bhejo jo ...", hashtags. Never "follow / subscribe / like".
+- Text = the example of Part 1 (see the posts of 2026-12-25 with `get_post`): hook, 1-2 lines, question with A and B, "Comment mein batao, Part N+1 wahin se shuru hoga", "Part N+1 kal ... baje", "Usey bhejo jo ...", hashtags. Never "follow / subscribe / like".
 - **Playlist per series (YouTube), through Zapier, nothing else through Zapier writes:** when Part 1 is public, check with `youtube_find_channel` that the connection is `UCvZbA4OKJh421rCrl9EAPLg` (never `UCVqIN4awG9iQS1Hk__f0Mnw`), create the public playlist "<Series> | Horror Series in Hindi" once with `youtube_make_api_mutating_request` (POST `https://www.googleapis.com/youtube/v3/playlists?part=snippet,status`), save its id in the state (`playlist`), then add every part (and at the end the long video) once it is public. One call per video. If Zapier refuses (task limit), skip it: the posts matter more.
 
 ## 7. Learning and the next series
