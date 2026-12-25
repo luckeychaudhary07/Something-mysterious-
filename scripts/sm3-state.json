@@ -8,7 +8,8 @@
    "parts": 6,
    "first_date": "2026-12-25",
    "made": [
-    1
+    1,
+    2
    ],
    "wide_done": [
     1
@@ -26,6 +27,19 @@
       "A": "ANDAR WALA",
       "B": "TUM"
      }
+    },
+    "2": {
+     "date": "2026-12-26",
+     "dir": "pipeline/toon25d/stories/2026-12-26-K02",
+     "file": "videos/2026-12-26/01-K-andar-kaun-hai-p02.mp4",
+     "zernio": "6b2de4e02cc85fa7df77c5c1",
+     "buffer": "6b2de4e82b0a871074a8dcfa",
+     "videoId": null,
+     "instagram": null,
+     "vote": {
+      "A": "HAAN",
+      "B": "NAHI"
+     }
     }
    },
    "votes": {},
@@ -42,7 +56,8 @@
    "parts": 6,
    "first_date": "2026-12-25",
    "made": [
-    1
+    1,
+    2
    ],
    "wide_done": [
     1
@@ -59,6 +74,19 @@
      "vote": {
       "A": "NAAM BATAOGE",
       "B": "CHUP RAHOGE"
+     }
+    },
+    "2": {
+     "date": "2026-12-26",
+     "dir": "pipeline/toon25d/stories/2026-12-26-H02",
+     "file": "videos/2026-12-26/02-H-ghar-ka-naam-p02.mp4",
+     "zernio": "6b2de592212cc7ea8c184f93",
+     "buffer": "6b2de59b1444d0e1aa22f03a",
+     "videoId": null,
+     "instagram": null,
+     "vote": {
+      "A": "PHONE KAAT DO",
+      "B": "POOCHO KAUN HAI"
      }
     }
    },
