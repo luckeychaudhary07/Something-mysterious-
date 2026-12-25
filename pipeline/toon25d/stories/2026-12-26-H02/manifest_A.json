@@ -1,0 +1,68 @@
+[
+ {
+  "who": "TANYA",
+  "wav": "open_A_fit.wav",
+  "clip": "clips/00-TANYA.mp3",
+  "scope": "short"
+ },
+ {
+  "who": "TANYA",
+  "wav": "s01.wav",
+  "clip": "clips/01-TANYA.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "NAKLI_DADI",
+  "wav": "s02.wav",
+  "clip": "clips/02-NAKLI_DADI.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "TANYA",
+  "wav": "s03.wav",
+  "clip": "clips/03-TANYA.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "NAKLI_TUM",
+  "wav": "s04.wav",
+  "clip": "clips/04-NAKLI_TUM.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "NAAM_MAA",
+  "wav": "s05.wav",
+  "clip": "clips/05-NAAM_MAA.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "TANYA",
+  "wav": "s06.wav",
+  "clip": "clips/06-TANYA.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "NAAM_PAPA",
+  "wav": "s07.wav",
+  "clip": "clips/07-NAAM_PAPA.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "TANYA",
+  "wav": "s08.wav",
+  "clip": "clips/08-TANYA.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "TANYA",
+  "wav": "sq.wav",
+  "clip": "clips/09-TANYA.mp3",
+  "scope": "short"
+ },
+ {
+  "who": "TANYA",
+  "wav": "sn.wav",
+  "clip": "clips/10-TANYA.mp3",
+  "scope": "short"
+ }
+]
