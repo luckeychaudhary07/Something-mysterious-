@@ -1,0 +1,72 @@
+[
+ {
+  "who": "TANYA",
+  "start": 0.0,
+  "end": 4.682
+ },
+ {
+  "who": "ANDAR_MAA",
+  "start": 4.832,
+  "end": 10.742
+ },
+ {
+  "who": "ANDAR_WALA",
+  "start": 10.892,
+  "end": 11.657
+ },
+ {
+  "who": "TUM",
+  "start": 11.807,
+  "end": 12.397
+ },
+ {
+  "who": "TANYA",
+  "start": 12.547,
+  "end": 17.577
+ },
+ {
+  "who": "ANDAR_MAA",
+  "start": 17.727,
+  "end": 19.301
+ },
+ {
+  "who": "ANDAR_WALA",
+  "start": 19.451,
+  "end": 20.551
+ },
+ {
+  "who": "TUM",
+  "start": 20.701,
+  "end": 21.411
+ },
+ {
+  "who": "TANYA",
+  "start": 21.561,
+  "end": 27.731
+ },
+ {
+  "who": "TANYA",
+  "start": 27.881,
+  "end": 35.284
+ },
+ {
+  "who": "ANDAR_MAA",
+  "start": 35.434,
+  "end": 37.714
+ },
+ {
+  "who": "ANDAR_WALA",
+  "start": 37.864,
+  "end": 39.36
+ },
+ {
+  "who": "TANYA",
+  "start": 39.51,
+  "end": 43.059
+ },
+ {
+  "who": "TANYA",
+  "start": 43.209,
+  "end": 45.31
+ }
+]
