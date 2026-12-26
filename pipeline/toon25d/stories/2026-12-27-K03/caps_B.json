@@ -1,0 +1,157 @@
+{
+ "D_voice": 40.18,
+ "caps": [
+  [
+   0.23,
+   2.62,
+   "Zyadatar ne kaha: *nahin bulaya.*"
+  ],
+  [
+   3.01,
+   4.06,
+   "Par tumhe *yaad aa gaya.*"
+  ],
+  [
+   4.63,
+   6.86,
+   "*Teen raat pehle.* Isi chaukhat par."
+  ],
+  [
+   7.26,
+   9.23,
+   "Peechhe kisi ke *chalne ki aawaz* aayi."
+  ],
+  [
+   9.63,
+   11.54,
+   "Tum palte. *Gali khaali thi.*"
+  ],
+  [
+   12.17,
+   13.18,
+   "Aur tumne hanskar kaha..."
+  ],
+  [
+   13.56,
+   14.41,
+   "\"*Aa jao.*\""
+  ],
+  [
+   14.68,
+   17.01,
+   "Us raat khane mein *ek thaali zyada* lagi thi."
+  ],
+  [
+   17.4,
+   18.53,
+   "*Kisi ne dhyan nahin diya.*"
+  ],
+  [
+   19.07,
+   21.3,
+   "Maa ka haath *kundi tak* aaya..."
+  ],
+  [
+   21.97,
+   22.72,
+   "Aur *ruk gaya.*"
+  ],
+  [
+   23.0,
+   25.29,
+   "\"Maa, mujhe *thand* lag rahi hai.\""
+  ],
+  [
+   25.68,
+   27.03,
+   "\"Darwaza *mat kholna.*\""
+  ],
+  [
+   27.2,
+   29.82,
+   "\"Maaf karna... *jo andar hai,*"
+  ],
+  [
+   30.32,
+   30.99,
+   "*wahi mera hai.*\""
+  ],
+  [
+   31.32,
+   32.81,
+   "Aur Maa ne..."
+  ],
+  [
+   33.21,
+   34.69,
+   "*doosri kundi* bhi laga di."
+  ],
+  [
+   34.91,
+   36.12,
+   "*Darwaza todoge...*"
+  ],
+  [
+   36.72,
+   38.27,
+   "ya *subah ka intezaar* karoge?"
+  ],
+  [
+   38.65,
+   40.18,
+   "*Part 4, kal.*"
+  ]
+ ],
+ "clips": [
+  [
+   0.25,
+   4.13,
+   "TANYA"
+  ],
+  [
+   4.28,
+   13.43,
+   "TANYA"
+  ],
+  [
+   13.58,
+   14.54,
+   "TUM"
+  ],
+  [
+   14.69,
+   18.58,
+   "TANYA"
+  ],
+  [
+   18.73,
+   22.86,
+   "TANYA"
+  ],
+  [
+   23.01,
+   27.07,
+   "ANDAR_WALA"
+  ],
+  [
+   27.22,
+   31.18,
+   "ANDAR_MAA"
+  ],
+  [
+   31.33,
+   34.77,
+   "TANYA"
+  ],
+  [
+   34.92,
+   38.52,
+   "TANYA"
+  ],
+  [
+   38.67,
+   40.19,
+   "TANYA"
+  ]
+ ]
+}

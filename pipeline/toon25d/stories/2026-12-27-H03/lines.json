@@ -1,0 +1,128 @@
+[
+ {
+  "seg": 0,
+  "w0": 0,
+  "w1": 4,
+  "cap": "Tumne *phone kaat diya*..."
+ },
+ {
+  "seg": 0,
+  "w0": 4,
+  "w1": 9,
+  "cap": "Par *screen band nahin hui.*"
+ },
+ {
+  "seg": 0,
+  "w0": 9,
+  "w1": 12,
+  "cap": "Wo *chalti rahi.*"
+ },
+ {
+  "seg": 1,
+  "w0": 0,
+  "w1": 7,
+  "cap": "Phone par *ek video* chal rahi thi."
+ },
+ {
+  "seg": 1,
+  "w0": 7,
+  "w1": 9,
+  "cap": "*Yehi wali.*"
+ },
+ {
+  "seg": 1,
+  "w0": 9,
+  "w1": 13,
+  "cap": "Neeche *sainkdon comment* the."
+ },
+ {
+  "seg": 1,
+  "w0": 13,
+  "w1": 22,
+  "cap": "Logon ne apne *ghar ke naam*... likh rakhe the."
+ },
+ {
+  "seg": 2,
+  "w0": 0,
+  "w1": 3,
+  "cap": "\"Kitne saare... *naam.*\""
+ },
+ {
+  "seg": 3,
+  "w0": 0,
+  "w1": 6,
+  "cap": "Wo *ek-ek karke* padh raha tha."
+ },
+ {
+  "seg": 3,
+  "w0": 6,
+  "w1": 11,
+  "cap": "Aur har naam ke saath..."
+ },
+ {
+  "seg": 3,
+  "w0": 11,
+  "w1": 19,
+  "cap": "kisi ke ghar ki *light bujh rahi thi.*"
+ },
+ {
+  "seg": 4,
+  "w0": 0,
+  "w1": 3,
+  "cap": "Aur *har baar...*"
+ },
+ {
+  "seg": 4,
+  "w0": 3,
+  "w1": 8,
+  "cap": "wo *halke se hansta tha.*"
+ },
+ {
+  "seg": 5,
+  "w0": 0,
+  "w1": 5,
+  "cap": "\"Tumne to *nahin likha* na?\""
+ },
+ {
+  "seg": 6,
+  "w0": 0,
+  "w1": 4,
+  "cap": "\"Maa... *maine likha tha.*\""
+ },
+ {
+  "seg": 7,
+  "w0": 0,
+  "w1": 8,
+  "cap": "Maa ne phone chheenkar *wo comment mita diya.*"
+ },
+ {
+  "seg": 7,
+  "w0": 8,
+  "w1": 13,
+  "cap": "Kamre mein *sannata* ho gaya."
+ },
+ {
+  "seg": 8,
+  "w0": 0,
+  "w1": 3,
+  "cap": "\"Maine... *padh liya.*\""
+ },
+ {
+  "seg": 9,
+  "w0": 0,
+  "w1": 6,
+  "cap": "Tumne bhi *likha tha apna naam?*"
+ },
+ {
+  "seg": 9,
+  "w0": 6,
+  "w1": 9,
+  "cap": "*Haan... ya na?*"
+ },
+ {
+  "seg": 10,
+  "w0": 0,
+  "w1": 3,
+  "cap": "*Part 4, kal.*"
+ }
+]

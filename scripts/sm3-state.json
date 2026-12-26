@@ -9,7 +9,8 @@
    "first_date": "2026-12-25",
    "made": [
     1,
-    2
+    2,
+    3
    ],
    "wide_done": [
     1,
@@ -22,8 +23,8 @@
      "file": "videos/2026-12-26/01-K-andar-kaun-hai-p01.mp4",
      "zernio": "6b2d59bcb58c072d3c0e6d8d",
      "buffer": "6b2d59cc7d6a8c0c22832f4d",
-     "videoId": null,
-     "instagram": null,
+     "videoId": "svNccwuVxuw",
+     "instagram": "https://www.instagram.com/reel/DhXMTxRu3uA/",
      "vote": {
       "A": "ANDAR WALA",
       "B": "TUM"
@@ -41,9 +42,28 @@
       "A": "HAAN",
       "B": "NAHI"
      }
+    },
+    "3": {
+     "date": "2026-12-27",
+     "dir": "pipeline/toon25d/stories/2026-12-27-K03",
+     "file": "videos/2026-12-27/01-K-andar-kaun-hai-p03.mp4",
+     "zernio": null,
+     "buffer": null,
+     "videoId": null,
+     "instagram": null,
+     "vote": {
+      "A": "DARWAZA TODO",
+      "B": "SUBAH TAK RUKO"
+     }
     }
    },
-   "votes": {},
+   "votes": {
+    "1": {
+     "a": 0,
+     "b": 0,
+     "used": "N"
+    }
+   },
    "long": {
     "date": "2026-12-31",
     "time": "19:30",
@@ -58,7 +78,8 @@
    "first_date": "2026-12-25",
    "made": [
     1,
-    2
+    2,
+    3
    ],
    "wide_done": [
     1,
@@ -71,8 +92,8 @@
      "file": "videos/2026-12-26/02-H-ghar-ka-naam-p01.mp4",
      "zernio": "6b2d59bdfc5b7fef1bc1deb8",
      "buffer": "6b2d59cca2e9933895f8f232",
-     "videoId": null,
-     "instagram": null,
+     "videoId": "tgQoEtP_xZ0",
+     "instagram": "https://www.instagram.com/reel/DhX11GnhWWg/",
      "vote": {
       "A": "NAAM BATAOGE",
       "B": "CHUP RAHOGE"
@@ -90,9 +111,28 @@
       "A": "PHONE KAAT DO",
       "B": "POOCHO KAUN HAI"
      }
+    },
+    "3": {
+     "date": "2026-12-27",
+     "dir": "pipeline/toon25d/stories/2026-12-27-H03",
+     "file": "videos/2026-12-27/02-H-ghar-ka-naam-p03.mp4",
+     "zernio": null,
+     "buffer": null,
+     "videoId": null,
+     "instagram": null,
+     "vote": {
+      "A": "HAAN, LIKHA THA",
+      "B": "NAHI LIKHA"
+     }
     }
    },
-   "votes": {},
+   "votes": {
+    "1": {
+     "a": 0,
+     "b": 0,
+     "used": "N"
+    }
+   },
    "long": {
     "date": "2027-01-01",
     "time": "19:30",

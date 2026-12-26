@@ -1,0 +1,52 @@
+[
+ {
+  "who": "TANYA",
+  "start": 0.0,
+  "end": 3.932
+ },
+ {
+  "who": "TANYA",
+  "start": 4.082,
+  "end": 15.195
+ },
+ {
+  "who": "TUM",
+  "start": 15.345,
+  "end": 16.305
+ },
+ {
+  "who": "TANYA",
+  "start": 16.455,
+  "end": 20.755
+ },
+ {
+  "who": "TANYA",
+  "start": 20.905,
+  "end": 25.345
+ },
+ {
+  "who": "ANDAR_WALA",
+  "start": 25.495,
+  "end": 30.406
+ },
+ {
+  "who": "ANDAR_MAA",
+  "start": 30.556,
+  "end": 34.516
+ },
+ {
+  "who": "TANYA",
+  "start": 34.666,
+  "end": 38.266
+ },
+ {
+  "who": "TANYA",
+  "start": 38.416,
+  "end": 42.046
+ },
+ {
+  "who": "TANYA",
+  "start": 42.196,
+  "end": 43.932
+ }
+]

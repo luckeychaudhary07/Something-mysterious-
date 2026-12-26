@@ -1,0 +1,122 @@
+[
+ {
+  "seg": 0,
+  "w0": 0,
+  "w1": 4,
+  "cap": "Tumhe *yaad aa gaya*..."
+ },
+ {
+  "seg": 0,
+  "w0": 4,
+  "w1": 11,
+  "cap": "Aur darr se *haath kaanpne lage.*"
+ },
+ {
+  "seg": 1,
+  "w0": 0,
+  "w1": 6,
+  "cap": "*Teen raat pehle.* Isi chaukhat par."
+ },
+ {
+  "seg": 1,
+  "w0": 6,
+  "w1": 13,
+  "cap": "Peechhe kisi ke *chalne ki aawaz* aayi."
+ },
+ {
+  "seg": 1,
+  "w0": 13,
+  "w1": 18,
+  "cap": "Tum palte. *Gali khaali thi.*"
+ },
+ {
+  "seg": 1,
+  "w0": 18,
+  "w1": 22,
+  "cap": "Aur tumne hanskar kaha..."
+ },
+ {
+  "seg": 2,
+  "w0": 0,
+  "w1": 2,
+  "cap": "\"*Aa jao.*\""
+ },
+ {
+  "seg": 3,
+  "w0": 0,
+  "w1": 9,
+  "cap": "Us raat khane mein *ek thaali zyada* lagi thi."
+ },
+ {
+  "seg": 3,
+  "w0": 9,
+  "w1": 14,
+  "cap": "*Kisi ne dhyan nahin diya.*"
+ },
+ {
+  "seg": 4,
+  "w0": 0,
+  "w1": 6,
+  "cap": "Maa ka haath *kundi tak* aaya..."
+ },
+ {
+  "seg": 4,
+  "w0": 6,
+  "w1": 9,
+  "cap": "Aur *ruk gaya.*"
+ },
+ {
+  "seg": 5,
+  "w0": 0,
+  "w1": 6,
+  "cap": "\"Maa, mujhe *thand* lag rahi hai.\""
+ },
+ {
+  "seg": 5,
+  "w0": 6,
+  "w1": 9,
+  "cap": "\"Darwaza *mat kholna.*\""
+ },
+ {
+  "seg": 6,
+  "w0": 0,
+  "w1": 5,
+  "cap": "\"Maaf karna... *jo andar hai,*"
+ },
+ {
+  "seg": 6,
+  "w0": 5,
+  "w1": 8,
+  "cap": "*wahi mera hai.*\""
+ },
+ {
+  "seg": 7,
+  "w0": 0,
+  "w1": 3,
+  "cap": "Aur Maa ne..."
+ },
+ {
+  "seg": 7,
+  "w0": 3,
+  "w1": 8,
+  "cap": "*doosri kundi* bhi laga di."
+ },
+ {
+  "seg": 8,
+  "w0": 0,
+  "w1": 2,
+  "cap": "*Darwaza todoge...*"
+ },
+ {
+  "seg": 8,
+  "w0": 2,
+  "w1": 7,
+  "cap": "ya *subah ka intezaar* karoge?"
+ },
+ {
+  "seg": 9,
+  "w0": 0,
+  "w1": 3,
+  "cap": "*Part 4, kal.*"
+ }
+]

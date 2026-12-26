@@ -1,0 +1,167 @@
+{
+ "D_voice": 41.77,
+ "caps": [
+  [
+   0.24,
+   1.17,
+   "Tumne *phone kaat diya*..."
+  ],
+  [
+   1.57,
+   2.96,
+   "Par *screen band nahin hui.*"
+  ],
+  [
+   3.35,
+   4.1,
+   "Wo *chalti rahi.*"
+  ],
+  [
+   4.4,
+   5.84,
+   "Phone par *ek video* chal rahi thi."
+  ],
+  [
+   6.6,
+   7.13,
+   "*Yehi wali.*"
+  ],
+  [
+   7.57,
+   9.31,
+   "Neeche *sainkdon comment* the."
+  ],
+  [
+   10.21,
+   12.58,
+   "Logon ne apne *ghar ke naam*... likh rakhe the."
+  ],
+  [
+   12.86,
+   15.7,
+   "\"Kitne saare... *naam.*\""
+  ],
+  [
+   16.03,
+   17.84,
+   "Wo *ek-ek karke* padh raha tha."
+  ],
+  [
+   18.24,
+   19.77,
+   "Aur har naam ke saath..."
+  ],
+  [
+   20.17,
+   21.78,
+   "kisi ke ghar ki *light bujh rahi thi.*"
+  ],
+  [
+   22.17,
+   23.14,
+   "Aur *har baar...*"
+  ],
+  [
+   24.45,
+   25.78,
+   "wo *halke se hansta tha.*"
+  ],
+  [
+   26.16,
+   27.28,
+   "\"Tumne to *nahin likha* na?\""
+  ],
+  [
+   27.67,
+   30.42,
+   "\"Maa... *maine likha tha.*\""
+  ],
+  [
+   30.67,
+   32.82,
+   "Maa ne phone chheenkar *wo comment mita diya.*"
+  ],
+  [
+   33.21,
+   35.0,
+   "Kamre mein *sannata* ho gaya."
+  ],
+  [
+   35.36,
+   36.86,
+   "\"Maine... *padh liya.*\""
+  ],
+  [
+   37.22,
+   38.59,
+   "Tumne bhi *likha tha apna naam?*"
+  ],
+  [
+   38.99,
+   39.8,
+   "*Haan... ya na?*"
+  ],
+  [
+   40.19,
+   41.77,
+   "*Part 4, kal.*"
+  ]
+ ],
+ "clips": [
+  [
+   0.25,
+   4.15,
+   "TANYA"
+  ],
+  [
+   4.4,
+   12.63,
+   "TANYA"
+  ],
+  [
+   12.88,
+   15.8,
+   "NAAM_BACHCHA"
+  ],
+  [
+   16.05,
+   21.9,
+   "TANYA"
+  ],
+  [
+   22.15,
+   25.93,
+   "TANYA"
+  ],
+  [
+   26.18,
+   27.48,
+   "NAAM_MAA"
+  ],
+  [
+   27.67,
+   30.44,
+   "TUM"
+  ],
+  [
+   30.69,
+   35.11,
+   "TANYA"
+  ],
+  [
+   35.36,
+   36.99,
+   "NAAM_BACHCHA"
+  ],
+  [
+   37.24,
+   40.0,
+   "TANYA"
+  ],
+  [
+   40.01,
+   41.78,
+   "TANYA"
+  ]
+ ]
+}
