@@ -6,3 +6,5 @@ Before SM3 (Dec 2026): YouTube daily Shorts kept 46-65 % at 12 s, average viewed
 |---|---|---|---|---|---|---|---|---|---|
 
 Notes 2026-12-25: Part 2 openings (N/A/B) of different natural length: fit by slowing/speeding only the opening head to one common length (all three same length), the rest of the voice is identical. Final audio peak must be <= -1 dBFS: if render gives -0.7, re-encode with volume -0.6 dB + alimiter (H02 did).
+
+- 2026-12-26: Part 1 votes were under 10 (K1 one comment, H1 none), so the neutral version stays. Part 3 made: K03 openings fit via fit_open.py (pre-tighten + tempo-fit); H03 needed an extra TANYA line to reach 40 s. Screen is 720x1280 inside story.js (not 1080): place new scenes in those units. K03 B true peak was -1.0, fixed with -0.5 dB.
