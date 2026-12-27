@@ -6,6 +6,10 @@ Never make another part of the series A to G.
 
 The owner is Luckey. Every message to him: short, plain Hindi (Devanagari). Everything automatic, never "do it yourself".
 
+**Owner's order 2026-12-28 04:22 (in force for every series from L on; K and H run to 30 December exactly as planned).** He wants the channel to pass YouTube's monetization review. YouTube does not mind one style, one narrator or one intro; it refuses channels
+where "characters face the same situation with the same outcome" and where titles and descriptions are copies of each other. So: keep the ideas that the audience loves, but every new series gets **new people, a new place, a new secret and a new ending** (§7a), titles in five patterns and a description written for that one video (§6a).
+Unchanged by his wish: 2 videos a day, the times, the animation style, narrator TANYA, the A/B question at the end.
+
 ## 0. Fixed settings
 
 | What | Value |
@@ -16,7 +20,7 @@ The owner is Luckey. Every message to him: short, plain Hindi (Devanagari). Ever
 | Slots (Asia/Kolkata) | first series **12:30**, second series **18:30**, same minute on YouTube and Instagram. Long video **19:30**, YouTube only |
 | Series | 2 at a time, **6 parts each**, one part a day; the next two series start the day after |
 | Video | 1080x1920, 30 fps, 40-46 s, never over 50.0 s, -14 +-1 LUFS, true peak <= -1 dBFS; frames 0-0.2 s = the cover |
-| Voices | Speko only, `audio_synthesize` as in §4; every character his own key in `pipeline/cinema/voices.json`; narrator always `TANYA`; the hero "तुम" always `TUM` |
+| Voices | Speko only, `audio_synthesize` as in §4; every character his own key in `pipeline/cinema/voices.json`; narrator always `TANYA`; the hero "तुम" is `TUM` in K and H; **from series L on every series has its own hero voice** (new key `<S>_TUM` in voices.json, §7a) |
 | Never say / show | follow, subscribe, like; a real viewer's name, ID or comment text; invented numbers or percentages; gore |
 | Sounds | only the 13 Mixkit files of artifact `81289409-771d-4f3c-a885-f4542b9342db` (never `dark_opener`), code-made sounds, own voices |
 
@@ -45,7 +49,7 @@ State: `scripts/sm3-state.json`. Stories: `scripts/sm3-bible.md` (finished scrip
 - The end: a question with exactly two answers (cards A and B) + "पार्ट N, कल" + end card. Together <= 5 s. The last part: "नई कहानी, कल।"
 - Voice 40-44.5 s (85-100 words). Longer: cut words, never faster than 1.1x.
 - Sharing sentence in the caption: "Usey bhejo jo ..." (fits the story).
-- YouTube looks best when the title starts with the impossible fact: `<hook, the impossible half in CAPS> 😨 | <Series> Part N #shorts`, <= 100 characters.
+- Title: starts with the hook, <= 100 characters, ends `| <Series> Part N #shorts`. Never the same pattern on two videos in a row of one series, see §6a.
 
 ## 3. Pictures: how a story.js is written
 
@@ -91,17 +95,48 @@ const RULES = [...]; const END = null;
 - To move a post or change its file: Zernio `call_operation` `updatePost` `{postId, body:{scheduledFor, timezone, externalId}}` and Buffer `edit_post {postId, mode "customScheduled", dueAt}` both work (used on 2026-12-24).
 - **Instagram:** `mcp__Buffer__upload_asset {organizationId, url, name}`, wait for `ready` (`list_assets`), `mcp__Buffer__create_post {channelId, schedulingType "automatic", mode "customScheduled", dueAt "<date>T12:30:00+05:30", text, assets [{video:{id, metadata:{thumbnailOffset:100}}}], metadata {instagram:{type "reel", shouldShareToFeed true}}}`.
   The organization holds at most 10 scheduled posts and another task uses about 4: never schedule more than 2 days ahead. Limit error: tell the owner, do not delete anything that is not ours.
-- Text = the example of Part 1 (see the posts of 2026-12-25 with `get_post`): hook, 1-2 lines, question with A and B, "Comment mein batao, Part N+1 wahin se shuru hoga", "Part N+1 kal ... baje", "Usey bhejo jo ...", hashtags. Never "follow / subscribe / like".
+- Text: §6a. Never "follow / subscribe / like".
 - **Playlist per series (YouTube), through Zapier, nothing else through Zapier writes:** when Part 1 is public, check with `youtube_find_channel` that the connection is `UCvZbA4OKJh421rCrl9EAPLg` (never `UCVqIN4awG9iQS1Hk__f0Mnw`), create the public playlist "<Series> | Horror Series in Hindi" once with `youtube_make_api_mutating_request` (POST `https://www.googleapis.com/youtube/v3/playlists?part=snippet,status`), save its id in the state (`playlist`), then add every part (and at the end the long video) once it is public. One call per video. If Zapier refuses (task limit), skip it: the posts matter more.
+
+## 6a. Titles and descriptions (owner, 2026-12-28)
+
+**Titles, five patterns, by turns** (the old "... par ... 😨" pattern is on about 20 videos already, so it may be used at most once per series):
+1. A sentence somebody says in this part: `"Mujhe andar aane do, main thak gaya hoon" 😨 | ...`
+2. A question the viewer cannot shake off: `Teesri chaabi kiske paas hai? | ...`
+3. The rule: `Raat 2 baje ke baad ye ghanti mat bajana | ...`
+4. The object or place alone, short: `Wo laal sweater phir taar par tanga tha 😨 | ...`
+5. The impossible fact (the old pattern).
+The emoji is not on every title. Never "real ghost", names of films, series or games, or anything the video does not show.
+
+**Descriptions:** written new for every part, 4 to 7 lines, Hinglish: (1) what happens in exactly this part, with the name, the place or the object; (2) one detail that people notice only the second time; (3) the A/B question of this part; (4) when the next part comes; (5) from Part 2 on, the link of Part 1; (6) 3 to 5 hashtags, not always the same ones.
+Before scheduling, compare with the last 10 descriptions: if two could be swapped, write it again. The sentences "Usey bhejo jo ...", "Comment mein batao, Part N wahin se shuru hoga" are not repeated word for word.
 
 ## 7. Learning and the next series
 
 - `scripts/sm3-learning.md`, one line per part when it is 3 days old: YouTube views (Zernio `get_post_metrics`), Instagram views / average watch / 3-s skip (Metricool brand 7928361, read only: IGRE23, IGRE24, IGRE30, IGRE07 comments, IGRE21 shares), votes.
 - Only when the next series are planned (every 6 days): YouTube retention through Zapier `youtube_make_api_get_request` on `https://youtubeanalytics.googleapis.com/v2/reports` (`ids=channel==MINE`, `dimensions=elapsedVideoTimeRatio`, `metrics=audienceWatchRatio`, `filters=video==<id>`), at most 14 calls (the Zapier plan is small).
 - Targets: still watching at 12 s on YouTube > 80 % (old daily Shorts 46-65 %), average viewed > 65 % (was 49 %), Instagram 3-s skip < 35 % (was about 60 %). Ignore videos under 200 views.
-- Decide from that: which opening type, which kind of fear, which slot won. The next two series follow the winner; one of the two may try something new.
-- A new idea must have all five: (1) somebody of your own who may not be real, (2) one everyday object, (3) one night rule people know from home, (4) told to "तुम", (5) a choice with two answers in every part. Check with WebSearch that it is not already everywhere on YouTube (used up: सीटी, dead friend on WhatsApp, the alarm that rings by itself). Never retell another channel's story.
+- Decide from that: which opening type, which kind of fear, which slot won. **The two running series are always one of each engine (§7a): 12:30 APNA, 18:30 BAHAR.** After every pair write into the learning file which engine won; tell the owner, he decides whether that changes.
+- Every idea needs: one everyday object, one night rule, told to "तुम", a choice with two answers in every part, and everything in §7a. Check with WebSearch that it is not already everywhere on YouTube (used up: सीटी, dead friend on WhatsApp, the alarm that rings by itself). Never retell another channel's story.
 - Write all 6 scripts completely (as in the bible) before the first voice is made. Test every script: is the first line frightening alone? three frights before 13 s? would you comment?
+
+## 7a. The two engines, and what must be new every time (owner, 2026-12-28)
+
+What his audience watched (numbers of 2026-12-28): **Khidki** ("Never Look Outside Your Window at 2 AM", 14 parts, Instagram 29.5 lakh views, up to 20,396 comments on one part) and **Dadi Darwaze Par** (YouTube, about 6,000 views on each of the first 3 parts, best of the channel). Both begin with "somebody of your own who is not real" (Khidki: your friend stands outside the window while he sleeps beside you), so the owner is right that this idea works. But they go on in two different ways, and that is what the two engines are:
+
+- **APNA (12:30), like Dadi:** one family, one house, a few nights. Somebody of your own may not be real. Tight, everything happens at home, the secret is a family secret.
+- **BAHAR (18:30), like Khidki:** it starts with somebody or something OUTSIDE that wants in (window, gate, bus door, phone, lift). By Part 2 it becomes a **mission**: a clue in every part, a clock that runs out (5 nights, 6 stations, 3 coins), a living helper who joins you, a human culprit or an old injustice behind the ghost, and an ending that solves something. What stands outside is NOT a copy of a family member (that is the other engine). Never copy Khidki's plot (police officer, chip, gangster, sadhu, thread, mirror shadow).
+
+**New in every series, no exceptions** (write the line into the ledger `scripts/sm3-variety.md` BEFORE writing the scripts; an entry may not repeat anything from the last 8 series in the same column):
+1. **Hero:** another age (14 to 60), another face and body, not only another shirt: change at least three of hair style (spiky / curly / long / bun), hair colour, skin, glasses, moustache or beard, body size, cap or scarf, sleeves. By turns a boy, a girl, a grown man, a woman, an old person; mind the grammar of "तुम" (तुम आए / तुम आई). Own voice key `<S>_TUM`, clearly different from the last series.
+2. **The others:** by turns mother, father, brother or sister, grandparent, neighbour, teacher, driver, shopkeeper, friend, watchman ... Maa as the central person in at most one of four series. New faces and voices.
+3. **Place:** village house, city flat, train, hospital, school, shop, bus, hotel, field, river ghat, office at night ... The two running series never in the same kind of place.
+4. **Object and night rule.**
+5. **The secret (truth):** by turns a promise, a debt, a wrong done to somebody, protection that looked like a threat, a mistake of the hero, a human who only pretended, something about time ...
+6. **The ending:** by turns forgiven and at peace; the hero gives something up; the hero was wrong about who is dangerous; a human is caught; it is broken but one small sign stays; the hero stays behind so that somebody else can go; the rule is passed on to the next one. **Never the ending of one of the last 4 series.**
+7. The colours of the night (not always the same blue-violet) and at least two new sets.
+
+Before the first voice: put the summary of the two new series next to the last four. If one could be told by only changing the names, write a new one.
 
 ## 8. The daily message (SendUserMessage, Hindi, 4-6 short lines)
 
