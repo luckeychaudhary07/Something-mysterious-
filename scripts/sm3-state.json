@@ -10,7 +10,8 @@
    "made": [
     1,
     2,
-    3
+    3,
+    4
    ],
    "wide_done": [
     1,
@@ -37,8 +38,8 @@
      "file": "videos/2026-12-26/01-K-andar-kaun-hai-p02.mp4",
      "zernio": "6b2de4e02cc85fa7df77c5c1",
      "buffer": "6b2de4e82b0a871074a8dcfa",
-     "videoId": null,
-     "instagram": null,
+     "videoId": "6Q9Jb_ZTo30",
+     "instagram": "https://www.instagram.com/reel/DhZxSFvJ0Zo/",
      "vote": {
       "A": "HAAN",
       "B": "NAHI"
@@ -56,10 +57,28 @@
       "A": "DARWAZA TODO",
       "B": "SUBAH TAK RUKO"
      }
+    },
+    "4": {
+     "date": "2026-12-28",
+     "dir": "pipeline/toon25d/stories/2026-12-28-K04",
+     "file": "videos/2026-12-28/01-K-andar-kaun-hai-p04.mp4",
+     "zernio": "6b3089a9ec9eea19bc719f86",
+     "buffer": "6b3089b5eecc05c0d3cc13fa",
+     "videoId": null,
+     "instagram": null,
+     "vote": {
+      "A": "SAUDA KARO",
+      "B": "MAA KO BATAO"
+     }
     }
    },
    "votes": {
     "1": {
+     "a": 0,
+     "b": 0,
+     "used": "N"
+    },
+    "2": {
      "a": 0,
      "b": 0,
      "used": "N"
@@ -80,7 +99,8 @@
    "made": [
     1,
     2,
-    3
+    3,
+    4
    ],
    "wide_done": [
     1,
@@ -107,8 +127,8 @@
      "file": "videos/2026-12-26/02-H-ghar-ka-naam-p02.mp4",
      "zernio": "6b2de592212cc7ea8c184f93",
      "buffer": "6b2de59b1444d0e1aa22f03a",
-     "videoId": null,
-     "instagram": null,
+     "videoId": "_PojBFPlxy0",
+     "instagram": "https://www.instagram.com/reel/DhaatsHhOyg/",
      "vote": {
       "A": "PHONE KAAT DO",
       "B": "POOCHO KAUN HAI"
@@ -126,10 +146,28 @@
       "A": "HAAN, LIKHA THA",
       "B": "NAHI LIKHA"
      }
+    },
+    "4": {
+     "date": "2026-12-28",
+     "dir": "pipeline/toon25d/stories/2026-12-28-H04",
+     "file": "videos/2026-12-28/02-H-ghar-ka-naam-p04.mp4",
+     "zernio": "6b3089abea0c612a627555ef",
+     "buffer": "6b3089b5e8ca6160c7168455",
+     "videoId": null,
+     "instagram": null,
+     "vote": {
+      "A": "NAAM BOLO",
+      "B": "PHOTO JALA DO"
+     }
     }
    },
    "votes": {
     "1": {
+     "a": 0,
+     "b": 0,
+     "used": "N"
+    },
+    "2": {
      "a": 0,
      "b": 0,
      "used": "N"
