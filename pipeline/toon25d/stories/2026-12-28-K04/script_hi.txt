@@ -1,0 +1,15 @@
+### Part 4 : nobody can see you  · cover: "PHOTO MEIN" / "TUM NAHI HO!"
+Vote bar: A `DARWAZA TOD DO`, B `SUBAH TAK RUKO`
+- [open N] TANYA: तुमने दरवाज़ा पीटा... अंदर से किसी ने जवाब नहीं दिया।
+- [open A] TANYA: ज़्यादातर ने कहा: दरवाज़ा तोड़ दो। वो हिला तक नहीं।
+- [open B] TANYA: ज़्यादातर ने कहा: सुबह तक रुको। पर सुबह बहुत दूर थी।
+- TANYA: तुम पड़ोस में भागे। अंकल ने दरवाज़ा खोला।
+- PADOSI: कौन है? ... यहाँ तो कोई नहीं।
+- TANYA: वो तुम्हारे आर-पार देख रहे थे। तुमने फ़ोन खोला। हर फ़ोटो में... तुम्हारी जगह खाली थी।
+- TANYA: फिर उस खाली जगह में... कोई और दिखने लगा।   ← scare: photo by photo his face fills the empty place, smiling
+- TANYA: तुम्हारी उँगलियाँ धुँधली हो रही थीं। तभी माँ का फ़ोन आया।
+- ANDAR_WALA: चार बजे तक। फिर तुम किसी को याद नहीं रहोगे।
+- TUM: तुम हो कौन?
+- ANDAR_WALA: वही... जिसने उस दिन छत पर तुम्हारा हाथ पकड़ा था।
+- [short] TANYA: उससे सौदा करोगे... या माँ को सब बताओगे?
+- [short] TANYA: पार्ट पाँच, कल।     Vote: A SAUDA KARO / B MAA KO BATAO

@@ -1,0 +1,134 @@
+[
+ {
+  "seg": 0,
+  "w0": 0,
+  "w1": 8,
+  "cap": "Sabse zyada logon ne kaha: *darwaza tod do.*"
+ },
+ {
+  "seg": 0,
+  "w0": 8,
+  "w1": 12,
+  "cap": "Wo *hila tak nahin.*"
+ },
+ {
+  "seg": 1,
+  "w0": 0,
+  "w1": 4,
+  "cap": "Tum *padosi ke ghar* bhaage."
+ },
+ {
+  "seg": 1,
+  "w0": 4,
+  "w1": 8,
+  "cap": "Uncle ne *darwaza khola.*"
+ },
+ {
+  "seg": 2,
+  "w0": 0,
+  "w1": 2,
+  "cap": "\"*Kaun hai?*"
+ },
+ {
+  "seg": 2,
+  "w0": 2,
+  "w1": 7,
+  "cap": "Yahan to *koi nahin hai.*\""
+ },
+ {
+  "seg": 3,
+  "w0": 0,
+  "w1": 6,
+  "cap": "Wo *aar-paar dekh* rahe the."
+ },
+ {
+  "seg": 3,
+  "w0": 6,
+  "w1": 9,
+  "cap": "Tumne *phone khola.*"
+ },
+ {
+  "seg": 3,
+  "w0": 9,
+  "w1": 12,
+  "cap": "Har photo mein..."
+ },
+ {
+  "seg": 3,
+  "w0": 12,
+  "w1": 16,
+  "cap": "Tumhari *jagah khaali* thi."
+ },
+ {
+  "seg": 4,
+  "w0": 0,
+  "w1": 5,
+  "cap": "Phir us *khaali jagah* mein..."
+ },
+ {
+  "seg": 4,
+  "w0": 5,
+  "w1": 9,
+  "cap": "*Koi aur* dikhne laga."
+ },
+ {
+  "seg": 5,
+  "w0": 0,
+  "w1": 6,
+  "cap": "Tumhari *ungliyan dhundhli* ho rahi thin."
+ },
+ {
+  "seg": 5,
+  "w0": 6,
+  "w1": 11,
+  "cap": "Tabhi *Maa ka phone* aaya."
+ },
+ {
+  "seg": 6,
+  "w0": 0,
+  "w1": 3,
+  "cap": "\"*Chaar baje* tak."
+ },
+ {
+  "seg": 6,
+  "w0": 3,
+  "w1": 10,
+  "cap": "Phir tum *kisi ko yaad nahin* rahoge.\""
+ },
+ {
+  "seg": 7,
+  "w0": 0,
+  "w1": 3,
+  "cap": "\"Tum *ho kaun?*\""
+ },
+ {
+  "seg": 8,
+  "w0": 0,
+  "w1": 2,
+  "cap": "\"*Wahi...*"
+ },
+ {
+  "seg": 8,
+  "w0": 2,
+  "w1": 10,
+  "cap": "jisne us din *chhat par* tumhara *haath pakda tha.*\""
+ },
+ {
+  "seg": 9,
+  "w0": 0,
+  "w1": 3,
+  "cap": "*Usse sauda karoge...*"
+ },
+ {
+  "seg": 9,
+  "w0": 3,
+  "w1": 8,
+  "cap": "ya *Maa ko sab* bataoge?"
+ },
+ {
+  "seg": 10,
+  "w0": 0,
+  "w1": 3,
+  "cap": "*Part 5, kal.*"
+ }
+]

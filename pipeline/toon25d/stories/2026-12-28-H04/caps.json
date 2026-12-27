@@ -1,0 +1,182 @@
+{
+ "D_voice": 42.22,
+ "caps": [
+  [
+   0.23,
+   2.31,
+   "Ab uske paas *sab naam* the..."
+  ],
+  [
+   2.57,
+   3.92,
+   "Aur *tumhara ghar ka naam* bhi."
+  ],
+  [
+   4.2,
+   5.77,
+   "Maa ne *purana sanduk* khola."
+  ],
+  [
+   6.32,
+   7.88,
+   "Photo mein *teen bachche* the."
+  ],
+  [
+   8.28,
+   10.59,
+   "Ek ka chehra... *khurcha hua* tha."
+  ],
+  [
+   10.81,
+   12.16,
+   "\"Maa, *ye kaun hai?*\""
+  ],
+  [
+   12.43,
+   14.16,
+   "\"Tumhare Papa ka *chhota bhai.*"
+  ],
+  [
+   14.54,
+   15.91,
+   "*Saat saal* ka tha.\""
+  ],
+  [
+   16.07,
+   18.58,
+   "*Chalis saal pehle* aisi hi raat."
+  ],
+  [
+   18.98,
+   20.77,
+   "Kisi ne use *ghar ke naam* se bulaya."
+  ],
+  [
+   21.17,
+   22.19,
+   "Usne *jawab diya.*"
+  ],
+  [
+   22.4,
+   23.09,
+   "\"*Aaya...*\""
+  ],
+  [
+   23.37,
+   25.03,
+   "Aur wo *phir kabhi nahin mila.*"
+  ],
+  [
+   25.42,
+   27.98,
+   "Sanduk mein bas *ek chhoti chappal* bachi thi."
+  ],
+  [
+   28.17,
+   29.18,
+   "\"Tab se *is ghar mein*"
+  ],
+  [
+   29.2,
+   30.64,
+   "uska *naam lena mana* hai.\""
+  ],
+  [
+   30.83,
+   32.44,
+   "Tabhi *photo wale bachche* ne..."
+  ],
+  [
+   32.75,
+   34.17,
+   "*Sir ghumakar* tumhein dekha."
+  ],
+  [
+   34.36,
+   35.47,
+   "\"Mera *naam*..."
+  ],
+  [
+   35.84,
+   37.12,
+   "*kisi ko yaad* hai?\""
+  ],
+  [
+   37.42,
+   38.8,
+   "*Uska naam bologe...*"
+  ],
+  [
+   39.0,
+   40.26,
+   "ya *photo jala doge?*"
+  ],
+  [
+   40.59,
+   41.93,
+   "*Part 5, kal.*"
+  ]
+ ],
+ "clips": [
+  [
+   0.25,
+   4.05,
+   "TANYA"
+  ],
+  [
+   4.2,
+   10.68,
+   "TANYA"
+  ],
+  [
+   10.83,
+   12.3,
+   "TUM"
+  ],
+  [
+   12.45,
+   15.94,
+   "NAAM_MAA"
+  ],
+  [
+   16.09,
+   22.27,
+   "TANYA"
+  ],
+  [
+   22.42,
+   23.24,
+   "NAAM_BACHCHA"
+  ],
+  [
+   23.39,
+   28.03,
+   "TANYA"
+  ],
+  [
+   28.18,
+   30.69,
+   "NAAM_MAA"
+  ],
+  [
+   30.84,
+   34.22,
+   "TANYA"
+  ],
+  [
+   34.37,
+   37.25,
+   "NAAM_BACHCHA"
+  ],
+  [
+   37.4,
+   40.45,
+   "TANYA"
+  ],
+  [
+   40.6,
+   42.22,
+   "TANYA"
+  ]
+ ]
+}

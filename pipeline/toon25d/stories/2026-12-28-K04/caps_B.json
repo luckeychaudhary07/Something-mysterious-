@@ -1,0 +1,172 @@
+{
+ "D_voice": 40.64,
+ "caps": [
+  [
+   0.24,
+   2.3,
+   "Zyadatar ne kaha: *subah tak ruko.*"
+  ],
+  [
+   2.6,
+   3.59,
+   "Par *subah door thi.*"
+  ],
+  [
+   3.84,
+   4.92,
+   "Tum *padosi ke ghar* bhaage."
+  ],
+  [
+   5.19,
+   6.36,
+   "Uncle ne *darwaza khola.*"
+  ],
+  [
+   6.74,
+   7.37,
+   "\"*Kaun hai?*"
+  ],
+  [
+   7.76,
+   9.51,
+   "Yahan to *koi nahin hai.*\""
+  ],
+  [
+   9.68,
+   11.54,
+   "Wo *aar-paar dekh* rahe the."
+  ],
+  [
+   11.94,
+   12.83,
+   "Tumne *phone khola.*"
+  ],
+  [
+   13.53,
+   14.51,
+   "Har photo mein..."
+  ],
+  [
+   15.18,
+   16.5,
+   "Tumhari *jagah khaali* thi."
+  ],
+  [
+   16.68,
+   18.65,
+   "Phir us *khaali jagah* mein..."
+  ],
+  [
+   19.05,
+   20.23,
+   "*Koi aur* dikhne laga."
+  ],
+  [
+   20.5,
+   22.99,
+   "Tumhari *ungliyan dhundhli* ho rahi thin."
+  ],
+  [
+   23.39,
+   24.63,
+   "Tabhi *Maa ka phone* aaya."
+  ],
+  [
+   24.89,
+   26.29,
+   "\"*Chaar baje* tak."
+  ],
+  [
+   26.69,
+   29.57,
+   "Phir tum *kisi ko yaad nahin* rahoge.\""
+  ],
+  [
+   29.79,
+   30.7,
+   "\"Tum *ho kaun?*\""
+  ],
+  [
+   31.08,
+   33.17,
+   "\"*Wahi...*"
+  ],
+  [
+   33.53,
+   35.91,
+   "jisne us din *chhat par* tumhara *haath pakda tha.*\""
+  ],
+  [
+   36.14,
+   37.43,
+   "*Usse sauda karoge...*"
+  ],
+  [
+   37.65,
+   38.82,
+   "ya *Maa ko sab* bataoge?"
+  ],
+  [
+   39.22,
+   40.64,
+   "*Part 5, kal.*"
+  ]
+ ],
+ "clips": [
+  [
+   0.25,
+   3.69,
+   "TANYA"
+  ],
+  [
+   3.84,
+   6.61,
+   "TANYA"
+  ],
+  [
+   6.76,
+   9.54,
+   "PADOSI"
+  ],
+  [
+   9.69,
+   16.54,
+   "TANYA"
+  ],
+  [
+   16.69,
+   20.36,
+   "TANYA"
+  ],
+  [
+   20.51,
+   24.75,
+   "TANYA"
+  ],
+  [
+   24.9,
+   29.65,
+   "ANDAR_WALA"
+  ],
+  [
+   29.8,
+   30.95,
+   "TUM"
+  ],
+  [
+   31.1,
+   36.01,
+   "ANDAR_WALA"
+  ],
+  [
+   36.16,
+   39.05,
+   "TANYA"
+  ],
+  [
+   39.2,
+   40.64,
+   "TANYA"
+  ]
+ ]
+}

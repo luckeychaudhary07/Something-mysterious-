@@ -1,0 +1,146 @@
+[
+ {
+  "seg": 0,
+  "w0": 0,
+  "w1": 6,
+  "cap": "Zyadatar logon ne kaha: *nahin likha.*"
+ },
+ {
+  "seg": 0,
+  "w0": 6,
+  "w1": 9,
+  "cap": "Wo *bach gaye.*"
+ },
+ {
+  "seg": 0,
+  "w0": 9,
+  "w1": 11,
+  "cap": "*Tum nahin.*"
+ },
+ {
+  "seg": 1,
+  "w0": 0,
+  "w1": 5,
+  "cap": "Maa ne *purana sanduk* khola."
+ },
+ {
+  "seg": 1,
+  "w0": 5,
+  "w1": 10,
+  "cap": "Photo mein *teen bachche* the."
+ },
+ {
+  "seg": 1,
+  "w0": 10,
+  "w1": 16,
+  "cap": "Ek ka chehra... *khurcha hua* tha."
+ },
+ {
+  "seg": 2,
+  "w0": 0,
+  "w1": 4,
+  "cap": "\"Maa, *ye kaun hai?*\""
+ },
+ {
+  "seg": 3,
+  "w0": 0,
+  "w1": 5,
+  "cap": "\"Tumhare Papa ka *chhota bhai.*"
+ },
+ {
+  "seg": 3,
+  "w0": 5,
+  "w1": 9,
+  "cap": "*Saat saal* ka tha.\""
+ },
+ {
+  "seg": 4,
+  "w0": 0,
+  "w1": 6,
+  "cap": "*Chalis saal pehle* aisi hi raat."
+ },
+ {
+  "seg": 4,
+  "w0": 6,
+  "w1": 14,
+  "cap": "Kisi ne use *ghar ke naam* se bulaya."
+ },
+ {
+  "seg": 4,
+  "w0": 14,
+  "w1": 17,
+  "cap": "Usne *jawab diya.*"
+ },
+ {
+  "seg": 5,
+  "w0": 0,
+  "w1": 1,
+  "cap": "\"*Aaya...*\""
+ },
+ {
+  "seg": 6,
+  "w0": 0,
+  "w1": 6,
+  "cap": "Aur wo *phir kabhi nahin mila.*"
+ },
+ {
+  "seg": 6,
+  "w0": 6,
+  "w1": 14,
+  "cap": "Sanduk mein bas *ek chhoti chappal* bachi thi."
+ },
+ {
+  "seg": 7,
+  "w0": 0,
+  "w1": 5,
+  "cap": "\"Tab se *is ghar mein*"
+ },
+ {
+  "seg": 7,
+  "w0": 5,
+  "w1": 10,
+  "cap": "uska *naam lena mana* hai.\""
+ },
+ {
+  "seg": 8,
+  "w0": 0,
+  "w1": 5,
+  "cap": "Tabhi *photo wale bachche* ne..."
+ },
+ {
+  "seg": 8,
+  "w0": 5,
+  "w1": 9,
+  "cap": "*Sir ghumakar* tumhein dekha."
+ },
+ {
+  "seg": 9,
+  "w0": 0,
+  "w1": 2,
+  "cap": "\"Mera *naam*..."
+ },
+ {
+  "seg": 9,
+  "w0": 2,
+  "w1": 6,
+  "cap": "*kisi ko yaad* hai?\""
+ },
+ {
+  "seg": 10,
+  "w0": 0,
+  "w1": 3,
+  "cap": "*Uska naam bologe...*"
+ },
+ {
+  "seg": 10,
+  "w0": 3,
+  "w1": 7,
+  "cap": "ya *photo jala doge?*"
+ },
+ {
+  "seg": 11,
+  "w0": 0,
+  "w1": 3,
+  "cap": "*Part 5, kal.*"
+ }
+]
