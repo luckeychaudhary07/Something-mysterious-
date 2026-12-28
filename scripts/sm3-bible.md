@@ -191,5 +191,193 @@ Vote bar: A `MAA KO PUKARO`, B `USKA NAAM LO`
 
 ---
 
-## Next series (Part 1s on 31 Dec 2026, and again every 6 days)
-Written by the 08:47 run when it is preparing Part 5 (that is two days before the last part goes out). How to choose: `SM3_RUNBOOK.md` §7 and **§7a (new since 2026-12-28)**: L = engine APNA at 12:30, M = engine BAHAR at 18:30; first the ledger line in `scripts/sm3-variety.md`, then the scripts. Add them here in the same form (truth, rule, object, cast, clues, all 6 finished scripts), next free letters L, M, N, P, Q, R, S, T...
+## Series L "Aakhri Naap" (12:30, engine APNA, 6 parts, 31 Dec 2026 to 5 Jan 2027, long video 6 Jan 2027 19:30)
+
+Written 2026-12-28 under the owner's order of that day; ledger line in `scripts/sm3-variety.md` (written first). Nothing here repeats K, H, Dadi or Khidki: the hero is a woman of 50, the place is a tailor's shop with the flat above it, the "somebody of your own" is a husband who died three years ago and sits at the dinner table, the ending is a sacrifice.
+
+You are a widow who runs the family tailoring shop. Your dead husband Kishan sits at the dinner table and takes your daughter's measure with the old tape. Everybody at the table treats it as normal. The tape shows red numbers: nights.
+- **Night rule:** शटर गिरने के बाद, फ़ीता किसी को छूने मत देना।  **Object:** the yellow measuring tape (फ़ीता) with red numbers.
+- **Truth (a debt):** three years ago the shop caught fire, the shutter jammed. Kishan begged the tape for 20 more years "for the shop and the family". The tape gave them, but the interest is paid in the days of the family: it measures one person, takes the days, and the thing at the table stays "alive" on them. Babuji (his father) dropped that shutter that night and has kept the key since.
+- **Real vs. not real:** the real Kishan had a burnt LEFT hand (scar). The one at the table has a clean left hand and no reflection in steel.
+- **Ending (the hero gives something up):** you measure yourself and give your own 20 years. Your hair turns white, your breath is heavy, the family is safe, Kishan says sorry and goes. One small sign stays: the tape hangs on its nail and the first morning customer's number lights up.
+- **Voices:** `L_TUM` = husky, low, tired woman of 50 (new, not the young TUM); `L_PATI` = calm warm man of 55, a little too gentle; `L_BETI` = bright girl of 16 (Tanvi); `L_BABUJI` = old, breathy, cracked man of 80. Narrator TANYA. Add all four to `pipeline/cinema/voices.json` (clearly different from TUM, NAAM_MAA, ANDAR_MAA, PADOSI).
+- **Cast constants:** `L_TUM`: skin `#8a5a3c`, heavy build (body width x1.25), short cropped salt-and-pepper hair `#9b9690`, round red glasses `#b02a3c`, mustard kurta `#d9a620` under an olive cardigan `#6b7a3a`, yellow tape `#e8d9a0` around the neck. `L_PATI`: thin man, thick black moustache, skin too pale and waxy `#c9b79a`, white kurta `#e8e4d8`, LEFT hand clean. `L_BETI`: long black plait, maroon school kurta `#8a2f3a`, sneakers. `L_BABUJI`: bald, thick round glasses, white dhoti and shawl, stick.
+- **Colours of the night:** sodium orange `#e8923a` and sick green `#5f8f5a` (tube light), NOT the blue-violet of K and H. **New sets (all new):** tailor shop inside (machine with a green lamp, hangers, shutter), flat dining room (steel plates, one empty chair), market lane at night (rolled-down shutters, one orange lamp), stairwell, roof with the water tank.
+- **Clues:** Part 1 the left hand has no scar; Part 2 the steel plate shows an empty chair; Part 3 the hanging kurtas have dates; Part 4 the debt of 20 years; Part 5 "who gives their own measure first, is settled first"; Part 6 payment.
+
+### Part 1 `L01` : the hook. Cover: "PAPA NAAP" / "LE RAHE HAIN!"
+Vote bar: A `FEETA CHHEENO`, B `CHUP RAHO`
+- TANYA: तीन साल पहले तुमने जिसकी चिता जलाई थी... आज वो खाने की मेज़ पर बैठा था।
+- L_PATI: तन्वी, इधर आ। तेरा नाप ले लूँ।
+- TANYA: बेटी हँसकर खड़ी हो गई। बाबूजी थाली देखते रहे। शटर गिरा हुआ था। और नियम था: शटर गिरने के बाद, फ़ीता किसी को मत छूने देना।
+- TANYA: फ़ीते पर लाल अंक चमके। तीन।
+- L_BETI: पापा, ये तीन क्या है?
+- L_PATI: तीन रातें, बेटा। फिर तेरा नाप पूरा।   ← scare: his shadow on the wall is taller than he is and holds a pair of scissors that he does not hold
+- TANYA: तुमने उसके बाएँ हाथ को देखा। जलने का निशान... वहाँ था ही नहीं।
+- [short] TANYA: फ़ीता छीन लोगी... या अभी चुप रहोगी?
+- [short] TANYA: पार्ट दो, कल।     Vote: A FEETA CHHEENO / B CHUP RAHO
+
+### Part 2 `L02` : the plate shows an empty chair · cover: "THAALI MEIN" / "PAPA NAHI!"
+Vote bar: A `FEETA CHHEEN LO`, B `CHUP RAHO`
+- [open N] TANYA: तुमने फ़ीता खींचा... और वो तुम्हारे हाथ में धड़कने लगा।
+- [open A] TANYA: ज़्यादातर ने कहा: फ़ीता छीन लो। तुमने छीना... और वो धड़कने लगा।
+- [open B] TANYA: ज़्यादातर ने कहा: चुप रहो। पर फ़ीता ख़ुद तुम्हारे हाथ में आ गया।
+- TANYA: फ़ीते पर तीन नाम थे। तन्वी, तीन। बाबूजी, नौ। और तुम्हारा... ख़ाली।
+- L_PATI: तुम्हारा नाप सबसे आख़िर में होगा।
+- TANYA: तुमने स्टील की थाली में देखा। उसमें तुम थीं, बेटी थी, बाबूजी थे। पापा की कुर्सी... ख़ाली थी।   ← scare
+- L_BETI: माँ, पापा से डर क्यों रही हो?
+- L_PATI: दिखता नहीं हूँ। पर नापता तो हूँ।
+- L_BABUJI: बहू... दुकान की चाबी मेरे पास है।
+- [short] TANYA: बाबूजी से पूछोगी... या ख़ुद दुकान खोलोगी?
+- [short] TANYA: पार्ट तीन, कल।     Vote: A BABUJI SE POOCHO / B DUKAAN KHOLO
+
+### Part 3 `L03` : three white kurtas · cover: "TEESRI PARCHI" / "TUMHARA NAAM!"
+Vote bar: A `BABUJI SE POOCHO`, B `DUKAAN KHOLO`
+- [open N] TANYA: तुम सीढ़ियों पर पहुँचीं... बाबूजी अँधेरे में चाबी लिए बैठे थे।
+- [open A] TANYA: ज़्यादातर ने कहा: बाबूजी से पूछो। वो चाबी लिए पहले से बैठे थे।
+- [open B] TANYA: ज़्यादातर ने कहा: दुकान खोलो। पर चाबी बाबूजी के हाथ में थी।
+- L_BABUJI: बहू, उस रात शटर मैंने गिराया था। अब चलो।
+- TANYA: दुकान में तीन सफ़ेद कुर्ते टँगे थे। हर पर एक पर्ची। तन्वी। बाबूजी। और तीसरी पर तुम्हारा नाम।
+- TANYA: पर्चियों पर तारीख़ थी। तन्वी वाली पर... परसों की।
+- TANYA: सिलाई मशीन अपने आप चल पड़ी। सुई ने तन्वी के कुर्ते पर आख़िरी टाँका लगाया।   ← scare
+- L_BABUJI: किशन ने आग वाली रात कुछ माँगा था। ये उसी का हिसाब है।
+- [short] TANYA: कुर्ता जला दोगी... या फ़ीते से बात करोगी?
+- [short] TANYA: पार्ट चार, कल।     Vote: A KURTA JALAO / B FEETE SE BAAT
+
+### Part 4 `L04` : twenty years on credit · cover: "BEES SAAL" / "UDHAAR!"
+Vote bar: A `KURTA JALA DO`, B `FEETE SE BAAT`
+- [open N] TANYA: तुमने माचिस जलाई। पर कुर्ते पर लौ बैठी ही नहीं।
+- [open A] TANYA: ज़्यादातर ने कहा: कुर्ता जला दो। तुमने जलाया... पर लौ बैठी ही नहीं।
+- [open B] TANYA: ज़्यादातर ने कहा: फ़ीते से बात करो। तुमने की... और कुर्ता काँप उठा।
+- TANYA: फ़ीते पर तन्वी का अंक एक घट गया। अब दो।
+- L_PATI: जलाओ, तब भी नापेगा। मैंने इसी से बीस साल उधार लिए थे।
+- TANYA: उस रात शटर जाम था। आग बढ़ रही थी। किशन ने माँगा... दुकान और परिवार के लिए, बीस साल।
+- L_PATI: पर ब्याज में तुम सबके दिन जाते हैं।
+- TANYA: उसका चेहरा फ़ीते के अंकों में पिघलने लगा। आँखों की जगह... दो शून्य।   ← scare
+- [short] TANYA: फ़ीता काट दोगी... या पूरी बात सुनोगी?
+- [short] TANYA: पार्ट पाँच, कल।     Vote: A FEETA KAAT DO / B POORI BAAT SUNO
+
+### Part 5 `L05` : Babuji's empty chair · cover: "BABUJI KI" / "KURSI KHAALI!"
+Vote bar: A `FEETA KAAT DO`, B `POORI BAAT SUNO`
+- [open N] TANYA: तुम फ़ीते की तरफ़ बढ़ीं... तभी रसोई में कुछ गिरा।
+- [open A] TANYA: ज़्यादातर ने कहा: फ़ीता काट दो। कैंची चली... पर फ़ीता कटा ही नहीं।
+- [open B] TANYA: ज़्यादातर ने कहा: पूरी बात सुनो। और सुनते-सुनते... बाबूजी ग़ायब हो गए।
+- TANYA: बाबूजी की कुर्सी ख़ाली थी। चश्मा मेज़ पर रखा था। फ़ीते पर उनके आगे... शून्य।
+- L_BETI: माँ! मेरा अंक एक है।
+- L_PATI: कल रात तन्वी का नाप पूरा होगा।
+- TANYA: तुमने बेटी को पीछे छिपाया। पर फ़ीता दीवार के आर-पार निकलकर उसे नाप रहा था।   ← scare
+- TANYA: एक रास्ता था। जो अपना नाप ख़ुद दे, उसका हिसाब पहले होता है।
+- [short] TANYA: ख़ुद नाप दोगी... या बेटी को छिपाओगी?
+- [short] TANYA: आख़िरी पार्ट, कल।     Vote: A KHUD NAAP DO / B BETI KO CHHUPAO
+
+### Part 6 (last) `L06` : the last measure · cover: "AAKHRI" / "NAAP!"
+Vote bar: A `KHUD NAAP DO`, B `BETI KO CHHUPAO`
+- [open N] TANYA: आख़िरी रात। शटर गिरा। और फ़ीता तुम्हारे सामने खुल गया।
+- [open A] TANYA: ज़्यादातर ने कहा: ख़ुद नाप दो। तुमने फ़ीता गले से उतार लिया।
+- [open B] TANYA: ज़्यादातर ने कहा: बेटी को छिपाओ। पर छिपाने की जगह ही नहीं बची।
+- TANYA: तुमने फ़ीता अपनी कमर पर लपेटा। अंक घूमने लगे... बीस।
+- L_PATI: रुक जाओ। ये सब मैंने तुम्हारे लिए माँगा था।
+- L_TUM: तो अब मैं माँगती हूँ। मेरे बीस साल ले लो।
+- TANYA: फ़ीता कस गया। तुम्हारे बाल सफ़ेद होने लगे। साँस भारी हो गई।
+- L_PATI: माफ़ करना।   ← he says it crying and goes out like smoke, the chair stays empty
+- TANYA: बाबूजी की कुर्सी भरी थी। तन्वी का अंक मिट चुका था।
+- TANYA: सुबह शटर उठा। फ़ीता खूँटी पर टँगा था। और पहले ग्राहक के आते ही... उस पर एक नया अंक चमका।   ← scare
+- [short] TANYA: नई कहानी, कल।     End card: "TUM HOTE TOH / KITNE SAAL DETE?" button `NAYI KAHANI KAL`
+
+---
+
+## Series M "Aakhri Phera" (18:30, engine BAHAR, 6 parts, 31 Dec 2026 to 5 Jan 2027, long video 7 Jan 2027 19:30)
+
+You are an old ferryman. At midnight somebody in the river takes hold of your boat and asks to be taken across: a drowned woman from the old bridge that collapsed. She says "thirty-one of us, five nights". By Part 2 it is a mission: every night one proof of why the bridge fell, a living helper (the tea-stall girl Rubi) joins you, the clock is the fifth night (the bridge's anniversary), the culprit is a human contractor, and the ending solves it.
+- **Night rule:** लालटेन की लौ नीली हो तो किसी को नाव में मत उठाना।  **Object:** the boat's lantern (orange flame that turns blue near them).
+- **Truth (an old injustice):** the bridge was built with sand instead of cement by contractor Thakur Seth. The night-guard Raghu saw it, wrote it down and tried to stop the bus; nobody listened. 31 drowned (30 passengers and Raghu). Seth buried the case. The 31st (Raghu) cannot cross until the page of the ledger is spoken aloud.
+- **Not a family copy:** what stands outside is a stranger. Rubi's mother is one of the 31 (Rubi finds out in Part 5). Never Khidki's plot.
+- **Mission, one clue per part:** P1 a broken red bangle and the number 31; P2 the fourth pillar is full of sand, the plate "Thakur Builders"; P3 the ledger page (300 bags billed, 40 used) with Raghu's name; P4 the photo of the page on Rubi's phone and Seth's ankle held from the water; P5 the 31 hands; P6 the page glows on the water, Seth confesses, the real police come, 31 cross, the lantern is passed to Rubi.
+- **Clock:** five nights; on the fifth night the water takes "the one in the boat" if nobody has crossed.
+- **Voices:** `M_TUM` = old, slow, gravelly ferryman of 62 (new, not TUM); `M_RUBI` = quick, brave girl of 14; `M_DOOBI` = hollow wet whisper of a woman (the dead, "हम"); `M_SETH` = smooth, heavy, sweet-talking man of 55. Narrator TANYA. Add all four to `pipeline/cinema/voices.json`.
+- **Cast constants:** `M_TUM`: bald, white towel `#c9c0b0` knotted on the head, long white beard `#e8e8e0`, thin dark body (skin `#6a4630`), grey vest `#cfcfc0`, checked lungi `#3b5a6a`. `M_RUBI`: two plaits, orange frock `#e0742a`, torch, swimming goggles pushed up on the forehead. `M_DOOBI`: pale `#b8c9c0`, wet green saree `#2f6a50`, hair over one side of the face, broken red bangle. `M_SETH`: fat, cap, white kurta, gold chain, thick moustache, two men with ropes.
+- **Colours of the night:** teal-green mist `#2f6f66` and lantern orange `#ffb347`, the flame turns blue `#5ab8ff`. **New sets (all new):** river with the boat and the lantern (water art), ghat with tea stall and steps, the broken bridge with the fourth pillar and its crack, contractor's godown with cement sacks on the bank, the ghat at dawn (Part 6).
+
+### Part 1 `M01` : the hand on the boat. Cover: "NAAV PAR" / "KISKA HAATH?"
+Vote bar: A `UTHA LO`, B `CHAPPU CHALAO`
+- TANYA: रात के बारह बजे, नदी में से किसी ने तुम्हारी नाव का किनारा पकड़ लिया।
+- TANYA: गीली उँगलियाँ। हाथ में टूटी चूड़ी। और लालटेन की लौ... नीली हो गई।
+- M_DOOBI: पार करा दोगे? बस पाँच रातें हैं।
+- TANYA: तुम्हारा नियम था: लौ नीली हो, तो किसी को नाव में मत उठाना।
+- TANYA: नाव डगमगाई। और पानी में से... इकतीस हाथ ऊपर उठे।   ← scare
+- M_DOOBI: इकतीस हैं हम। पुल तक ले चलो।
+- [short] TANYA: उसे उठा लोगे... या चप्पू चलाकर भाग जाओगे?
+- [short] TANYA: पार्ट दो, कल।     Vote: A UTHA LO / B CHAPPU CHALAO
+
+### Part 2 `M02` : the fourth pillar · cover: "PUL KE KHAMBE" / "MEIN RET!"
+Vote bar: A `UTHA LO`, B `CHAPPU CHALAO`
+- [open N] TANYA: तुम चप्पू चलाते रहे... और नाव ख़ुद पुल की तरफ़ मुड़ गई।
+- [open A] TANYA: ज़्यादातर ने कहा: उठा लो। तुमने उठाया... और उसका वज़न कुछ नहीं था।
+- [open B] TANYA: ज़्यादातर ने कहा: चप्पू चलाओ। तुमने चलाया... और नाव फिर भी पुल की तरफ़ मुड़ गई।
+- TANYA: टूटे पुल का चौथा खंभा। उसकी दरार से रेत बह रही थी... सीमेंट नहीं।
+- M_RUBI: दादाजी! रुकिए! मैं भी चलूँगी।
+- TANYA: घाट की चायवाली रुबी तैरकर आई थी। हाथ में टॉर्च।
+- M_RUBI: मेरी अम्मी भी उसी बस में थीं।
+- TANYA: खंभे पर जंग लगी तख़्ती: ठाकुर बिल्डर्स। और उसके पीछे, पानी में, एक टिन का डिब्बा।
+- M_DOOBI: हर रात एक सबूत। आज यही।   ← scare: from the crack a wet hand pushes the box out
+- [short] TANYA: डिब्बा खोलोगे... या पहले रुबी को घर भेजोगे?
+- [short] TANYA: पार्ट तीन, कल।     Vote: A DABBA KHOLO / B RUBI KO BHEJO
+
+### Part 3 `M03` : the ledger page · cover: "TIN KE DIBBE" / "MEIN KYA?"
+Vote bar: A `DABBA KHOLO`, B `RUBI KO BHEJO`
+- [open N] TANYA: डिब्बे का ताला गल चुका था... और ढक्कन अपने आप खुल गया।
+- [open A] TANYA: ज़्यादातर ने कहा: डिब्बा खोलो। ढक्कन खुला... और काग़ज़ सूखे थे।
+- [open B] TANYA: ज़्यादातर ने कहा: रुबी को भेजो। वो नहीं गई। और डिब्बा ख़ुद खुल गया।
+- TANYA: अंदर बही का एक पन्ना था। सीमेंट तीन सौ बोरी, बिल में। लगी... सिर्फ़ चालीस।
+- M_RUBI: यानी पुल रेत से बना था!
+- TANYA: नीचे काँपते अक्षरों में लिखा था: रघु, चौकीदार। और नाव के पास पानी पर... एक आदमी खड़ा था।   ← scare, his feet are not there
+- M_DOOBI: इकतीसवाँ रघु है। उसने सबको रोका था।
+- TANYA: तभी गोदाम में बत्ती जली। कोई तुम्हारी नाव पर टॉर्च मार रहा था।
+- [short] TANYA: पन्ना पुलिस को दोगे... या गोदाम पर जाओगे?
+- [short] TANYA: पार्ट चार, कल।     Vote: A PULIS KO DO / B GODAAM PAR JAO
+
+### Part 4 `M04` : Seth on the ghat · cover: "SETH NE" / "PANNA MAANGA!"
+Vote bar: A `PULIS KO DO`, B `GODAAM PAR JAO`
+- [open N] TANYA: टॉर्च की रोशनी नाव पर टिकी रही... और सेठ घाट पर उतर आया।
+- [open A] TANYA: ज़्यादातर ने कहा: पुलिस को दो। पर थाने का रास्ता सेठ के घाट से होकर जाता था।
+- [open B] TANYA: ज़्यादातर ने कहा: गोदाम पर जाओ। और सेठ वहाँ पहले से खड़ा था।
+- M_SETH: बूढ़े, वो पन्ना दे दो। दस लाख, नक़द।
+- TANYA: तुमने पन्ना कुर्ते में छिपाया। लालटेन की लौ नीली थी।
+- M_SETH: जिसने बोला, वो पानी में है। तुम भी...
+- TANYA: उसने नाव की रस्सी खोल दी। पर पानी के अंदर से किसी ने उसका टखना पकड़ लिया।   ← scare
+- M_RUBI: दादाजी, पन्ने की फ़ोटो मेरे फ़ोन में है।
+- TANYA: चौथी रात ख़त्म हुई। कल पाँचवीं थी।
+- [short] TANYA: सेठ को घाट पर बुलाओगे... या दरोग़ा को?
+- [short] TANYA: पार्ट पाँच, कल।     Vote: A SETH KO BULAO / B DAROGA KO BULAO
+
+### Part 5 `M05` : the fifth night · cover: "PAANCHVIN" / "RAAT!"
+Vote bar: A `SETH KO BULAO`, B `DAROGA KO BULAO`
+- [open N] TANYA: पाँचवीं रात। घाट पर भीड़ नहीं थी... बस सेठ था।
+- [open A] TANYA: ज़्यादातर ने कहा: सेठ को बुलाओ। वो ख़ुद आ गया।
+- [open B] TANYA: ज़्यादातर ने कहा: दरोग़ा को बुलाओ। पर दरोग़ा सेठ की गाड़ी में आया।
+- TANYA: उसके साथ दो आदमी थे। हाथ में मोटी रस्सी। और उसकी नज़र सीधे तुम्हारी नाव पर थी।
+- M_SETH: बूढ़े की नाव डूबेगी। हादसा होगा।
+- TANYA: रुबी ने तुम्हारा हाथ पकड़ा। लालटेन बुझ गई... और चारों तरफ़ से इकतीस हाथ उठे।   ← scare
+- M_DOOBI: आज हम पार जाएँगे... या सेठ जाएगा।
+- TANYA: उन हाथों में रुबी की अम्मी की लाल चूड़ी भी थी।
+- [short] TANYA: सेठ को नाव में बिठाओगे... या पन्ना पानी में बहा दोगे?
+- [short] TANYA: आख़िरी पार्ट, कल।     Vote: A SETH KO NAAV MEIN / B PANNA BAHA DO
+
+### Part 6 (last) `M06` : the last trip · cover: "AAKHRI" / "PHERA!"
+Vote bar: A `SETH KO NAAV MEIN`, B `PANNA BAHA DO`
+- [open N] TANYA: आधी रात। चौथे खंभे के पास नाव रुकी... और पन्ना पानी पर चमक उठा।
+- [open A] TANYA: ज़्यादातर ने कहा: सेठ को नाव में बिठाओ। उसने मना किया... पर नाव ने उसे खींच लिया।
+- [open B] TANYA: ज़्यादातर ने कहा: पन्ना बहा दो। पन्ना डूबा नहीं... पानी पर चमकने लगा।
+- M_SETH: मैंने बस सीमेंट बचाया था! इकतीस को... मैंने नहीं मारा!
+- TANYA: घाट पर असली थाने का सायरन गूँजा। रुबी ने पहले ही फ़ोन कर दिया था।
+- TANYA: इकतीस हाथ एक-एक करके नाव में बैठे। लौ नीली से सुनहरी हो गई।
+- M_DOOBI: रुबी... अब रोना मत।
+- M_TUM: जब लौ नीली हो, तो पहले पूछना: किसे पार जाना है।
+- TANYA: तुमने लालटेन रुबी को दे दी।
+- TANYA: सुबह नदी शांत थी। पर पानी के अंदर से... एक बार फिर नीली लौ चमकी।   ← scare
+- [short] TANYA: नई कहानी, कल।     End card: "TUM HOTE TOH / PAAR KARATE?" button `NAYI KAHANI KAL`
+
+---
+
+## Following series (N, P, Q, R ...)
+Next free letters: N, P, Q, R, S, T. Same rules: one APNA at 12:30, one BAHAR at 18:30, ledger line first (`scripts/sm3-variety.md`), nothing repeating from L, M, K, H and the 8 before them, ending never from the last 4 series (L: hero gives up years; M: the rule passed on to the helper; K; H).

@@ -1,0 +1,152 @@
+{
+ "D_voice": 40.58,
+ "caps": [
+  [
+   0.24,
+   2.44,
+   "Zyadatar ne kaha: *sauda karo.*"
+  ],
+  [
+   2.74,
+   4.25,
+   "Wo hansa: *ho chuka.*"
+  ],
+  [
+   4.52,
+   7.35,
+   "Tum *chhat se* fisle the."
+  ],
+  [
+   7.37,
+   10.23,
+   "Ek *thande haath* ne kheench liya."
+  ],
+  [
+   10.25,
+   12.63,
+   "Peeche dekha... *koi nahin* tha."
+  ],
+  [
+   12.91,
+   14.91,
+   "\"*Maine bachaya* tha."
+  ],
+  [
+   14.93,
+   16.36,
+   "*Aadhi zindagi* meri hai.\""
+  ],
+  [
+   16.59,
+   18.21,
+   "*Chaar bajne* mein teen minute."
+  ],
+  [
+   18.23,
+   20.74,
+   "Maa ne usse *chai* di."
+  ],
+  [
+   20.76,
+   23.22,
+   "Usne *bina phoonk* maare pi li."
+  ],
+  [
+   23.24,
+   25.61,
+   "Maa ke haath se *pyala chhoot gaya.*"
+  ],
+  [
+   25.88,
+   27.1,
+   "\"Mera bachcha *to thandi*"
+  ],
+  [
+   27.12,
+   28.47,
+   "*chai bhi phoonk kar* peeta hai.\""
+  ],
+  [
+   28.88,
+   30.82,
+   "Maa *darwaze ki taraf* bhaagi."
+  ],
+  [
+   30.84,
+   32.74,
+   "Wo *pehle se kundi* pakde khada tha."
+  ],
+  [
+   32.95,
+   34.5,
+   "\"*Pakka,* Maa?"
+  ],
+  [
+   34.52,
+   36.24,
+   "*Bahar wala* to ab *dikhta bhi nahin.*\""
+  ],
+  [
+   36.55,
+   37.92,
+   "Maa *darwaza khole...*"
+  ],
+  [
+   37.94,
+   38.59,
+   "ya *na khole?*"
+  ],
+  [
+   38.88,
+   40.58,
+   "*Aakhri part, kal.*"
+  ]
+ ],
+ "clips": [
+  [
+   0.25,
+   4.38,
+   "TANYA"
+  ],
+  [
+   4.53,
+   12.78,
+   "TANYA"
+  ],
+  [
+   12.93,
+   16.46,
+   "ANDAR_WALA"
+  ],
+  [
+   16.61,
+   25.74,
+   "TANYA"
+  ],
+  [
+   25.89,
+   28.74,
+   "ANDAR_MAA"
+  ],
+  [
+   28.89,
+   32.82,
+   "TANYA"
+  ],
+  [
+   32.97,
+   36.36,
+   "ANDAR_WALA"
+  ],
+  [
+   36.51,
+   38.74,
+   "TANYA"
+  ],
+  [
+   38.89,
+   40.59,
+   "TANYA"
+  ]
+ ]
+}

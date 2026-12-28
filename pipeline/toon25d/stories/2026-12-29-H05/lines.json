@@ -1,0 +1,128 @@
+[
+ {
+  "seg": 0,
+  "w0": 0,
+  "w1": 6,
+  "cap": "Tumhare haath se *photo gir gayi*..."
+ },
+ {
+  "seg": 0,
+  "w0": 6,
+  "w1": 13,
+  "cap": "aur andhere mein *light phir chali gayi.*"
+ },
+ {
+  "seg": 1,
+  "w0": 0,
+  "w1": 9,
+  "cap": "Usne tumhein *ghar ke naam* se bulaya."
+ },
+ {
+  "seg": 1,
+  "w0": 9,
+  "w1": 15,
+  "cap": "Tumhare *pair apne aap* chal pade."
+ },
+ {
+  "seg": 2,
+  "w0": 0,
+  "w1": 7,
+  "cap": "Maa *andhere mein* dhundh rahi thin."
+ },
+ {
+  "seg": 3,
+  "w0": 0,
+  "w1": 3,
+  "cap": "\"*Kahan ho* tum?\""
+ },
+ {
+  "seg": 4,
+  "w0": 0,
+  "w1": 4,
+  "cap": "\"Maa, *main yahan* hoon.\""
+ },
+ {
+  "seg": 5,
+  "w0": 0,
+  "w1": 4,
+  "cap": "\"Maa, *main yahan* hoon.\""
+ },
+ {
+  "seg": 6,
+  "w0": 0,
+  "w1": 5,
+  "cap": "*Do awaazein.* Bilkul ek jaisi."
+ },
+ {
+  "seg": 6,
+  "w0": 5,
+  "w1": 12,
+  "cap": "Maa ne *dono haath* badhaye."
+ },
+ {
+  "seg": 6,
+  "w0": 12,
+  "w1": 16,
+  "cap": "Ek haath *garam* tha."
+ },
+ {
+  "seg": 6,
+  "w0": 16,
+  "w1": 19,
+  "cap": "Ek... *barf jaisa.*"
+ },
+ {
+  "seg": 7,
+  "w0": 0,
+  "w1": 4,
+  "cap": "\"*Mil gaya*... mera bachcha.\""
+ },
+ {
+  "seg": 8,
+  "w0": 0,
+  "w1": 3,
+  "cap": "Tumne *cheekhna* chaha..."
+ },
+ {
+  "seg": 8,
+  "w0": 3,
+  "w1": 8,
+  "cap": "par *awaaz hi nahin* nikli."
+ },
+ {
+  "seg": 9,
+  "w0": 0,
+  "w1": 2,
+  "cap": "*Light jali.*"
+ },
+ {
+  "seg": 9,
+  "w0": 2,
+  "w1": 8,
+  "cap": "Maa ne jiska *haath pakda* tha..."
+ },
+ {
+  "seg": 9,
+  "w0": 8,
+  "w1": 12,
+  "cap": "wo *tum nahin* the."
+ },
+ {
+  "seg": 10,
+  "w0": 0,
+  "w1": 3,
+  "cap": "*Maa ko* pukaroge..."
+ },
+ {
+  "seg": 10,
+  "w0": 3,
+  "w1": 8,
+  "cap": "ya *usse, uske naam* se?"
+ },
+ {
+  "seg": 11,
+  "w0": 0,
+  "w1": 3,
+  "cap": "*Aakhri part, kal.*"
+ }
+]

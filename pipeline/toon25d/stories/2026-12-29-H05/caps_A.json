@@ -1,0 +1,172 @@
+{
+ "D_voice": 39.83,
+ "caps": [
+  [
+   0.24,
+   2.52,
+   "Zyadatar logon ne kaha: *naam bolo.*"
+  ],
+  [
+   2.54,
+   4.41,
+   "Maa ne *tumhara munh band* kar diya."
+  ],
+  [
+   4.68,
+   7.47,
+   "Usne tumhein *ghar ke naam* se bulaya."
+  ],
+  [
+   7.88,
+   9.71,
+   "Tumhare *pair apne aap* chal pade."
+  ],
+  [
+   9.9,
+   12.39,
+   "Maa *andhere mein* dhundh rahi thin."
+  ],
+  [
+   12.78,
+   13.85,
+   "\"*Kahan ho* tum?\""
+  ],
+  [
+   14.12,
+   14.95,
+   "\"Maa, *main yahan* hoon.\""
+  ],
+  [
+   15.33,
+   16.59,
+   "\"Maa, *main yahan* hoon.\""
+  ],
+  [
+   16.9,
+   19.58,
+   "*Do awaazein.* Bilkul ek jaisi."
+  ],
+  [
+   19.6,
+   22.19,
+   "Maa ne *dono haath* badhaye."
+  ],
+  [
+   22.21,
+   23.89,
+   "Ek haath *garam* tha."
+  ],
+  [
+   23.91,
+   24.95,
+   "Ek... *barf jaisa.*"
+  ],
+  [
+   25.16,
+   26.5,
+   "\"*Mil gaya*... mera bachcha.\""
+  ],
+  [
+   26.72,
+   28.04,
+   "Tumne *cheekhna* chaha..."
+  ],
+  [
+   28.06,
+   29.93,
+   "par *awaaz hi nahin* nikli."
+  ],
+  [
+   30.23,
+   30.9,
+   "*Light jali.*"
+  ],
+  [
+   30.92,
+   33.02,
+   "Maa ne jiska *haath pakda* tha..."
+  ],
+  [
+   33.42,
+   34.29,
+   "wo *tum nahin* the."
+  ],
+  [
+   34.52,
+   36.52,
+   "*Maa ko* pukaroge..."
+  ],
+  [
+   36.54,
+   37.76,
+   "ya *usse, uske naam* se?"
+  ],
+  [
+   38.32,
+   39.83,
+   "*Aakhri part, kal.*"
+  ]
+ ],
+ "clips": [
+  [
+   0.25,
+   4.55,
+   "TANYA"
+  ],
+  [
+   4.7,
+   9.77,
+   "TANYA"
+  ],
+  [
+   9.92,
+   12.65,
+   "TANYA"
+  ],
+  [
+   12.8,
+   13.98,
+   "NAAM_MAA"
+  ],
+  [
+   14.13,
+   15.19,
+   "TUM"
+  ],
+  [
+   15.34,
+   16.76,
+   "NAAM_NAKLI"
+  ],
+  [
+   16.91,
+   25.01,
+   "TANYA"
+  ],
+  [
+   25.16,
+   26.59,
+   "NAAM_MAA"
+  ],
+  [
+   26.74,
+   30.09,
+   "TANYA"
+  ],
+  [
+   30.24,
+   34.35,
+   "TANYA"
+  ],
+  [
+   34.5,
+   37.91,
+   "TANYA"
+  ],
+  [
+   38.06,
+   39.83,
+   "TANYA"
+  ]
+ ]
+}
