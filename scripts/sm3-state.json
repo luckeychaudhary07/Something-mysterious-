@@ -11,7 +11,8 @@
     1,
     2,
     3,
-    4
+    4,
+    5
    ],
    "wide_done": [
     1,
@@ -52,7 +53,7 @@
      "file": "videos/2026-12-27/01-K-andar-kaun-hai-p03.mp4",
      "zernio": "6b2f36fb06a889b8038021d5",
      "buffer": "6b2f37073b7750b7ead27dac",
-     "videoId": null,
+     "videoId": "72KB4NeTFKY",
      "instagram": null,
      "vote": {
       "A": "DARWAZA TODO",
@@ -71,6 +72,19 @@
       "A": "SAUDA KARO",
       "B": "MAA KO BATAO"
      }
+    },
+    "5": {
+     "date": "2026-12-29",
+     "dir": "pipeline/toon25d/stories/2026-12-29-K05",
+     "file": "videos/2026-12-29/01-K-andar-kaun-hai-p05.mp4",
+     "zernio": "6b31d835e6188a2aacc0637c",
+     "buffer": "6b31d841cd21efd262dfc6df",
+     "videoId": null,
+     "instagram": null,
+     "vote": {
+      "A": "KHOL DO",
+      "B": "MAT KHOLO"
+     }
     }
    },
    "votes": {
@@ -80,6 +94,11 @@
      "used": "N"
     },
     "2": {
+     "a": 0,
+     "b": 0,
+     "used": "N"
+    },
+    "3": {
      "a": 0,
      "b": 0,
      "used": "N"
@@ -101,7 +120,8 @@
     1,
     2,
     3,
-    4
+    4,
+    5
    ],
    "wide_done": [
     1,
@@ -142,7 +162,7 @@
      "file": "videos/2026-12-27/02-H-ghar-ka-naam-p03.mp4",
      "zernio": "6b2f36fc403fa44f950c7d30",
      "buffer": "6b2f37081190b2fe84dbec01",
-     "videoId": null,
+     "videoId": "5zn_WT2EIyM",
      "instagram": null,
      "vote": {
       "A": "HAAN, LIKHA THA",
@@ -161,6 +181,19 @@
       "A": "NAAM BOLO",
       "B": "PHOTO JALA DO"
      }
+    },
+    "5": {
+     "date": "2026-12-29",
+     "dir": "pipeline/toon25d/stories/2026-12-29-H05",
+     "file": "videos/2026-12-29/02-H-ghar-ka-naam-p05.mp4",
+     "zernio": "6b31d8371e45e8ec9878bb9e",
+     "buffer": "6b31d842cd21efd262dfc6df",
+     "videoId": null,
+     "instagram": null,
+     "vote": {
+      "A": "MAA KO PUKARO",
+      "B": "USKA NAAM LO"
+     }
     }
    },
    "votes": {
@@ -173,6 +206,11 @@
      "a": 0,
      "b": 0,
      "used": "N"
+    },
+    "3": {
+     "a": 0,
+     "b": 0,
+     "used": "N"
     }
    },
    "long": {
@@ -182,5 +220,20 @@
    }
   }
  ],
- "next_series_first_date": "2026-12-31"
+ "next_series_first_date": "2026-12-31",
+ "next_series": {
+  "L": {
+   "name": "Aakhri Naap",
+   "slot": "12:30",
+   "engine": "APNA",
+   "first_date": "2026-12-31"
+  },
+  "M": {
+   "name": "Aakhri Phera",
+   "slot": "18:30",
+   "engine": "BAHAR",
+   "first_date": "2026-12-31"
+  },
+  "note": "written in bible+variety on 2026-12-28; voices L_TUM,L_PATI,L_BETI,L_BABUJI,M_TUM,M_RUBI,M_DOOBI,M_SETH still to add to pipeline/cinema/voices.json before L01/M01 voice"
+ }
 }
