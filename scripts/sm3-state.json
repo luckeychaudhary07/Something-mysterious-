@@ -12,7 +12,8 @@
     2,
     3,
     4,
-    5
+    5,
+    6
    ],
    "wide_done": [
     1,
@@ -67,8 +68,8 @@
      "file": "videos/2026-12-28/01-K-andar-kaun-hai-p04.mp4",
      "zernio": "6b3089a9ec9eea19bc719f86",
      "buffer": "6b3089b5eecc05c0d3cc13fa",
-     "videoId": null,
-     "instagram": null,
+     "videoId": "bjphJ4n19Nk",
+     "instagram": "https://www.instagram.com/reel/Dhe63QvBrJD/",
      "vote": {
       "A": "SAUDA KARO",
       "B": "MAA KO BATAO"
@@ -86,6 +87,16 @@
       "A": "KHOL DO",
       "B": "MAT KHOLO"
      }
+    },
+    "6": {
+     "date": "2026-12-30",
+     "dir": "pipeline/toon25d/stories/2026-12-30-K06",
+     "file": "videos/2026-12-30/01-K-andar-kaun-hai-p06.mp4",
+     "zernio": "6b332ac22e871ff8cbb0a28e",
+     "buffer": "6b332ad2fb31fe62942d4e25",
+     "videoId": null,
+     "instagram": null,
+     "vote": "none (last part)"
     }
    },
    "votes": {
@@ -100,6 +111,11 @@
      "used": "N"
     },
     "3": {
+     "a": 0,
+     "b": 0,
+     "used": "N"
+    },
+    "4": {
      "a": 0,
      "b": 0,
      "used": "N"
@@ -122,7 +138,8 @@
     2,
     3,
     4,
-    5
+    5,
+    6
    ],
    "wide_done": [
     1,
@@ -177,8 +194,8 @@
      "file": "videos/2026-12-28/02-H-ghar-ka-naam-p04.mp4",
      "zernio": "6b3089abea0c612a627555ef",
      "buffer": "6b3089b5e8ca6160c7168455",
-     "videoId": null,
-     "instagram": null,
+     "videoId": "Ttqdrkmad3g",
+     "instagram": "https://www.instagram.com/reel/DhfkX8ngqGl/",
      "vote": {
       "A": "NAAM BOLO",
       "B": "PHOTO JALA DO"
@@ -189,13 +206,23 @@
      "dir": "pipeline/toon25d/stories/2026-12-29-H05",
      "file": "videos/2026-12-29/02-H-ghar-ka-naam-p05.mp4",
      "zernio": "6b31d8371e45e8ec9878bb9e",
-     "buffer": "6b31d842cd21efd262dfc6df",
+     "buffer": "6b31d842cd21efd262dfc6e1",
      "videoId": null,
      "instagram": null,
      "vote": {
       "A": "MAA KO PUKARO",
       "B": "USKA NAAM LO"
      }
+    },
+    "6": {
+     "date": "2026-12-30",
+     "dir": "pipeline/toon25d/stories/2026-12-30-H06",
+     "file": "videos/2026-12-30/02-H-ghar-ka-naam-p06.mp4",
+     "zernio": "6b332ac4cb93514613860b68",
+     "buffer": "6b332ad25a6ad1030a1afefe",
+     "videoId": null,
+     "instagram": null,
+     "vote": "none (last part)"
     }
    },
    "votes": {
@@ -210,6 +237,11 @@
      "used": "N"
     },
     "3": {
+     "a": 0,
+     "b": 0,
+     "used": "N"
+    },
+    "4": {
      "a": 0,
      "b": 0,
      "used": "N"
