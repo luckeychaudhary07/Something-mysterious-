@@ -1,0 +1,187 @@
+{
+ "D_voice": 41.48,
+ "caps": [
+  [
+   0.24,
+   2.48,
+   "Zyadatar ne kaha: *Maa, mat kholo.*"
+  ],
+  [
+   2.88,
+   4.14,
+   "Par Maa ne *khol diya.*"
+  ],
+  [
+   4.42,
+   5.98,
+   "Chaukhat ke *ek taraf* wo."
+  ],
+  [
+   6.0,
+   8.28,
+   "Doosri taraf *dhundhle se* tum."
+  ],
+  [
+   8.57,
+   9.33,
+   "\"*Aakhri sawaal.*"
+  ],
+  [
+   9.6,
+   11.1,
+   "Jab tum *paida hue,*"
+  ],
+  [
+   11.12,
+   12.97,
+   "maine *kaan mein* kya kaha tha?\""
+  ],
+  [
+   13.25,
+   14.99,
+   "\"Ki *tum meri duniya* ho.\""
+  ],
+  [
+   15.41,
+   16.43,
+   "Usne *turant jawab* diya."
+  ],
+  [
+   16.83,
+   17.93,
+   "Tumhari *aankhen bhar* aayin."
+  ],
+  [
+   18.43,
+   19.32,
+   "\"Mujhe *nahin pata,* Maa.\""
+  ],
+  [
+   19.56,
+   20.84,
+   "Maa *ro padi.*"
+  ],
+  [
+   20.86,
+   22.62,
+   "Aur tumhara *haath pakad* liya."
+  ],
+  [
+   23.01,
+   24.44,
+   "\"Koi bachcha *ye yaad* nahin rakhta.\""
+  ],
+  [
+   24.83,
+   25.9,
+   "Ghadi mein *chaar baje.*"
+  ],
+  [
+   25.92,
+   27.98,
+   "Andar wala *muskuraya...*"
+  ],
+  [
+   28.0,
+   29.01,
+   "aur *paani banke* beh gaya."
+  ],
+  [
+   29.2,
+   32.03,
+   "Subah farsh par *geele pairon* ke nishaan."
+  ],
+  [
+   32.05,
+   33.19,
+   "*Bahar* jaate hue."
+  ],
+  [
+   33.21,
+   34.9,
+   "Padosi ke *darwaze* tak."
+  ],
+  [
+   34.92,
+   36.64,
+   "Wahan se *awaaz* aayi..."
+  ],
+  [
+   36.97,
+   37.63,
+   "\"*Kaun hai?*"
+  ],
+  [
+   37.65,
+   39.45,
+   "Mera beta to *andar so raha* hai.\""
+  ],
+  [
+   39.64,
+   41.48,
+   "*Nayi kahani, kal.*"
+  ]
+ ],
+ "clips": [
+  [
+   0.25,
+   4.28,
+   "TANYA"
+  ],
+  [
+   4.43,
+   8.43,
+   "TANYA"
+  ],
+  [
+   8.58,
+   13.11,
+   "ANDAR_MAA"
+  ],
+  [
+   13.26,
+   15.11,
+   "ANDAR_WALA"
+  ],
+  [
+   15.26,
+   18.08,
+   "TANYA"
+  ],
+  [
+   18.23,
+   19.39,
+   "TUM"
+  ],
+  [
+   19.54,
+   22.82,
+   "TANYA"
+  ],
+  [
+   22.88,
+   24.69,
+   "ANDAR_MAA"
+  ],
+  [
+   24.84,
+   29.06,
+   "TANYA"
+  ],
+  [
+   29.21,
+   36.73,
+   "TANYA"
+  ],
+  [
+   36.88,
+   39.51,
+   "PADOSAN"
+  ],
+  [
+   39.66,
+   41.49,
+   "TANYA"
+  ]
+ ]
+}

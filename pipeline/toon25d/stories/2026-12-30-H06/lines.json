@@ -1,0 +1,128 @@
+[
+ {
+  "seg": 0,
+  "w0": 0,
+  "w1": 5,
+  "cap": "Tum *andhere mein* khade the..."
+ },
+ {
+  "seg": 0,
+  "w0": 5,
+  "w1": 14,
+  "cap": "aur Maa ko *tum dikhna band* ho gaye the."
+ },
+ {
+  "seg": 1,
+  "w0": 0,
+  "w1": 6,
+  "cap": "Tabhi *pair ke neeche* kuch aaya."
+ },
+ {
+  "seg": 1,
+  "w0": 6,
+  "w1": 11,
+  "cap": "Ek *chhoti chappal.* Doosri wali."
+ },
+ {
+  "seg": 1,
+  "w0": 11,
+  "w1": 18,
+  "cap": "Uske *tale par*... ek *naam* likha tha."
+ },
+ {
+  "seg": 2,
+  "w0": 0,
+  "w1": 3,
+  "cap": "*Chalis saal* se"
+ },
+ {
+  "seg": 2,
+  "w0": 3,
+  "w1": 9,
+  "cap": "ye *naam kisi ne nahin* liya tha."
+ },
+ {
+  "seg": 3,
+  "w0": 0,
+  "w1": 4,
+  "cap": "\"*Guddu...* ghar aa jao.\""
+ },
+ {
+  "seg": 4,
+  "w0": 0,
+  "w1": 7,
+  "cap": "*Sannata.* Phir wahi *chhoti si awaaz.*"
+ },
+ {
+  "seg": 4,
+  "w0": 7,
+  "w1": 14,
+  "cap": "Par is baar... wo *ro raha* tha."
+ },
+ {
+  "seg": 5,
+  "w0": 0,
+  "w1": 2,
+  "cap": "\"*Aaya...* Maa.\""
+ },
+ {
+  "seg": 6,
+  "w0": 0,
+  "w1": 3,
+  "cap": "*Light jal gayi.*"
+ },
+ {
+  "seg": 6,
+  "w0": 3,
+  "w1": 9,
+  "cap": "Tum *Maa ke saamne* khade the."
+ },
+ {
+  "seg": 6,
+  "w0": 9,
+  "w1": 16,
+  "cap": "Aur darwaze par *do chhoti chappalein,* saath-saath."
+ },
+ {
+  "seg": 7,
+  "w0": 0,
+  "w1": 9,
+  "cap": "Us raat tum *pehli baar* light *band karke* soye."
+ },
+ {
+  "seg": 7,
+  "w0": 9,
+  "w1": 12,
+  "cap": "Tabhi *phone jala.*"
+ },
+ {
+  "seg": 7,
+  "w0": 12,
+  "w1": 16,
+  "cap": "Ek *naya comment* tha."
+ },
+ {
+  "seg": 8,
+  "w0": 0,
+  "w1": 6,
+  "cap": "\"*Mera bhi*... ek *ghar ka naam* hai.\""
+ },
+ {
+  "seg": 9,
+  "w0": 0,
+  "w1": 6,
+  "cap": "Aur comment karne wale ka *naam...*"
+ },
+ {
+  "seg": 9,
+  "w0": 6,
+  "w1": 8,
+  "cap": "*tumhara tha.*"
+ },
+ {
+  "seg": 10,
+  "w0": 0,
+  "w1": 3,
+  "cap": "*Nayi kahani, kal.*"
+ }
+]

@@ -1,0 +1,167 @@
+{
+ "D_voice": 44.26,
+ "caps": [
+  [
+   0.27,
+   2.48,
+   "Zyadatar ne kaha: *uska naam lo.*"
+  ],
+  [
+   2.77,
+   4.26,
+   "Par *naam tha kya?*"
+  ],
+  [
+   4.5,
+   6.73,
+   "Tabhi *pair ke neeche* kuch aaya."
+  ],
+  [
+   6.75,
+   9.18,
+   "Ek *chhoti chappal.* Doosri wali."
+  ],
+  [
+   9.58,
+   11.97,
+   "Uske *tale par*... ek *naam* likha tha."
+  ],
+  [
+   12.24,
+   13.14,
+   "*Chalis saal* se"
+  ],
+  [
+   13.16,
+   14.9,
+   "ye *naam kisi ne nahin* liya tha."
+  ],
+  [
+   15.13,
+   16.58,
+   "\"*Guddu...* ghar aa jao.\""
+  ],
+  [
+   16.87,
+   20.44,
+   "*Sannata.* Phir wahi *chhoti si awaaz.*"
+  ],
+  [
+   20.46,
+   21.76,
+   "Par is baar... wo *ro raha* tha."
+  ],
+  [
+   21.98,
+   23.48,
+   "\"*Aaya...* Maa.\""
+  ],
+  [
+   23.73,
+   24.4,
+   "*Light jal gayi.*"
+  ],
+  [
+   24.8,
+   26.89,
+   "Tum *Maa ke saamne* khade the."
+  ],
+  [
+   26.91,
+   30.51,
+   "Aur darwaze par *do chhoti chappalein,* saath-saath."
+  ],
+  [
+   30.88,
+   34.14,
+   "Us raat tum *pehli baar* light *band karke* soye."
+  ],
+  [
+   34.16,
+   35.34,
+   "Tabhi *phone jala.*"
+  ],
+  [
+   35.36,
+   36.3,
+   "Ek *naya comment* tha."
+  ],
+  [
+   36.57,
+   39.54,
+   "\"*Mera bhi*... ek *ghar ka naam* hai.\""
+  ],
+  [
+   39.93,
+   41.66,
+   "Aur comment karne wale ka *naam...*"
+  ],
+  [
+   41.68,
+   42.74,
+   "*tumhara tha.*"
+  ],
+  [
+   43.07,
+   44.06,
+   "*Nayi kahani, kal.*"
+  ]
+ ],
+ "clips": [
+  [
+   0.25,
+   4.37,
+   "TANYA"
+  ],
+  [
+   4.52,
+   12.11,
+   "TANYA"
+  ],
+  [
+   12.26,
+   14.99,
+   "TANYA"
+  ],
+  [
+   15.14,
+   16.72,
+   "TUM"
+  ],
+  [
+   16.87,
+   21.85,
+   "TANYA"
+  ],
+  [
+   22.0,
+   23.6,
+   "NAAM_BACHCHA"
+  ],
+  [
+   23.75,
+   30.74,
+   "TANYA"
+  ],
+  [
+   30.89,
+   36.43,
+   "TANYA"
+  ],
+  [
+   36.58,
+   39.66,
+   "NAKLI_TUM"
+  ],
+  [
+   39.74,
+   42.89,
+   "TANYA"
+  ],
+  [
+   43.04,
+   44.27,
+   "TANYA"
+  ]
+ ]
+}

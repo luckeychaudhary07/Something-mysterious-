@@ -1,0 +1,146 @@
+[
+ {
+  "seg": 0,
+  "w0": 0,
+  "w1": 6,
+  "cap": "*Chaar bajne* mein *ek minute* tha."
+ },
+ {
+  "seg": 0,
+  "w0": 6,
+  "w1": 12,
+  "cap": "Aur Maa ne *kundi kheench* di."
+ },
+ {
+  "seg": 1,
+  "w0": 0,
+  "w1": 5,
+  "cap": "Chaukhat ke *ek taraf* wo."
+ },
+ {
+  "seg": 1,
+  "w0": 5,
+  "w1": 10,
+  "cap": "Doosri taraf *dhundhle se* tum."
+ },
+ {
+  "seg": 2,
+  "w0": 0,
+  "w1": 2,
+  "cap": "\"*Aakhri sawaal.*"
+ },
+ {
+  "seg": 2,
+  "w0": 2,
+  "w1": 6,
+  "cap": "Jab tum *paida hue,*"
+ },
+ {
+  "seg": 2,
+  "w0": 6,
+  "w1": 13,
+  "cap": "maine *kaan mein* kya kaha tha?\""
+ },
+ {
+  "seg": 3,
+  "w0": 0,
+  "w1": 5,
+  "cap": "\"Ki *tum meri duniya* ho.\""
+ },
+ {
+  "seg": 4,
+  "w0": 0,
+  "w1": 4,
+  "cap": "Usne *turant jawab* diya."
+ },
+ {
+  "seg": 4,
+  "w0": 4,
+  "w1": 8,
+  "cap": "Tumhari *aankhen bhar* aayin."
+ },
+ {
+  "seg": 5,
+  "w0": 0,
+  "w1": 4,
+  "cap": "\"Mujhe *nahin pata,* Maa.\""
+ },
+ {
+  "seg": 6,
+  "w0": 0,
+  "w1": 3,
+  "cap": "Maa *ro padi.*"
+ },
+ {
+  "seg": 6,
+  "w0": 3,
+  "w1": 8,
+  "cap": "Aur tumhara *haath pakad* liya."
+ },
+ {
+  "seg": 7,
+  "w0": 0,
+  "w1": 6,
+  "cap": "\"Koi bachcha *ye yaad* nahin rakhta.\""
+ },
+ {
+  "seg": 8,
+  "w0": 0,
+  "w1": 4,
+  "cap": "Ghadi mein *chaar baje.*"
+ },
+ {
+  "seg": 8,
+  "w0": 4,
+  "w1": 7,
+  "cap": "Andar wala *muskuraya...*"
+ },
+ {
+  "seg": 8,
+  "w0": 7,
+  "w1": 12,
+  "cap": "aur *paani banke* beh gaya."
+ },
+ {
+  "seg": 9,
+  "w0": 0,
+  "w1": 8,
+  "cap": "Subah farsh par *geele pairon* ke nishaan."
+ },
+ {
+  "seg": 9,
+  "w0": 8,
+  "w1": 11,
+  "cap": "*Bahar* jaate hue."
+ },
+ {
+  "seg": 9,
+  "w0": 11,
+  "w1": 15,
+  "cap": "Padosi ke *darwaze* tak."
+ },
+ {
+  "seg": 9,
+  "w0": 15,
+  "w1": 20,
+  "cap": "Wahan se *awaaz* aayi..."
+ },
+ {
+  "seg": 10,
+  "w0": 0,
+  "w1": 2,
+  "cap": "\"*Kaun hai?*"
+ },
+ {
+  "seg": 10,
+  "w0": 2,
+  "w1": 8,
+  "cap": "Mera beta to *andar so raha* hai.\""
+ },
+ {
+  "seg": 11,
+  "w0": 0,
+  "w1": 3,
+  "cap": "*Nayi kahani, kal.*"
+ }
+]
