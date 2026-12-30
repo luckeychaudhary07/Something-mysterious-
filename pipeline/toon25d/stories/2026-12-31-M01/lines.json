@@ -1,0 +1,122 @@
+[
+ {
+  "seg": 0,
+  "w0": 0,
+  "w1": 7,
+  "cap": "Raat ke *barah baje,*"
+ },
+ {
+  "seg": 0,
+  "w0": 7,
+  "w1": 15,
+  "cap": "nadi se kisi ne *naav pakad li.*"
+ },
+ {
+  "seg": 1,
+  "w0": 0,
+  "w1": 6,
+  "cap": "*Geeli ungliyan.* Haath mein *tooti chudi.*"
+ },
+ {
+  "seg": 1,
+  "w0": 6,
+  "w1": 13,
+  "cap": "Aur lalten ki lau... *neeli* ho gayi."
+ },
+ {
+  "seg": 2,
+  "w0": 0,
+  "w1": 7,
+  "cap": "Tum is nadi ke *boodhe naavik* ho."
+ },
+ {
+  "seg": 2,
+  "w0": 7,
+  "w1": 15,
+  "cap": "Aadhi raat yahan *koi sawari nahi* aati."
+ },
+ {
+  "seg": 3,
+  "w0": 0,
+  "w1": 3,
+  "cap": "\"*Paar karaa dogey?*"
+ },
+ {
+  "seg": 3,
+  "w0": 3,
+  "w1": 7,
+  "cap": "Bas *paanch raatein* hain.\""
+ },
+ {
+  "seg": 4,
+  "w0": 0,
+  "w1": 7,
+  "cap": "Tumhara *niyam* tha: lau *neeli* ho,"
+ },
+ {
+  "seg": 4,
+  "w0": 7,
+  "w1": 13,
+  "cap": "toh kisi ko *naav mein mat uthana.*"
+ },
+ {
+  "seg": 5,
+  "w0": 0,
+  "w1": 6,
+  "cap": "Lalten uthakar tumne *paani* mein dekha."
+ },
+ {
+  "seg": 5,
+  "w0": 6,
+  "w1": 9,
+  "cap": "Ek *chehra* tha..."
+ },
+ {
+  "seg": 5,
+  "w0": 9,
+  "w1": 14,
+  "cap": "*aadha baalon se dhaka.*"
+ },
+ {
+  "seg": 6,
+  "w0": 0,
+  "w1": 3,
+  "cap": "Naav *hilne lagi.*"
+ },
+ {
+  "seg": 6,
+  "w0": 3,
+  "w1": 11,
+  "cap": "Paani se *iktees haath* upar uthe."
+ },
+ {
+  "seg": 7,
+  "w0": 0,
+  "w1": 3,
+  "cap": "\"*Iktees* hain hum."
+ },
+ {
+  "seg": 7,
+  "w0": 3,
+  "w1": 8,
+  "cap": "*Toote pul* tak le chalo.\""
+ },
+ {
+  "seg": 8,
+  "w0": 0,
+  "w1": 4,
+  "cap": "Use *utha logey...*"
+ },
+ {
+  "seg": 8,
+  "w0": 4,
+  "w1": 8,
+  "cap": "ya *chappu* chalakar *bhaag jaoge?*"
+ },
+ {
+  "seg": 9,
+  "w0": 0,
+  "w1": 3,
+  "cap": "*Part 2,* kal."
+ }
+]
