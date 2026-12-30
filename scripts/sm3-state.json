@@ -82,7 +82,7 @@
      "file": "videos/2026-12-29/01-K-andar-kaun-hai-p05.mp4",
      "zernio": "6b31d835e6188a2aacc0637c",
      "buffer": "6b31d841cd21efd262dfc6df",
-     "videoId": null,
+     "videoId": "Lwf7q8Tn0SA",
      "instagram": null,
      "vote": {
       "A": "KHOL DO",
@@ -117,6 +117,11 @@
      "used": "N"
     },
     "4": {
+     "a": 0,
+     "b": 0,
+     "used": "N"
+    },
+    "5": {
      "a": 0,
      "b": 0,
      "used": "N"
@@ -209,7 +214,7 @@
      "file": "videos/2026-12-29/02-H-ghar-ka-naam-p05.mp4",
      "zernio": "6b31d8371e45e8ec9878bb9e",
      "buffer": "6b31d842cd21efd262dfc6e1",
-     "videoId": null,
+     "videoId": "dNpAxUT-HAw",
      "instagram": null,
      "vote": {
       "A": "MAA KO PUKARO",
@@ -247,6 +252,11 @@
      "a": 0,
      "b": 0,
      "used": "N"
+    },
+    "5": {
+     "a": 0,
+     "b": 0,
+     "used": "N"
     }
    },
    "long": {
@@ -254,6 +264,60 @@
     "time": "19:30",
     "zernio": null
    }
+  },
+  {
+   "id": "L",
+   "name": "Aakhri Naap",
+   "slot": "12:30",
+   "parts": 6,
+   "first_date": "2026-12-31",
+   "made": [
+    1
+   ],
+   "wide_done": [],
+   "posts": {
+    "1": {
+     "date": "2026-12-31",
+     "dir": "pipeline/toon25d/stories/2026-12-31-L01",
+     "file": "videos/2026-12-31/01-L-aakhri-naap-p01.mp4",
+     "zernio": "6b347a9ec980790db2d8d584",
+     "buffer": "6b347aa6131484acae4dc60a",
+     "videoId": null,
+     "instagram": null,
+     "vote": {
+      "A": "FEETA CHHEENO",
+      "B": "CHUP RAHO"
+     }
+    }
+   },
+   "votes": {}
+  },
+  {
+   "id": "M",
+   "name": "Aakhri Phera",
+   "slot": "18:30",
+   "parts": 6,
+   "first_date": "2026-12-31",
+   "made": [
+    1
+   ],
+   "wide_done": [],
+   "posts": {
+    "1": {
+     "date": "2026-12-31",
+     "dir": "pipeline/toon25d/stories/2026-12-31-M01",
+     "file": "videos/2026-12-31/02-M-aakhri-phera-p01.mp4",
+     "zernio": "6b347c187c12d00086e8fe3b",
+     "buffer": "6b347c25ee76f8b08e47bb15",
+     "videoId": null,
+     "instagram": null,
+     "vote": {
+      "A": "UTHA LO",
+      "B": "CHAPPU CHALAO"
+     }
+    }
+   },
+   "votes": {}
   }
  ],
  "next_series_first_date": "2026-12-31",
@@ -270,6 +334,6 @@
    "engine": "BAHAR",
    "first_date": "2026-12-31"
   },
-  "note": "written in bible+variety on 2026-12-28; voices L_TUM,L_PATI,L_BETI,L_BABUJI,M_TUM,M_RUBI,M_DOOBI,M_SETH still to add to pipeline/cinema/voices.json before L01/M01 voice"
+  "note": "L01 and M01 made 2026-12-30 and scheduled for 31 Dec; voices added to voices.json"
  }
 }
