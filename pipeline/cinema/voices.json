@@ -229,5 +229,45 @@
   "voice": "Callirrhoe",
   "instructions": "An Indian neighbour aunty behind a closed door early in the morning: suspicious, scared, sharp.",
   "fx": ""
+ },
+ "L_TUM": {
+  "voice": "Gacrux",
+  "instructions": "Series L. A heavy-set Indian woman of 50, a tailor and widow, husky, low, tired, flat Hindi with weight: slow-ish, steady, controlled fear. Not young.",
+  "fx": "asetrate=24000*0.92,aresample=24000,atempo=1.087"
+ },
+ "L_PATI": {
+  "voice": "Achird",
+  "instructions": "A calm, warm Indian man of 55, a little too gentle, too smooth, like someone reading a bedtime story: soft, even, unnaturally patient, never raising his voice.",
+  "fx": ""
+ },
+ "L_BETI": {
+  "voice": "Zephyr",
+  "instructions": "A bright, quick Indian schoolgirl of 16, natural and a little cheeky, then worried: clear, young, brisk.",
+  "fx": ""
+ },
+ "L_BABUJI": {
+  "voice": "Charon",
+  "instructions": "A very old Indian man of 80, breathy, cracked, slow, tired and heavy with an old guilt: low, rasping, every word clear.",
+  "fx": "asetrate=24000*0.88,aresample=24000,atempo=1.136"
+ },
+ "M_TUM": {
+  "voice": "Algenib",
+  "instructions": "Series M. An old Indian boatman of 62, slow, gravelly, deep and calm like a man who talks to the river: low, unhurried, every word clear, steady even when afraid.",
+  "fx": "asetrate=24000*0.9,aresample=24000,atempo=1.111"
+ },
+ "M_RUBI": {
+  "voice": "Kore",
+  "instructions": "A quick, brave Indian village girl of 14, tea-stall girl: sharp, fast, a little breathless, loud when she is scared, never whiny.",
+  "fx": ""
+ },
+ "M_DOOBI": {
+  "voice": "Callirrhoe",
+  "instructions": "A drowned woman speaking in a hollow, wet, breathy whisper, slow and chilling, calm and sad, saying 'हम' for all thirty-one: every word clear.",
+  "fx": "asetrate=24000*0.94,aresample=24000,atempo=1.0638,aecho=0.8:0.7:90|180:0.45|0.3,highpass=f=150"
+ },
+ "M_SETH": {
+  "voice": "Orus",
+  "instructions": "A smooth, heavy, sweet-talking Indian contractor of 55, a rich man who smiles while he threatens: slow, oily, confident, sometimes a quiet menace.",
+  "fx": ""
  }
 }
