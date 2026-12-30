@@ -1,0 +1,122 @@
+[
+{
+"seg": 0,
+"w0": 0,
+"w1": 8,
+"cap": "Teen saal pehle *tumne chita jalayi* thi."
+},
+{
+"seg": 0,
+"w0": 8,
+"w1": 16,
+"cap": "Aaj wo *khane ki mez* par baitha tha."
+},
+{
+"seg": 1,
+"w0": 0,
+"w1": 3,
+"cap": "\"Tanvi, idhar aa."
+},
+{
+"seg": 1,
+"w0": 3,
+"w1": 7,
+"cap": "Tera *naap* le loon.\""
+},
+{
+"seg": 2,
+"w0": 0,
+"w1": 5,
+"cap": "Beti hans kar khadi ho gayi."
+},
+{
+"seg": 2,
+"w0": 5,
+"w1": 9,
+"cap": "Babuji *thaali* dekhte rahe."
+},
+{
+"seg": 2,
+"w0": 9,
+"w1": 13,
+"cap": "*Shutter* gira hua tha."
+},
+{
+"seg": 2,
+"w0": 13,
+"w1": 19,
+"cap": "Niyam tha: shutter girne ke baad,"
+},
+{
+"seg": 2,
+"w0": 19,
+"w1": 26,
+"cap": "*feeta kisi ko mat chhune dena.*"
+},
+{
+"seg": 3,
+"w0": 0,
+"w1": 5,
+"cap": "Feete par *laal ank* chamke."
+},
+{
+"seg": 3,
+"w0": 5,
+"w1": 6,
+"cap": "*TEEN.*"
+},
+{
+"seg": 4,
+"w0": 0,
+"w1": 5,
+"cap": "\"Papa, ye *teen* kya hai?\""
+},
+{
+"seg": 5,
+"w0": 0,
+"w1": 3,
+"cap": "\"*Teen raatein,* beta."
+},
+{
+"seg": 5,
+"w0": 3,
+"w1": 7,
+"cap": "Phir tera *naap poora.*\""
+},
+{
+"seg": 6,
+"w0": 0,
+"w1": 8,
+"cap": "Uski *parchhai* deewar par usse *bahut lambi* thi."
+},
+{
+"seg": 6,
+"w0": 8,
+"w1": 14,
+"cap": "Aur uske haath mein *kainchi* thi."
+},
+{
+"seg": 7,
+"w0": 0,
+"w1": 6,
+"cap": "Tumne uska *baayan haath* dekha."
+},
+{
+"seg": 7,
+"w0": 6,
+"w1": 13,
+"cap": "*Aag ka nishan*... wahan tha hi nahin."
+},
+{
+"seg": 8,
+"w0": 0,
+"w1": 7,
+"cap": "*Feeta chheen logi...* ya abhi chup rahogi?"
+},
+{
+"seg": 9,
+"w0": 0,
+"w1": 3,
+"cap": "*Part 2,* kal."
+}
+]

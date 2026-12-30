@@ -1,0 +1,157 @@
+{
+ "D_voice": 42.14,
+ "caps": [
+  [
+   0.24,
+   3.01,
+   "Teen saal pehle *tumne chita jalayi* thi."
+  ],
+  [
+   3.91,
+   6.13,
+   "Aaj wo *khane ki mez* par baitha tha."
+  ],
+  [
+   6.36,
+   7.71,
+   "\"Tanvi, idhar aa."
+  ],
+  [
+   8.11,
+   9.15,
+   "Tera *naap* le loon.\""
+  ],
+  [
+   9.45,
+   10.81,
+   "Beti hans kar khadi ho gayi."
+  ],
+  [
+   11.21,
+   12.71,
+   "Babuji *thaali* dekhte rahe."
+  ],
+  [
+   13.11,
+   14.25,
+   "*Shutter* gira hua tha."
+  ],
+  [
+   14.59,
+   16.41,
+   "Niyam tha: shutter girne ke baad,"
+  ],
+  [
+   16.43,
+   18.43,
+   "*feeta kisi ko mat chhune dena.*"
+  ],
+  [
+   18.65,
+   20.57,
+   "Feete par *laal ank* chamke."
+  ],
+  [
+   20.97,
+   21.34,
+   "*TEEN.*"
+  ],
+  [
+   21.64,
+   23.48,
+   "\"Papa, ye *teen* kya hai?\""
+  ],
+  [
+   23.79,
+   25.25,
+   "\"*Teen raatein,* beta."
+  ],
+  [
+   25.65,
+   27.6,
+   "Phir tera *naap poora.*\""
+  ],
+  [
+   27.81,
+   30.8,
+   "Uski *parchhai* deewar par usse *bahut lambi* thi."
+  ],
+  [
+   31.45,
+   33.35,
+   "Aur uske haath mein *kainchi* thi."
+  ],
+  [
+   33.51,
+   35.09,
+   "Tumne uska *baayan haath* dekha."
+  ],
+  [
+   35.49,
+   37.81,
+   "*Aag ka nishan*... wahan tha hi nahin."
+  ],
+  [
+   38.1,
+   40.45,
+   "*Feeta chheen logi...* ya abhi chup rahogi?"
+  ],
+  [
+   40.74,
+   42.14,
+   "*Part 2,* kal."
+  ]
+ ],
+ "clips": [
+  [
+   0.25,
+   6.23,
+   "TANYA"
+  ],
+  [
+   6.38,
+   9.25,
+   "L_PATI"
+  ],
+  [
+   9.4,
+   18.49,
+   "TANYA"
+  ],
+  [
+   18.64,
+   21.51,
+   "TANYA"
+  ],
+  [
+   21.66,
+   23.65,
+   "L_BETI"
+  ],
+  [
+   23.8,
+   27.68,
+   "L_PATI"
+  ],
+  [
+   27.83,
+   33.37,
+   "TANYA"
+  ],
+  [
+   33.52,
+   37.93,
+   "TANYA"
+  ],
+  [
+   38.08,
+   40.6,
+   "TANYA"
+  ],
+  [
+   40.75,
+   42.14,
+   "TANYA"
+  ]
+ ]
+}

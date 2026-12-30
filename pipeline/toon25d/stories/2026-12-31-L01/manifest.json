@@ -1,0 +1,62 @@
+[
+ {
+  "who": "TANYA",
+  "wav": "c00.wav",
+  "clip": "clips/00-TANYA.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "L_PATI",
+  "wav": "c01.wav",
+  "clip": "clips/01-L_PATI.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "TANYA",
+  "wav": "c02.wav",
+  "clip": "clips/02-TANYA.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "TANYA",
+  "wav": "c03.wav",
+  "clip": "clips/03-TANYA.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "L_BETI",
+  "wav": "c04.wav",
+  "clip": "clips/04-L_BETI.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "L_PATI",
+  "wav": "c05.wav",
+  "clip": "clips/05-L_PATI.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "TANYA",
+  "wav": "c06.wav",
+  "clip": "clips/06-TANYA.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "TANYA",
+  "wav": "c07.wav",
+  "clip": "clips/07-TANYA.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "TANYA",
+  "wav": "c08.wav",
+  "clip": "clips/08-TANYA.mp3",
+  "scope": "short"
+ },
+ {
+  "who": "TANYA",
+  "wav": "c09.wav",
+  "clip": "clips/09-TANYA.mp3",
+  "scope": "short"
+ }
+]
