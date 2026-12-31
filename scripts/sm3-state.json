@@ -95,7 +95,7 @@
           "file": "videos/2026-12-30/01-K-andar-kaun-hai-p06.mp4",
           "zernio": "6b332ac22e871ff8cbb0a28e",
           "buffer": "6b332ad2fb31fe62942d4e25",
-          "videoId": null,
+          "videoId": "ZumUv_6F174",
           "instagram": null,
           "vote": "none (last part)"
         }
@@ -230,7 +230,7 @@
           "file": "videos/2026-12-30/02-H-ghar-ka-naam-p06.mp4",
           "zernio": "6b332ac4cb93514613860b68",
           "buffer": "6b332ad25a6ad1030a1afefe",
-          "videoId": null,
+          "videoId": "2sEFsE2sv10",
           "instagram": null,
           "vote": "none (last part)"
         }
@@ -275,7 +275,8 @@
       "parts": 6,
       "first_date": "2026-12-31",
       "made": [
-        1
+        1,
+        2
       ],
       "wide_done": [],
       "posts": {
@@ -291,6 +292,19 @@
             "A": "FEETA CHHEENO",
             "B": "CHUP RAHO"
           }
+        },
+        "2": {
+          "date": "2027-01-01",
+          "dir": "pipeline/toon25d/stories/2027-01-01-L02",
+          "file": "videos/2027-01-01/01-L-aakhri-naap-p02.mp4",
+          "zernio": "6b35cce18c53a41fe193cf06",
+          "buffer": "6b35ccea0ddb17bb3e36d7ae",
+          "videoId": null,
+          "instagram": null,
+          "vote": {
+            "A": "BABUJI SE POOCHO",
+            "B": "DUKAAN KHOLO"
+          }
         }
       },
       "votes": {}
@@ -302,7 +316,8 @@
       "parts": 6,
       "first_date": "2026-12-31",
       "made": [
-        1
+        1,
+        2
       ],
       "wide_done": [],
       "posts": {
@@ -317,6 +332,19 @@
           "vote": {
             "A": "UTHA LO",
             "B": "CHAPPU CHALAO"
+          }
+        },
+        "2": {
+          "date": "2027-01-01",
+          "dir": "pipeline/toon25d/stories/2027-01-01-M02",
+          "file": "videos/2027-01-01/02-M-aakhri-phera-p02.mp4",
+          "zernio": "6b35cd789cb6576f5a086b07",
+          "buffer": "6b35cd83897ea29066db5496",
+          "videoId": null,
+          "instagram": null,
+          "vote": {
+            "A": "DABBA KHOLO",
+            "B": "RUBI KO BHEJO"
           }
         }
       },
