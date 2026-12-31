@@ -1,0 +1,104 @@
+[
+ {
+  "seg": 0,
+  "w0": 0,
+  "w1": 5,
+  "cap": "Tumne *feeta kheencha*,"
+ },
+ {
+  "seg": 0,
+  "w0": 5,
+  "w1": 9,
+  "cap": "wo *haath mein dhadakne* laga."
+ },
+ {
+  "seg": 1,
+  "w0": 0,
+  "w1": 5,
+  "cap": "Feete par *teen naam* the."
+ },
+ {
+  "seg": 1,
+  "w0": 5,
+  "w1": 9,
+  "cap": "Tanvi, *teen.* Babuji, *nau.*"
+ },
+ {
+  "seg": 1,
+  "w0": 9,
+  "w1": 12,
+  "cap": "Aur tumhara... *khaali.*"
+ },
+ {
+  "seg": 2,
+  "w0": 0,
+  "w1": 6,
+  "cap": "\"Tumhara *naap* sabse aakhir mein hoga.\""
+ },
+ {
+  "seg": 3,
+  "w0": 0,
+  "w1": 6,
+  "cap": "Tumne *steel ki thaali* mein dekha."
+ },
+ {
+  "seg": 3,
+  "w0": 6,
+  "w1": 12,
+  "cap": "Usmein *tum, beti, Babuji.*"
+ },
+ {
+  "seg": 3,
+  "w0": 12,
+  "w1": 17,
+  "cap": "Par *Papa ki kursi khaali.*"
+ },
+ {
+  "seg": 4,
+  "w0": 0,
+  "w1": 7,
+  "cap": "\"Maa, *Papa se darr* kyun rahi ho?\""
+ },
+ {
+  "seg": 5,
+  "w0": 0,
+  "w1": 3,
+  "cap": "\"*Dikhta nahin* hoon."
+ },
+ {
+  "seg": 5,
+  "w0": 3,
+  "w1": 7,
+  "cap": "Par *naapta* toh hoon.\""
+ },
+ {
+  "seg": 6,
+  "w0": 0,
+  "w1": 7,
+  "cap": "Babuji ki *mutthi* mein *chaabi* kaanp rahi thi."
+ },
+ {
+  "seg": 7,
+  "w0": 0,
+  "w1": 7,
+  "cap": "\"Bahu, *dukaan ki chaabi* mere paas hai.\""
+ },
+ {
+  "seg": 8,
+  "w0": 0,
+  "w1": 3,
+  "cap": "*Babuji se poochogi...*"
+ },
+ {
+  "seg": 8,
+  "w0": 3,
+  "w1": 7,
+  "cap": "ya *khud dukaan khologi?*"
+ },
+ {
+  "seg": 9,
+  "w0": 0,
+  "w1": 3,
+  "cap": "*Part 3, kal.*"
+ }
+]

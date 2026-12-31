@@ -1,0 +1,52 @@
+[
+ {
+  "who": "TANYA",
+  "start": 0.0,
+  "end": 4.101
+ },
+ {
+  "who": "TANYA",
+  "start": 4.251,
+  "end": 12.441
+ },
+ {
+  "who": "L_PATI",
+  "start": 12.591,
+  "end": 15.911
+ },
+ {
+  "who": "TANYA",
+  "start": 16.061,
+  "end": 23.981
+ },
+ {
+  "who": "L_BETI",
+  "start": 24.131,
+  "end": 26.211
+ },
+ {
+  "who": "L_PATI",
+  "start": 26.361,
+  "end": 29.921
+ },
+ {
+  "who": "TANYA",
+  "start": 30.071,
+  "end": 32.741
+ },
+ {
+  "who": "L_BABUJI",
+  "start": 32.891,
+  "end": 37.234
+ },
+ {
+  "who": "TANYA",
+  "start": 37.384,
+  "end": 41.224
+ },
+ {
+  "who": "TANYA",
+  "start": 41.374,
+  "end": 43.104
+ }
+]

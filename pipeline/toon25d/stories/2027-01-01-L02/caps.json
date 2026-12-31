@@ -1,0 +1,142 @@
+{
+ "D_voice": 40.85,
+ "caps": [
+  [
+   0.23,
+   2.38,
+   "Tumne *feeta kheencha*,"
+  ],
+  [
+   2.4,
+   4.2,
+   "wo *haath mein dhadakne* laga."
+  ],
+  [
+   4.49,
+   6.18,
+   "Feete par *teen naam* the."
+  ],
+  [
+   6.2,
+   9.63,
+   "Tanvi, *teen.* Babuji, *nau.*"
+  ],
+  [
+   9.65,
+   11.57,
+   "Aur tumhara... *khaali.*"
+  ],
+  [
+   11.74,
+   15.03,
+   "\"Tumhara *naap* sabse aakhir mein hoga.\""
+  ],
+  [
+   15.21,
+   17.43,
+   "Tumne *steel ki thaali* mein dekha."
+  ],
+  [
+   17.45,
+   20.36,
+   "Usmein *tum, beti, Babuji.*"
+  ],
+  [
+   20.38,
+   22.12,
+   "Par *Papa ki kursi khaali.*"
+  ],
+  [
+   22.85,
+   24.89,
+   "\"Maa, *Papa se darr* kyun rahi ho?\""
+  ],
+  [
+   25.09,
+   26.85,
+   "\"*Dikhta nahin* hoon."
+  ],
+  [
+   26.87,
+   28.21,
+   "Par *naapta* toh hoon.\""
+  ],
+  [
+   28.74,
+   31.09,
+   "Babuji ki *mutthi* mein *chaabi* kaanp rahi thi."
+  ],
+  [
+   31.26,
+   35.11,
+   "\"Bahu, *dukaan ki chaabi* mere paas hai.\""
+  ],
+  [
+   35.32,
+   36.66,
+   "*Babuji se poochogi...*"
+  ],
+  [
+   36.68,
+   38.74,
+   "ya *khud dukaan khologi?*"
+  ],
+  [
+   39.14,
+   40.85,
+   "*Part 3, kal.*"
+  ]
+ ],
+ "clips": [
+  [
+   0.25,
+   4.34,
+   "TANYA"
+  ],
+  [
+   4.49,
+   11.61,
+   "TANYA"
+  ],
+  [
+   11.76,
+   15.08,
+   "L_PATI"
+  ],
+  [
+   15.23,
+   22.72,
+   "TANYA"
+  ],
+  [
+   22.87,
+   24.95,
+   "L_BETI"
+  ],
+  [
+   25.1,
+   28.3,
+   "L_PATI"
+  ],
+  [
+   28.45,
+   31.12,
+   "TANYA"
+  ],
+  [
+   31.27,
+   35.18,
+   "L_BABUJI"
+  ],
+  [
+   35.33,
+   38.97,
+   "TANYA"
+  ],
+  [
+   39.12,
+   40.85,
+   "TANYA"
+  ]
+ ]
+}
