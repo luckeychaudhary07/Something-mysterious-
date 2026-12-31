@@ -1,0 +1,162 @@
+{
+ "D_voice": 43.94,
+ "caps": [
+  [
+   0.43,
+   2.7,
+   "Tum *chappu chalate* rahe..."
+  ],
+  [
+   2.72,
+   5.5,
+   "Par *naav khud* pul ki taraf mud gayi."
+  ],
+  [
+   5.78,
+   6.55,
+   "*Doosri raat* thi."
+  ],
+  [
+   6.82,
+   8.52,
+   "Ab sirf *chaar raatein* baaki."
+  ],
+  [
+   8.73,
+   10.72,
+   "Toote pul ka *chautha khambha.*"
+  ],
+  [
+   11.17,
+   13.12,
+   "Daraar se *ret* beh rahi thi..."
+  ],
+  [
+   13.42,
+   14.38,
+   "*Cement nahin.*"
+  ],
+  [
+   14.66,
+   16.78,
+   "\"*Dadaji! Rukiye!* Main bhi chalungi.\""
+  ],
+  [
+   17.04,
+   19.33,
+   "*Ghat ki chaywali Rubi* tairkar aayi thi."
+  ],
+  [
+   19.52,
+   20.36,
+   "Haath mein *torch.*"
+  ],
+  [
+   20.65,
+   22.31,
+   "\"Meri *Ammi* bhi *usi bus* mein thin.\""
+  ],
+  [
+   22.59,
+   25.42,
+   "Khambhe par *zang lagi takhti:* Thakur Builders."
+  ],
+  [
+   25.72,
+   28.63,
+   "Uske peeche, paani mein *ek tin ka dabba.*"
+  ],
+  [
+   28.9,
+   31.44,
+   "Daraar se *ek geela haath* nikla..."
+  ],
+  [
+   31.74,
+   33.89,
+   "Aur *dabba tumhari taraf* dhakel diya."
+  ],
+  [
+   34.12,
+   35.72,
+   "\"Har raat *ek saboot.*"
+  ],
+  [
+   35.74,
+   39.03,
+   "*Aaj yahi.*\""
+  ],
+  [
+   39.33,
+   40.49,
+   "*Dabba khol doge...*"
+  ],
+  [
+   40.78,
+   42.39,
+   "ya *Rubi ko pehle ghar* bhejoge?"
+  ],
+  [
+   42.64,
+   43.94,
+   "*Part 3, kal.*"
+  ]
+ ],
+ "clips": [
+  [
+   0.25,
+   5.65,
+   "TANYA"
+  ],
+  [
+   5.79,
+   8.59,
+   "TANYA"
+  ],
+  [
+   8.74,
+   14.53,
+   "TANYA"
+  ],
+  [
+   14.68,
+   16.91,
+   "M_RUBI"
+  ],
+  [
+   17.06,
+   20.49,
+   "TANYA"
+  ],
+  [
+   20.64,
+   22.46,
+   "M_RUBI"
+  ],
+  [
+   22.61,
+   28.76,
+   "TANYA"
+  ],
+  [
+   28.91,
+   33.97,
+   "TANYA"
+  ],
+  [
+   34.12,
+   39.19,
+   "M_DOOBI"
+  ],
+  [
+   39.28,
+   42.47,
+   "TANYA"
+  ],
+  [
+   42.62,
+   43.94,
+   "TANYA"
+  ]
+ ]
+}

@@ -1,0 +1,68 @@
+[
+ {
+  "who": "TANYA",
+  "wav": "../open_N_p_fit.wav",
+  "clip": "clips/00-TANYA.mp3",
+  "scope": "short"
+ },
+ {
+  "who": "TANYA",
+  "wav": "../s01t.wav",
+  "clip": "clips/01-TANYA.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "TANYA",
+  "wav": "../s02.wav",
+  "clip": "clips/02-TANYA.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "M_RUBI",
+  "wav": "../s03.wav",
+  "clip": "clips/03-M_RUBI.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "TANYA",
+  "wav": "../s04.wav",
+  "clip": "clips/04-TANYA.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "M_RUBI",
+  "wav": "../s05.wav",
+  "clip": "clips/05-M_RUBI.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "TANYA",
+  "wav": "../s06.wav",
+  "clip": "clips/06-TANYA.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "TANYA",
+  "wav": "../s07.wav",
+  "clip": "clips/07-TANYA.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "M_DOOBI",
+  "wav": "../s08.wav",
+  "clip": "clips/08-M_DOOBI.mp3",
+  "scope": "core"
+ },
+ {
+  "who": "TANYA",
+  "wav": "../sqt.wav",
+  "clip": "clips/09-TANYA.mp3",
+  "scope": "short"
+ },
+ {
+  "who": "TANYA",
+  "wav": "../sn.wav",
+  "clip": "clips/10-TANYA.mp3",
+  "scope": "short"
+ }
+]
