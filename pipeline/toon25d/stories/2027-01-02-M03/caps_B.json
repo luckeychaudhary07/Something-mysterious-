@@ -1,0 +1,167 @@
+{
+ "D_voice": 44.12,
+ "caps": [
+  [
+   0.26,
+   2.88,
+   "Zyadatar logon ne kaha: *Rubi ko bhejo.*"
+  ],
+  [
+   2.9,
+   5.23,
+   "Wo *nahin gayi*, dibba *khul gaya.*"
+  ],
+  [
+   5.61,
+   6.56,
+   "*Teesri raat* thi."
+  ],
+  [
+   6.84,
+   8.68,
+   "Ab sirf *teen raatein* baaki."
+  ],
+  [
+   9.1,
+   11.39,
+   "Andar *bahi ka panna* tha."
+  ],
+  [
+   11.64,
+   13.83,
+   "Cement *300 bori*, bill mein."
+  ],
+  [
+   14.12,
+   15.05,
+   "Lagi sirf *40.*"
+  ],
+  [
+   15.3,
+   17.5,
+   "\"Yaani *pul ret* se bana tha!\""
+  ],
+  [
+   17.8,
+   20.94,
+   "Tumne *panna uthaya.*"
+  ],
+  [
+   20.96,
+   23.34,
+   "Neeche kaanpte *akshar* likhe the:"
+  ],
+  [
+   23.36,
+   24.23,
+   "*Raghu, chaukidar.*"
+  ],
+  [
+   24.63,
+   27.57,
+   "Aur *naav ke paas*, paani par..."
+  ],
+  [
+   27.59,
+   28.64,
+   "*Ek aadmi* khada tha."
+  ],
+  [
+   28.9,
+   30.43,
+   "\"*Ikatteesva Raghu* hai."
+  ],
+  [
+   30.45,
+   33.2,
+   "Usne *sabko roka* tha.\""
+  ],
+  [
+   33.48,
+   35.22,
+   "Tabhi *godam mein batti* jali."
+  ],
+  [
+   35.62,
+   37.49,
+   "Koi *tumhari naav* par torch maar raha tha."
+  ],
+  [
+   37.7,
+   39.14,
+   "\"Dadaji, *koi aa raha hai!*\""
+  ],
+  [
+   39.53,
+   40.75,
+   "*Panna police ko* doge..."
+  ],
+  [
+   40.91,
+   41.92,
+   "ya *godam par* jaoge?"
+  ],
+  [
+   42.46,
+   44.12,
+   "*Part 4, kal.*"
+  ]
+ ],
+ "clips": [
+  [
+   0.25,
+   5.48,
+   "TANYA"
+  ],
+  [
+   5.63,
+   8.73,
+   "TANYA"
+  ],
+  [
+   8.88,
+   15.17,
+   "TANYA"
+  ],
+  [
+   15.32,
+   17.63,
+   "M_RUBI"
+  ],
+  [
+   17.78,
+   24.44,
+   "TANYA"
+  ],
+  [
+   24.5,
+   28.76,
+   "TANYA"
+  ],
+  [
+   28.91,
+   33.34,
+   "M_DOOBI"
+  ],
+  [
+   33.49,
+   37.57,
+   "TANYA"
+  ],
+  [
+   37.72,
+   39.19,
+   "M_RUBI"
+  ],
+  [
+   39.34,
+   42.05,
+   "TANYA"
+  ],
+  [
+   42.2,
+   44.12,
+   "TANYA"
+  ]
+ ]
+}

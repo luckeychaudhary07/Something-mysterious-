@@ -1,0 +1,128 @@
+[
+ {
+  "seg": 0,
+  "w0": 0,
+  "w1": 8,
+  "cap": "Dibbe ka *taala gal chuka* tha,"
+ },
+ {
+  "seg": 0,
+  "w0": 8,
+  "w1": 17,
+  "cap": "aur *dhakkan khud khul gaya.*"
+ },
+ {
+  "seg": 1,
+  "w0": 0,
+  "w1": 3,
+  "cap": "*Teesri raat* thi."
+ },
+ {
+  "seg": 1,
+  "w0": 3,
+  "w1": 9,
+  "cap": "Ab sirf *teen raatein* baaki."
+ },
+ {
+  "seg": 2,
+  "w0": 0,
+  "w1": 6,
+  "cap": "Andar *bahi ka panna* tha."
+ },
+ {
+  "seg": 2,
+  "w0": 6,
+  "w1": 12,
+  "cap": "Cement *300 bori*, bill mein."
+ },
+ {
+  "seg": 2,
+  "w0": 12,
+  "w1": 15,
+  "cap": "Lagi sirf *40.*"
+ },
+ {
+  "seg": 3,
+  "w0": 0,
+  "w1": 6,
+  "cap": "\"Yaani *pul ret* se bana tha!\""
+ },
+ {
+  "seg": 4,
+  "w0": 0,
+  "w1": 7,
+  "cap": "Tumne *panna uthaya.*"
+ },
+ {
+  "seg": 4,
+  "w0": 7,
+  "w1": 13,
+  "cap": "Neeche kaanpte *akshar* likhe the:"
+ },
+ {
+  "seg": 4,
+  "w0": 13,
+  "w1": 15,
+  "cap": "*Raghu, chaukidar.*"
+ },
+ {
+  "seg": 5,
+  "w0": 0,
+  "w1": 6,
+  "cap": "Aur *naav ke paas*, paani par..."
+ },
+ {
+  "seg": 5,
+  "w0": 6,
+  "w1": 10,
+  "cap": "*Ek aadmi* khada tha."
+ },
+ {
+  "seg": 6,
+  "w0": 0,
+  "w1": 3,
+  "cap": "\"*Ikatteesva Raghu* hai."
+ },
+ {
+  "seg": 6,
+  "w0": 3,
+  "w1": 7,
+  "cap": "Usne *sabko roka* tha.\""
+ },
+ {
+  "seg": 7,
+  "w0": 0,
+  "w1": 7,
+  "cap": "Tabhi *godam mein batti* jali."
+ },
+ {
+  "seg": 7,
+  "w0": 7,
+  "w1": 15,
+  "cap": "Koi *tumhari naav* par torch maar raha tha."
+ },
+ {
+  "seg": 8,
+  "w0": 0,
+  "w1": 5,
+  "cap": "\"Dadaji, *koi aa raha hai!*\""
+ },
+ {
+  "seg": 9,
+  "w0": 0,
+  "w1": 4,
+  "cap": "*Panna police ko* doge..."
+ },
+ {
+  "seg": 9,
+  "w0": 4,
+  "w1": 8,
+  "cap": "ya *godam par* jaoge?"
+ },
+ {
+  "seg": 10,
+  "w0": 0,
+  "w1": 3,
+  "cap": "*Part 4, kal.*"
+ }
+]
