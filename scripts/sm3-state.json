@@ -279,7 +279,8 @@
    "first_date": "2026-12-31",
    "made": [
     1,
-    2
+    2,
+    3
    ],
    "wide_done": [],
    "posts": {
@@ -289,7 +290,7 @@
      "file": "videos/2026-12-31/01-L-aakhri-naap-p01.mp4",
      "zernio": "6b347a9ec980790db2d8d584",
      "buffer": "6b347aa6131484acae4dc60a",
-     "videoId": null,
+     "videoId": "dSfqjeRJMNY",
      "instagram": null,
      "vote": {
       "A": "FEETA CHHEENO",
@@ -308,6 +309,19 @@
       "A": "BABUJI SE POOCHO",
       "B": "DUKAAN KHOLO"
      }
+    },
+    "3": {
+     "date": "2027-01-02",
+     "dir": "pipeline/toon25d/stories/2027-01-02-L03",
+     "file": "videos/2027-01-02/01-L-aakhri-naap-p03.mp4",
+     "zernio": "6b371ede9daab08188ad38a3",
+     "buffer": "6b371ee7392b2fb2d37e0be9",
+     "videoId": null,
+     "instagram": null,
+     "vote": {
+      "A": "KURTA JALAO",
+      "B": "FEETE SE BAAT"
+     }
     }
    },
    "votes": {}
@@ -320,7 +334,8 @@
    "first_date": "2026-12-31",
    "made": [
     1,
-    2
+    2,
+    3
    ],
    "wide_done": [],
    "posts": {
@@ -330,7 +345,7 @@
      "file": "videos/2026-12-31/02-M-aakhri-phera-p01.mp4",
      "zernio": "6b347c187c12d00086e8fe3b",
      "buffer": "6b347c25ee76f8b08e47bb15",
-     "videoId": null,
+     "videoId": "lkgPijDBxtk",
      "instagram": null,
      "vote": {
       "A": "UTHA LO",
@@ -349,6 +364,16 @@
       "A": "DABBA KHOLO",
       "B": "RUBI KO BHEJO"
      }
+    },
+    "3": {
+     "date": "2027-01-02",
+     "dir": "pipeline/toon25d/stories/2027-01-02-M03",
+     "file": "videos/2027-01-02/02-M-aakhri-phera-p03.mp4",
+     "zernio": "6b3720ee8d97acc591ef5f7c",
+     "buffer": "6b3720f71ce30ac4b7d2efb1",
+     "videoId": null,
+     "instagram": null,
+     "vote": null
     }
    },
    "votes": {}
