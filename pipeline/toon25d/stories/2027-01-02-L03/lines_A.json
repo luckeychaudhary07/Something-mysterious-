@@ -1,0 +1,104 @@
+[
+ {
+  "seg": 0,
+  "w0": 0,
+  "w1": 7,
+  "cap": "Zyadatar ne kaha: *Babuji se poochho.*"
+ },
+ {
+  "seg": 0,
+  "w0": 7,
+  "w1": 14,
+  "cap": "Wo *chaabi liye* pehle se baithe the."
+ },
+ {
+  "seg": 1,
+  "w0": 0,
+  "w1": 9,
+  "cap": "\"Bahu, us raat *shutter maine* girayaa tha. *Ab chalo.*\""
+ },
+ {
+  "seg": 2,
+  "w0": 0,
+  "w1": 7,
+  "cap": "Shutter utha. *Teen safed kurte* tange the."
+ },
+ {
+  "seg": 2,
+  "w0": 7,
+  "w1": 11,
+  "cap": "Har ek par *parchi.*"
+ },
+ {
+  "seg": 2,
+  "w0": 11,
+  "w1": 14,
+  "cap": "Tanvi. *Babuji.*"
+ },
+ {
+  "seg": 2,
+  "w0": 14,
+  "w1": 18,
+  "cap": "Aur teesri par *tumhara naam.*"
+ },
+ {
+  "seg": 3,
+  "w0": 0,
+  "w1": 5,
+  "cap": "Parchiyon par *taareekh* likhi thi."
+ },
+ {
+  "seg": 3,
+  "w0": 5,
+  "w1": 10,
+  "cap": "Tanvi wali par... *parson ki.*"
+ },
+ {
+  "seg": 4,
+  "w0": 0,
+  "w1": 4,
+  "cap": "Tumne *kurta utaarna* chaha."
+ },
+ {
+  "seg": 4,
+  "w0": 4,
+  "w1": 11,
+  "cap": "Tabhi *silai machine* apne aap chal padi."
+ },
+ {
+  "seg": 4,
+  "w0": 11,
+  "w1": 21,
+  "cap": "Sui ne *Tanvi ke kurte* par *aakhri taanka* laga diya."
+ },
+ {
+  "seg": 5,
+  "w0": 0,
+  "w1": 9,
+  "cap": "\"Mere *bete* ne *aag wali raat* kuchh maanga tha.\""
+ },
+ {
+  "seg": 5,
+  "w0": 9,
+  "w1": 14,
+  "cap": "\"Ye *usi ka hisaab* hai.\""
+ },
+ {
+  "seg": 6,
+  "w0": 0,
+  "w1": 6,
+  "cap": "*Tanvi ka kurta* aag mein daalogi,"
+ },
+ {
+  "seg": 6,
+  "w0": 6,
+  "w1": 11,
+  "cap": "ya *feete se baat* karogi?"
+ },
+ {
+  "seg": 7,
+  "w0": 0,
+  "w1": 3,
+  "cap": "*Part 4, kal.*"
+ }
+]
