@@ -1,426 +1,436 @@
 {
- "system": "SM3 (SM3_RUNBOOK.md), 2 videos a day on YouTube + Instagram, started 2026-12-25",
- "series": [
-  {
-   "id": "K",
-   "name": "Andar Kaun Hai?",
-   "slot": "12:30",
-   "parts": 6,
-   "first_date": "2026-12-25",
-   "made": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "wide_done": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "posts": {
-    "1": {
-     "date": "2026-12-25",
-     "dir": "pipeline/toon25d/stories/2026-12-26-K01",
-     "file": "videos/2026-12-26/01-K-andar-kaun-hai-p01.mp4",
-     "zernio": "6b2d59bcb58c072d3c0e6d8d",
-     "buffer": "6b2d59cc7d6a8c0c22832f4d",
-     "videoId": "svNccwuVxuw",
-     "instagram": "https://www.instagram.com/reel/DhXMTxRu3uA/",
-     "vote": {
-      "A": "ANDAR WALA",
-      "B": "TUM"
-     }
+  "system": "SM3 (SM3_RUNBOOK.md), 2 videos a day on YouTube + Instagram, started 2026-12-25",
+  "series": [
+    {
+      "id": "K",
+      "name": "Andar Kaun Hai?",
+      "slot": "12:30",
+      "parts": 6,
+      "first_date": "2026-12-25",
+      "made": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "wide_done": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "posts": {
+        "1": {
+          "date": "2026-12-25",
+          "dir": "pipeline/toon25d/stories/2026-12-26-K01",
+          "file": "videos/2026-12-26/01-K-andar-kaun-hai-p01.mp4",
+          "zernio": "6b2d59bcb58c072d3c0e6d8d",
+          "buffer": "6b2d59cc7d6a8c0c22832f4d",
+          "videoId": "svNccwuVxuw",
+          "instagram": "https://www.instagram.com/reel/DhXMTxRu3uA/",
+          "vote": {
+            "A": "ANDAR WALA",
+            "B": "TUM"
+          }
+        },
+        "2": {
+          "date": "2026-12-26",
+          "dir": "pipeline/toon25d/stories/2026-12-26-K02",
+          "file": "videos/2026-12-26/01-K-andar-kaun-hai-p02.mp4",
+          "zernio": "6b2de4e02cc85fa7df77c5c1",
+          "buffer": "6b2de4e82b0a871074a8dcfa",
+          "videoId": "6Q9Jb_ZTo30",
+          "instagram": "https://www.instagram.com/reel/DhZxSFvJ0Zo/",
+          "vote": {
+            "A": "HAAN",
+            "B": "NAHI"
+          }
+        },
+        "3": {
+          "date": "2026-12-27",
+          "dir": "pipeline/toon25d/stories/2026-12-27-K03",
+          "file": "videos/2026-12-27/01-K-andar-kaun-hai-p03.mp4",
+          "zernio": "6b2f36fb06a889b8038021d5",
+          "buffer": "6b2f37073b7750b7ead27dac",
+          "videoId": "72KB4NeTFKY",
+          "instagram": null,
+          "vote": {
+            "A": "DARWAZA TODO",
+            "B": "SUBAH TAK RUKO"
+          }
+        },
+        "4": {
+          "date": "2026-12-28",
+          "dir": "pipeline/toon25d/stories/2026-12-28-K04",
+          "file": "videos/2026-12-28/01-K-andar-kaun-hai-p04.mp4",
+          "zernio": "6b3089a9ec9eea19bc719f86",
+          "buffer": "6b3089b5eecc05c0d3cc13fa",
+          "videoId": "bjphJ4n19Nk",
+          "instagram": "https://www.instagram.com/reel/Dhe63QvBrJD/",
+          "vote": {
+            "A": "SAUDA KARO",
+            "B": "MAA KO BATAO"
+          }
+        },
+        "5": {
+          "date": "2026-12-29",
+          "dir": "pipeline/toon25d/stories/2026-12-29-K05",
+          "file": "videos/2026-12-29/01-K-andar-kaun-hai-p05.mp4",
+          "zernio": "6b31d835e6188a2aacc0637c",
+          "buffer": "6b31d841cd21efd262dfc6df",
+          "videoId": "Lwf7q8Tn0SA",
+          "instagram": null,
+          "vote": {
+            "A": "KHOL DO",
+            "B": "MAT KHOLO"
+          }
+        },
+        "6": {
+          "date": "2026-12-30",
+          "dir": "pipeline/toon25d/stories/2026-12-30-K06",
+          "file": "videos/2026-12-30/01-K-andar-kaun-hai-p06.mp4",
+          "zernio": "6b332ac22e871ff8cbb0a28e",
+          "buffer": "6b332ad2fb31fe62942d4e25",
+          "videoId": "ZumUv_6F174",
+          "instagram": null,
+          "vote": "none (last part)"
+        }
+      },
+      "votes": {
+        "1": {
+          "a": 0,
+          "b": 0,
+          "used": "N"
+        },
+        "2": {
+          "a": 0,
+          "b": 0,
+          "used": "N"
+        },
+        "3": {
+          "a": 0,
+          "b": 0,
+          "used": "N"
+        },
+        "4": {
+          "a": 0,
+          "b": 0,
+          "used": "N"
+        },
+        "5": {
+          "a": 0,
+          "b": 0,
+          "used": "N"
+        }
+      },
+      "long": {
+        "date": "2026-12-31",
+        "time": "19:30",
+        "zernio": "6b34b20a84d9ecd05dc15242",
+        "file": "videos/2026-12-31/03-K-long.mp4",
+        "thumb": "videos/2026-12-31/03-K-long.jpg",
+        "externalId": "sm3-K-long-2026-12-31"
+      }
     },
-    "2": {
-     "date": "2026-12-26",
-     "dir": "pipeline/toon25d/stories/2026-12-26-K02",
-     "file": "videos/2026-12-26/01-K-andar-kaun-hai-p02.mp4",
-     "zernio": "6b2de4e02cc85fa7df77c5c1",
-     "buffer": "6b2de4e82b0a871074a8dcfa",
-     "videoId": "6Q9Jb_ZTo30",
-     "instagram": "https://www.instagram.com/reel/DhZxSFvJ0Zo/",
-     "vote": {
-      "A": "HAAN",
-      "B": "NAHI"
-     }
+    {
+      "id": "H",
+      "name": "Ghar Ka Naam",
+      "slot": "18:30",
+      "parts": 6,
+      "first_date": "2026-12-25",
+      "made": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "wide_done": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "posts": {
+        "1": {
+          "date": "2026-12-25",
+          "dir": "pipeline/toon25d/stories/2026-12-26-H01",
+          "file": "videos/2026-12-26/02-H-ghar-ka-naam-p01.mp4",
+          "zernio": "6b2d59bdfc5b7fef1bc1deb8",
+          "buffer": "6b2d59cca2e9933895f8f232",
+          "videoId": "tgQoEtP_xZ0",
+          "instagram": "https://www.instagram.com/reel/DhX11GnhWWg/",
+          "vote": {
+            "A": "NAAM BATAOGE",
+            "B": "CHUP RAHOGE"
+          }
+        },
+        "2": {
+          "date": "2026-12-26",
+          "dir": "pipeline/toon25d/stories/2026-12-26-H02",
+          "file": "videos/2026-12-26/02-H-ghar-ka-naam-p02.mp4",
+          "zernio": "6b2de592212cc7ea8c184f93",
+          "buffer": "6b2de59b1444d0e1aa22f03a",
+          "videoId": "_PojBFPlxy0",
+          "instagram": "https://www.instagram.com/reel/DhaatsHhOyg/",
+          "vote": {
+            "A": "PHONE KAAT DO",
+            "B": "POOCHO KAUN HAI"
+          }
+        },
+        "3": {
+          "date": "2026-12-27",
+          "dir": "pipeline/toon25d/stories/2026-12-27-H03",
+          "file": "videos/2026-12-27/02-H-ghar-ka-naam-p03.mp4",
+          "zernio": "6b2f36fc403fa44f950c7d30",
+          "buffer": "6b2f37081190b2fe84dbec01",
+          "videoId": "5zn_WT2EIyM",
+          "instagram": null,
+          "vote": {
+            "A": "HAAN, LIKHA THA",
+            "B": "NAHI LIKHA"
+          }
+        },
+        "4": {
+          "date": "2026-12-28",
+          "dir": "pipeline/toon25d/stories/2026-12-28-H04",
+          "file": "videos/2026-12-28/02-H-ghar-ka-naam-p04.mp4",
+          "zernio": "6b3089abea0c612a627555ef",
+          "buffer": "6b3089b5e8ca6160c7168455",
+          "videoId": "Ttqdrkmad3g",
+          "instagram": "https://www.instagram.com/reel/DhfkX8ngqGl/",
+          "vote": {
+            "A": "NAAM BOLO",
+            "B": "PHOTO JALA DO"
+          }
+        },
+        "5": {
+          "date": "2026-12-29",
+          "dir": "pipeline/toon25d/stories/2026-12-29-H05",
+          "file": "videos/2026-12-29/02-H-ghar-ka-naam-p05.mp4",
+          "zernio": "6b31d8371e45e8ec9878bb9e",
+          "buffer": "6b31d842cd21efd262dfc6e1",
+          "videoId": "dNpAxUT-HAw",
+          "instagram": null,
+          "vote": {
+            "A": "MAA KO PUKARO",
+            "B": "USKA NAAM LO"
+          }
+        },
+        "6": {
+          "date": "2026-12-30",
+          "dir": "pipeline/toon25d/stories/2026-12-30-H06",
+          "file": "videos/2026-12-30/02-H-ghar-ka-naam-p06.mp4",
+          "zernio": "6b332ac4cb93514613860b68",
+          "buffer": "6b332ad25a6ad1030a1afefe",
+          "videoId": "2sEFsE2sv10",
+          "instagram": null,
+          "vote": "none (last part)"
+        }
+      },
+      "votes": {
+        "1": {
+          "a": 0,
+          "b": 0,
+          "used": "N"
+        },
+        "2": {
+          "a": 0,
+          "b": 0,
+          "used": "N"
+        },
+        "3": {
+          "a": 0,
+          "b": 0,
+          "used": "N"
+        },
+        "4": {
+          "a": 0,
+          "b": 0,
+          "used": "N"
+        },
+        "5": {
+          "a": 0,
+          "b": 0,
+          "used": "N"
+        }
+      },
+      "long": {
+        "date": "2027-01-01",
+        "time": "19:30",
+        "zernio": "6b360359a8fd3a3c0c008879",
+        "file": "videos/2027-01-01/03-H-long.mp4",
+        "thumb": "videos/2027-01-01/03-H-long.jpg",
+        "externalId": "sm3-H-long-2027-01-01"
+      }
     },
-    "3": {
-     "date": "2026-12-27",
-     "dir": "pipeline/toon25d/stories/2026-12-27-K03",
-     "file": "videos/2026-12-27/01-K-andar-kaun-hai-p03.mp4",
-     "zernio": "6b2f36fb06a889b8038021d5",
-     "buffer": "6b2f37073b7750b7ead27dac",
-     "videoId": "72KB4NeTFKY",
-     "instagram": null,
-     "vote": {
-      "A": "DARWAZA TODO",
-      "B": "SUBAH TAK RUKO"
-     }
+    {
+      "id": "L",
+      "name": "Aakhri Naap",
+      "slot": "12:30",
+      "parts": 6,
+      "first_date": "2026-12-31",
+      "made": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "wide_done": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "posts": {
+        "1": {
+          "date": "2026-12-31",
+          "dir": "pipeline/toon25d/stories/2026-12-31-L01",
+          "file": "videos/2026-12-31/01-L-aakhri-naap-p01.mp4",
+          "zernio": "6b347a9ec980790db2d8d584",
+          "buffer": "6b347aa6131484acae4dc60a",
+          "videoId": "dSfqjeRJMNY",
+          "instagram": null,
+          "vote": {
+            "A": "FEETA CHHEENO",
+            "B": "CHUP RAHO"
+          }
+        },
+        "2": {
+          "date": "2027-01-01",
+          "dir": "pipeline/toon25d/stories/2027-01-01-L02",
+          "file": "videos/2027-01-01/01-L-aakhri-naap-p02.mp4",
+          "zernio": "6b35cce18c53a41fe193cf06",
+          "buffer": "6b35ccea0ddb17bb3e36d7ae",
+          "videoId": "dlhEvGjxehM",
+          "instagram": "https://www.instagram.com/reel/DhpOFIlxze_/",
+          "vote": {
+            "A": "BABUJI SE POOCHO",
+            "B": "DUKAAN KHOLO"
+          }
+        },
+        "3": {
+          "date": "2027-01-02",
+          "dir": "pipeline/toon25d/stories/2027-01-02-L03",
+          "file": "videos/2027-01-02/01-L-aakhri-naap-p03.mp4",
+          "zernio": "6b371ede9daab08188ad38a3",
+          "buffer": "6b371ee7392b2fb2d37e0be9",
+          "videoId": null,
+          "instagram": null,
+          "vote": {
+            "A": "KURTA JALAO",
+            "B": "FEETE SE BAAT"
+          }
+        },
+        "4": {
+          "date": "2027-01-03",
+          "dir": "pipeline/toon25d/stories/2027-01-03-L04",
+          "file": "videos/2027-01-03/01-L-aakhri-naap-p04.mp4",
+          "zernio": "6b386ff1b2a0f6ef4663f007",
+          "buffer": "6b38700057624d7ef71be70f",
+          "videoId": null,
+          "instagram": null,
+          "vote": {
+            "A": "FEETA KAAT DO",
+            "B": "POORI BAAT SUNO"
+          }
+        }
+      },
+      "votes": {}
     },
-    "4": {
-     "date": "2026-12-28",
-     "dir": "pipeline/toon25d/stories/2026-12-28-K04",
-     "file": "videos/2026-12-28/01-K-andar-kaun-hai-p04.mp4",
-     "zernio": "6b3089a9ec9eea19bc719f86",
-     "buffer": "6b3089b5eecc05c0d3cc13fa",
-     "videoId": "bjphJ4n19Nk",
-     "instagram": "https://www.instagram.com/reel/Dhe63QvBrJD/",
-     "vote": {
-      "A": "SAUDA KARO",
-      "B": "MAA KO BATAO"
-     }
-    },
-    "5": {
-     "date": "2026-12-29",
-     "dir": "pipeline/toon25d/stories/2026-12-29-K05",
-     "file": "videos/2026-12-29/01-K-andar-kaun-hai-p05.mp4",
-     "zernio": "6b31d835e6188a2aacc0637c",
-     "buffer": "6b31d841cd21efd262dfc6df",
-     "videoId": "Lwf7q8Tn0SA",
-     "instagram": null,
-     "vote": {
-      "A": "KHOL DO",
-      "B": "MAT KHOLO"
-     }
-    },
-    "6": {
-     "date": "2026-12-30",
-     "dir": "pipeline/toon25d/stories/2026-12-30-K06",
-     "file": "videos/2026-12-30/01-K-andar-kaun-hai-p06.mp4",
-     "zernio": "6b332ac22e871ff8cbb0a28e",
-     "buffer": "6b332ad2fb31fe62942d4e25",
-     "videoId": "ZumUv_6F174",
-     "instagram": null,
-     "vote": "none (last part)"
+    {
+      "id": "M",
+      "name": "Aakhri Phera",
+      "slot": "18:30",
+      "parts": 6,
+      "first_date": "2026-12-31",
+      "made": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "wide_done": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "posts": {
+        "1": {
+          "date": "2026-12-31",
+          "dir": "pipeline/toon25d/stories/2026-12-31-M01",
+          "file": "videos/2026-12-31/02-M-aakhri-phera-p01.mp4",
+          "zernio": "6b347c187c12d00086e8fe3b",
+          "buffer": "6b347c25ee76f8b08e47bb15",
+          "videoId": "lkgPijDBxtk",
+          "instagram": null,
+          "vote": {
+            "A": "UTHA LO",
+            "B": "CHAPPU CHALAO"
+          }
+        },
+        "2": {
+          "date": "2027-01-01",
+          "dir": "pipeline/toon25d/stories/2027-01-01-M02",
+          "file": "videos/2027-01-01/02-M-aakhri-phera-p02.mp4",
+          "zernio": "6b35cd789cb6576f5a086b07",
+          "buffer": "6b35cd83897ea29066db5496",
+          "videoId": "tjyIZS4xqD8",
+          "instagram": "https://www.instagram.com/reel/Dhp3plJO38K/",
+          "vote": {
+            "A": "DABBA KHOLO",
+            "B": "RUBI KO BHEJO"
+          }
+        },
+        "3": {
+          "date": "2027-01-02",
+          "dir": "pipeline/toon25d/stories/2027-01-02-M03",
+          "file": "videos/2027-01-02/02-M-aakhri-phera-p03.mp4",
+          "zernio": "6b3720ee8d97acc591ef5f7c",
+          "buffer": "6b3720f71ce30ac4b7d2efb1",
+          "videoId": null,
+          "instagram": null,
+          "vote": null
+        },
+        "4": {
+          "date": "2027-01-03",
+          "dir": "pipeline/toon25d/stories/2027-01-03-M04",
+          "file": "videos/2027-01-03/02-M-aakhri-phera-p04.mp4",
+          "zernio": "6b386ff3972941ca5ed52d24",
+          "buffer": "6b3870015491fab3507feaff",
+          "videoId": null,
+          "instagram": null,
+          "vote": {
+            "A": "SETH KO BULAO",
+            "B": "DAROGA KO BULAO"
+          }
+        }
+      },
+      "votes": {}
     }
-   },
-   "votes": {
-    "1": {
-     "a": 0,
-     "b": 0,
-     "used": "N"
+  ],
+  "next_series_first_date": "2026-12-31",
+  "next_series": {
+    "L": {
+      "name": "Aakhri Naap",
+      "slot": "12:30",
+      "engine": "APNA",
+      "first_date": "2026-12-31"
     },
-    "2": {
-     "a": 0,
-     "b": 0,
-     "used": "N"
+    "M": {
+      "name": "Aakhri Phera",
+      "slot": "18:30",
+      "engine": "BAHAR",
+      "first_date": "2026-12-31"
     },
-    "3": {
-     "a": 0,
-     "b": 0,
-     "used": "N"
-    },
-    "4": {
-     "a": 0,
-     "b": 0,
-     "used": "N"
-    },
-    "5": {
-     "a": 0,
-     "b": 0,
-     "used": "N"
-    }
-   },
-   "long": {
-    "date": "2026-12-31",
-    "time": "19:30",
-    "zernio": "6b34b20a84d9ecd05dc15242",
-    "file": "videos/2026-12-31/03-K-long.mp4",
-    "thumb": "videos/2026-12-31/03-K-long.jpg",
-    "externalId": "sm3-K-long-2026-12-31"
-   }
-  },
-  {
-   "id": "H",
-   "name": "Ghar Ka Naam",
-   "slot": "18:30",
-   "parts": 6,
-   "first_date": "2026-12-25",
-   "made": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "wide_done": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "posts": {
-    "1": {
-     "date": "2026-12-25",
-     "dir": "pipeline/toon25d/stories/2026-12-26-H01",
-     "file": "videos/2026-12-26/02-H-ghar-ka-naam-p01.mp4",
-     "zernio": "6b2d59bdfc5b7fef1bc1deb8",
-     "buffer": "6b2d59cca2e9933895f8f232",
-     "videoId": "tgQoEtP_xZ0",
-     "instagram": "https://www.instagram.com/reel/DhX11GnhWWg/",
-     "vote": {
-      "A": "NAAM BATAOGE",
-      "B": "CHUP RAHOGE"
-     }
-    },
-    "2": {
-     "date": "2026-12-26",
-     "dir": "pipeline/toon25d/stories/2026-12-26-H02",
-     "file": "videos/2026-12-26/02-H-ghar-ka-naam-p02.mp4",
-     "zernio": "6b2de592212cc7ea8c184f93",
-     "buffer": "6b2de59b1444d0e1aa22f03a",
-     "videoId": "_PojBFPlxy0",
-     "instagram": "https://www.instagram.com/reel/DhaatsHhOyg/",
-     "vote": {
-      "A": "PHONE KAAT DO",
-      "B": "POOCHO KAUN HAI"
-     }
-    },
-    "3": {
-     "date": "2026-12-27",
-     "dir": "pipeline/toon25d/stories/2026-12-27-H03",
-     "file": "videos/2026-12-27/02-H-ghar-ka-naam-p03.mp4",
-     "zernio": "6b2f36fc403fa44f950c7d30",
-     "buffer": "6b2f37081190b2fe84dbec01",
-     "videoId": "5zn_WT2EIyM",
-     "instagram": null,
-     "vote": {
-      "A": "HAAN, LIKHA THA",
-      "B": "NAHI LIKHA"
-     }
-    },
-    "4": {
-     "date": "2026-12-28",
-     "dir": "pipeline/toon25d/stories/2026-12-28-H04",
-     "file": "videos/2026-12-28/02-H-ghar-ka-naam-p04.mp4",
-     "zernio": "6b3089abea0c612a627555ef",
-     "buffer": "6b3089b5e8ca6160c7168455",
-     "videoId": "Ttqdrkmad3g",
-     "instagram": "https://www.instagram.com/reel/DhfkX8ngqGl/",
-     "vote": {
-      "A": "NAAM BOLO",
-      "B": "PHOTO JALA DO"
-     }
-    },
-    "5": {
-     "date": "2026-12-29",
-     "dir": "pipeline/toon25d/stories/2026-12-29-H05",
-     "file": "videos/2026-12-29/02-H-ghar-ka-naam-p05.mp4",
-     "zernio": "6b31d8371e45e8ec9878bb9e",
-     "buffer": "6b31d842cd21efd262dfc6e1",
-     "videoId": "dNpAxUT-HAw",
-     "instagram": null,
-     "vote": {
-      "A": "MAA KO PUKARO",
-      "B": "USKA NAAM LO"
-     }
-    },
-    "6": {
-     "date": "2026-12-30",
-     "dir": "pipeline/toon25d/stories/2026-12-30-H06",
-     "file": "videos/2026-12-30/02-H-ghar-ka-naam-p06.mp4",
-     "zernio": "6b332ac4cb93514613860b68",
-     "buffer": "6b332ad25a6ad1030a1afefe",
-     "videoId": "2sEFsE2sv10",
-     "instagram": null,
-     "vote": "none (last part)"
-    }
-   },
-   "votes": {
-    "1": {
-     "a": 0,
-     "b": 0,
-     "used": "N"
-    },
-    "2": {
-     "a": 0,
-     "b": 0,
-     "used": "N"
-    },
-    "3": {
-     "a": 0,
-     "b": 0,
-     "used": "N"
-    },
-    "4": {
-     "a": 0,
-     "b": 0,
-     "used": "N"
-    },
-    "5": {
-     "a": 0,
-     "b": 0,
-     "used": "N"
-    }
-   },
-   "long": {
-    "date": "2027-01-01",
-    "time": "19:30",
-    "zernio": "6b360359a8fd3a3c0c008879",
-    "file": "videos/2027-01-01/03-H-long.mp4",
-    "thumb": "videos/2027-01-01/03-H-long.jpg",
-    "externalId": "sm3-H-long-2027-01-01"
-   }
-  },
-  {
-   "id": "L",
-   "name": "Aakhri Naap",
-   "slot": "12:30",
-   "parts": 6,
-   "first_date": "2026-12-31",
-   "made": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "wide_done": [],
-   "posts": {
-    "1": {
-     "date": "2026-12-31",
-     "dir": "pipeline/toon25d/stories/2026-12-31-L01",
-     "file": "videos/2026-12-31/01-L-aakhri-naap-p01.mp4",
-     "zernio": "6b347a9ec980790db2d8d584",
-     "buffer": "6b347aa6131484acae4dc60a",
-     "videoId": "dSfqjeRJMNY",
-     "instagram": null,
-     "vote": {
-      "A": "FEETA CHHEENO",
-      "B": "CHUP RAHO"
-     }
-    },
-    "2": {
-     "date": "2027-01-01",
-     "dir": "pipeline/toon25d/stories/2027-01-01-L02",
-     "file": "videos/2027-01-01/01-L-aakhri-naap-p02.mp4",
-     "zernio": "6b35cce18c53a41fe193cf06",
-     "buffer": "6b35ccea0ddb17bb3e36d7ae",
-     "videoId": "dlhEvGjxehM",
-     "instagram": "https://www.instagram.com/reel/DhpOFIlxze_/",
-     "vote": {
-      "A": "BABUJI SE POOCHO",
-      "B": "DUKAAN KHOLO"
-     }
-    },
-    "3": {
-     "date": "2027-01-02",
-     "dir": "pipeline/toon25d/stories/2027-01-02-L03",
-     "file": "videos/2027-01-02/01-L-aakhri-naap-p03.mp4",
-     "zernio": "6b371ede9daab08188ad38a3",
-     "buffer": "6b371ee7392b2fb2d37e0be9",
-     "videoId": null,
-     "instagram": null,
-     "vote": {
-      "A": "KURTA JALAO",
-      "B": "FEETE SE BAAT"
-     }
-    },
-    "4": {
-     "date": "2027-01-03",
-     "dir": "pipeline/toon25d/stories/2027-01-03-L04",
-     "file": "videos/2027-01-03/01-L-aakhri-naap-p04.mp4",
-     "zernio": "6b386ff1b2a0f6ef4663f007",
-     "buffer": "6b38700057624d7ef71be70f",
-     "videoId": null,
-     "instagram": null,
-     "vote": {
-      "A": "FEETA KAAT DO",
-      "B": "POORI BAAT SUNO"
-     }
-    }
-   },
-   "votes": {}
-  },
-  {
-   "id": "M",
-   "name": "Aakhri Phera",
-   "slot": "18:30",
-   "parts": 6,
-   "first_date": "2026-12-31",
-   "made": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "wide_done": [],
-   "posts": {
-    "1": {
-     "date": "2026-12-31",
-     "dir": "pipeline/toon25d/stories/2026-12-31-M01",
-     "file": "videos/2026-12-31/02-M-aakhri-phera-p01.mp4",
-     "zernio": "6b347c187c12d00086e8fe3b",
-     "buffer": "6b347c25ee76f8b08e47bb15",
-     "videoId": "lkgPijDBxtk",
-     "instagram": null,
-     "vote": {
-      "A": "UTHA LO",
-      "B": "CHAPPU CHALAO"
-     }
-    },
-    "2": {
-     "date": "2027-01-01",
-     "dir": "pipeline/toon25d/stories/2027-01-01-M02",
-     "file": "videos/2027-01-01/02-M-aakhri-phera-p02.mp4",
-     "zernio": "6b35cd789cb6576f5a086b07",
-     "buffer": "6b35cd83897ea29066db5496",
-     "videoId": "tjyIZS4xqD8",
-     "instagram": "https://www.instagram.com/reel/Dhp3plJO38K/",
-     "vote": {
-      "A": "DABBA KHOLO",
-      "B": "RUBI KO BHEJO"
-     }
-    },
-    "3": {
-     "date": "2027-01-02",
-     "dir": "pipeline/toon25d/stories/2027-01-02-M03",
-     "file": "videos/2027-01-02/02-M-aakhri-phera-p03.mp4",
-     "zernio": "6b3720ee8d97acc591ef5f7c",
-     "buffer": "6b3720f71ce30ac4b7d2efb1",
-     "videoId": null,
-     "instagram": null,
-     "vote": null
-    },
-    "4": {
-     "date": "2027-01-03",
-     "dir": "pipeline/toon25d/stories/2027-01-03-M04",
-     "file": "videos/2027-01-03/02-M-aakhri-phera-p04.mp4",
-     "zernio": "6b386ff3972941ca5ed52d24",
-     "buffer": "6b3870015491fab3507feaff",
-     "videoId": null,
-     "instagram": null,
-     "vote": {
-      "A": "SETH KO BULAO",
-      "B": "DAROGA KO BULAO"
-     }
-    }
-   },
-   "votes": {}
+    "note": "L01 and M01 made 2026-12-30 and scheduled for 31 Dec; voices added to voices.json"
   }
- ],
- "next_series_first_date": "2026-12-31",
- "next_series": {
-  "L": {
-   "name": "Aakhri Naap",
-   "slot": "12:30",
-   "engine": "APNA",
-   "first_date": "2026-12-31"
-  },
-  "M": {
-   "name": "Aakhri Phera",
-   "slot": "18:30",
-   "engine": "BAHAR",
-   "first_date": "2026-12-31"
-  },
-  "note": "L01 and M01 made 2026-12-30 and scheduled for 31 Dec; voices added to voices.json"
- }
 }
