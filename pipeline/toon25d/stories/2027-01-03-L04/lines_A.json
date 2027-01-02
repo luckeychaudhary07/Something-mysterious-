@@ -1,0 +1,92 @@
+[
+ {
+  "seg": 0,
+  "w0": 0,
+  "w1": 7,
+  "cap": "Zyadatar logon ne kaha: *kurta jala do.*"
+ },
+ {
+  "seg": 0,
+  "w0": 7,
+  "w1": 14,
+  "cap": "Tumne jalaya, par *lau baithi hi nahin.*"
+ },
+ {
+  "seg": 1,
+  "w0": 0,
+  "w1": 6,
+  "cap": "Tanvi ka *ank ek ghat gaya.*"
+ },
+ {
+  "seg": 1,
+  "w0": 6,
+  "w1": 9,
+  "cap": "Ab *do.*"
+ },
+ {
+  "seg": 2,
+  "w0": 0,
+  "w1": 4,
+  "cap": "\"*Jalao,* tab bhi *naapega.*"
+ },
+ {
+  "seg": 2,
+  "w0": 4,
+  "w1": 11,
+  "cap": "Maine isi se *bees saal udhaar* liye the.\""
+ },
+ {
+  "seg": 3,
+  "w0": 0,
+  "w1": 9,
+  "cap": "Us raat *shutter jaam* tha, *aag badh rahi thi.*"
+ },
+ {
+  "seg": 3,
+  "w0": 9,
+  "w1": 19,
+  "cap": "Kishan ne maanga... *bees saal.*"
+ },
+ {
+  "seg": 4,
+  "w0": 0,
+  "w1": 7,
+  "cap": "\"Par byaaj mein *tum sabke din* jaate hain.\""
+ },
+ {
+  "seg": 5,
+  "w0": 0,
+  "w1": 7,
+  "cap": "Uska chehra *ankon mein pighalne* laga."
+ },
+ {
+  "seg": 5,
+  "w0": 7,
+  "w1": 12,
+  "cap": "Aankhon ki jagah... *do shoonya.*"
+ },
+ {
+  "seg": 6,
+  "w0": 0,
+  "w1": 8,
+  "cap": "\"Bahu, isiliye maine *chaabi* apne paas rakhi thi.\""
+ },
+ {
+  "seg": 7,
+  "w0": 0,
+  "w1": 3,
+  "cap": "*Feeta kaat* dogi..."
+ },
+ {
+  "seg": 7,
+  "w0": 3,
+  "w1": 7,
+  "cap": "ya *poori baat* sunogi?"
+ },
+ {
+  "seg": 8,
+  "w0": 0,
+  "w1": 3,
+  "cap": "*Part 5, kal.*"
+ }
+]
