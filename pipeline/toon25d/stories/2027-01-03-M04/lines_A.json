@@ -1,0 +1,128 @@
+[
+ {
+  "seg": 0,
+  "w0": 0,
+  "w1": 7,
+  "cap": "Zyadatar logon ne kaha: *police ko do.*"
+ },
+ {
+  "seg": 0,
+  "w0": 7,
+  "w1": 15,
+  "cap": "Par *raasta Seth ke ghaat* se tha."
+ },
+ {
+  "seg": 1,
+  "w0": 0,
+  "w1": 3,
+  "cap": "*Chauthi raat* thi."
+ },
+ {
+  "seg": 1,
+  "w0": 3,
+  "w1": 9,
+  "cap": "Ab sirf *do raatein* baaki."
+ },
+ {
+  "seg": 2,
+  "w0": 0,
+  "w1": 6,
+  "cap": "Seth ke saath *do aadmi* the."
+ },
+ {
+  "seg": 2,
+  "w0": 6,
+  "w1": 10,
+  "cap": "Haathon mein *moti rassi.*"
+ },
+ {
+  "seg": 3,
+  "w0": 0,
+  "w1": 5,
+  "cap": "\"Boodhe, *wo panna* de do."
+ },
+ {
+  "seg": 3,
+  "w0": 5,
+  "w1": 8,
+  "cap": "*Das lakh,* naqad.\""
+ },
+ {
+  "seg": 4,
+  "w0": 0,
+  "w1": 7,
+  "cap": "Tumne *panna lungi ki gaanth* mein chhipaya."
+ },
+ {
+  "seg": 4,
+  "w0": 7,
+  "w1": 12,
+  "cap": "Lantern ki *lau neeli* thi."
+ },
+ {
+  "seg": 5,
+  "w0": 0,
+  "w1": 6,
+  "cap": "\"Jisne bola, *wo paani mein hai.*"
+ },
+ {
+  "seg": 5,
+  "w0": 6,
+  "w1": 8,
+  "cap": "*Tum bhi.*\""
+ },
+ {
+  "seg": 6,
+  "w0": 0,
+  "w1": 6,
+  "cap": "Usne *naav ki rassi* khol di."
+ },
+ {
+  "seg": 6,
+  "w0": 6,
+  "w1": 11,
+  "cap": "Par *paani ke andar se*..."
+ },
+ {
+  "seg": 6,
+  "w0": 11,
+  "w1": 17,
+  "cap": "kisi ne uska *takhna pakad liya.*"
+ },
+ {
+  "seg": 7,
+  "w0": 0,
+  "w1": 8,
+  "cap": "\"Dadaji, *panne ki photo* mere phone mein hai!\""
+ },
+ {
+  "seg": 8,
+  "w0": 0,
+  "w1": 4,
+  "cap": "*Chauthi raat* khatam hui."
+ },
+ {
+  "seg": 8,
+  "w0": 4,
+  "w1": 7,
+  "cap": "Kal *paanchvin* thi."
+ },
+ {
+  "seg": 9,
+  "w0": 0,
+  "w1": 5,
+  "cap": "*Seth ko ghaat* par bulaoge..."
+ },
+ {
+  "seg": 9,
+  "w0": 5,
+  "w1": 8,
+  "cap": "ya *daroga ko?*"
+ },
+ {
+  "seg": 10,
+  "w0": 0,
+  "w1": 3,
+  "cap": "*Part 5, kal.*"
+ }
+]

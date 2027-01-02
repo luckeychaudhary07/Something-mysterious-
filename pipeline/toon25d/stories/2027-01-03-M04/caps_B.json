@@ -1,0 +1,167 @@
+{
+ "D_voice": 42.84,
+ "caps": [
+  [
+   0.23,
+   2.85,
+   "Zyadatar logon ne kaha: *godam par jao.*"
+  ],
+  [
+   3.13,
+   5.45,
+   "*Seth wahan pehle se* khada tha."
+  ],
+  [
+   5.61,
+   6.54,
+   "*Chauthi raat* thi."
+  ],
+  [
+   6.56,
+   8.49,
+   "Ab sirf *do raatein* baaki."
+  ],
+  [
+   9.0,
+   11.29,
+   "Seth ke saath *do aadmi* the."
+  ],
+  [
+   11.31,
+   12.48,
+   "Haathon mein *moti rassi.*"
+  ],
+  [
+   12.71,
+   15.59,
+   "\"Boodhe, *wo panna* de do."
+  ],
+  [
+   15.61,
+   17.3,
+   "*Das lakh,* naqad.\""
+  ],
+  [
+   17.57,
+   20.66,
+   "Tumne *panna lungi ki gaanth* mein chhipaya."
+  ],
+  [
+   20.68,
+   22.22,
+   "Lantern ki *lau neeli* thi."
+  ],
+  [
+   22.42,
+   25.61,
+   "\"Jisne bola, *wo paani mein hai.*"
+  ],
+  [
+   25.63,
+   26.85,
+   "*Tum bhi.*\""
+  ],
+  [
+   27.17,
+   29.07,
+   "Usne *naav ki rassi* khol di."
+  ],
+  [
+   29.09,
+   30.48,
+   "Par *paani ke andar se*..."
+  ],
+  [
+   30.69,
+   32.15,
+   "kisi ne uska *takhna pakad liya.*"
+  ],
+  [
+   32.71,
+   35.23,
+   "\"Dadaji, *panne ki photo* mere phone mein hai!\""
+  ],
+  [
+   35.54,
+   36.78,
+   "*Chauthi raat* khatam hui."
+  ],
+  [
+   37.18,
+   38.05,
+   "Kal *paanchvin* thi."
+  ],
+  [
+   38.2,
+   39.72,
+   "*Seth ko ghaat* par bulaoge..."
+  ],
+  [
+   39.74,
+   40.55,
+   "ya *daroga ko?*"
+  ],
+  [
+   40.78,
+   42.66,
+   "*Part 5, kal.*"
+  ]
+ ],
+ "clips": [
+  [
+   0.25,
+   5.47,
+   "TANYA"
+  ],
+  [
+   5.62,
+   8.63,
+   "TANYA"
+  ],
+  [
+   8.78,
+   12.57,
+   "TANYA"
+  ],
+  [
+   12.72,
+   17.43,
+   "M_SETH"
+  ],
+  [
+   17.58,
+   22.29,
+   "TANYA"
+  ],
+  [
+   22.44,
+   27.04,
+   "M_SETH"
+  ],
+  [
+   27.19,
+   32.41,
+   "TANYA"
+  ],
+  [
+   32.56,
+   35.41,
+   "M_RUBI"
+  ],
+  [
+   35.56,
+   38.05,
+   "TANYA"
+  ],
+  [
+   38.2,
+   40.64,
+   "TANYA"
+  ],
+  [
+   40.79,
+   42.84,
+   "TANYA"
+  ]
+ ]
+}
